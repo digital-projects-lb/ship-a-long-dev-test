@@ -1,0 +1,788 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <script
+      async
+      src="https://www.googletagmanager.com/gtag/js?id=G-LK39EMB9F2"
+    ></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag("js", new Date());
+      gtag("set", "allow_google_signals", false);
+      gtag("set", "allow_ad_personalization_signals", false);
+      gtag("config", "G-LK39EMB9F2", {
+        anonymize_ip: true,
+        restricted_data_processing: true,
+      });
+    </script>
+
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, viewport-fit=cover"
+    />
+    <meta name="robots" content="noindex, nofollow" />
+    <meta name="theme-color" content="#faf8f5" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="Ship-A-Long" />
+    <meta property="og:title" content="The Astoria Chronicles — Ship•A•Long" />
+    <meta
+      property="og:description"
+      content="Step aboard The Astoria for a cosy ocean liner voyage, story, and hidden-object adventure across the world's oceans."
+    />
+    <meta property="og:type" content="website" />
+
+    <title>The Astoria Chronicles — Ship•A•Long</title>
+
+    <link rel="apple-touch-icon" sizes="512x512" href="public/ui/app-icon.png" />
+    <link rel="preload" as="image" href="public/ui/login-bg.webp" />
+    <link rel="icon" type="image/svg+xml" href="public/ui/favicon.svg" />
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="manifest" href="manifest.json" />
+  </head>
+
+  <body>
+    <div class="app-shell">
+    <div class="orientation-mask"><div class="modal-card"><h3 class="modal-heading">Rotate Device to Landscape</h3><p class="modal-body">The Astoria Chronicles is designed for widescreen horizon viewing.</p></div></div>
+      <header id="global-hud" class="top-bar hud-hidden">
+        <div class="top-bar-group">
+          <div class="metric-item">
+            <span class="metric-label">Passenger Points</span>
+            <b id="val-score" class="metric-value">0</b>
+          </div>
+          <div class="metric-item">
+            <span class="metric-label">Loyalty Status</span>
+            <div id="svg-loyalty-tier" class="tier-badge tier-badge-wrap"></div>
+          </div>
+
+          <select
+            id="profile-selector"
+            class="btn btn-secondary nav-select"
+            data-change="switchProfile"
+          ></select>
+        </div>
+
+        <nav class="top-bar-nav">
+          <button
+            class="btn btn-primary"
+            data-action="changePanel" data-arg="world-map"
+          >
+            World Map
+          </button>
+          <button class="btn btn-primary" data-action="openView" data-arg="shop">
+            Boutique
+          </button>
+          <button class="btn btn-primary" data-action="openView" data-arg="library">
+            Library
+          </button>
+          <select
+            id="games-selector"
+            class="btn btn-secondary nav-select nav-select-wide"
+            data-change="launchActivity"
+          >
+            <option value="" selected disabled hidden>
+              Promenade Activities
+            </option>
+            <option value="ttt">High Tea Tic-Tac-Toe</option>
+            <option value="memory">Palm Court Memory Match</option>
+            <option value="trivia">Poolside Trivia</option>
+            <option value="jigsaw">Promenade Jigsaw Parlor</option>
+          </select>
+        </nav>
+
+        <div class="top-bar-group">
+          <div id="hud-ambience-switcher" class="ambience-segmented"></div>
+          <select
+            id="utility-selector"
+            class="btn btn-secondary nav-select"
+            data-change="utilityMenu"
+          >
+            <option value="" selected disabled hidden>Menu</option>
+            <option value="about">About</option>
+            <option value="howto">How to Play</option>
+          <option value="offline">Download for Offline</option>
+            <option value="reset">Reset</option>
+          </select>
+          <button
+            id="btn-fullscreen-toggle"
+            class="btn btn-secondary"
+            title="Enter Full Screen"
+            data-action="toggleFullScreen"
+          >
+            &#x26F6;
+          </button>
+        </div>
+      </header>
+
+      <div id="ovr-system-alert" class="modal modal-hidden">
+        <div class="modal-card">
+          <h3 id="txt-alert-title" class="modal-heading">Notification</h3>
+          <p id="txt-alert-body" class="modal-body"></p>
+          <div class="modal-actions">
+            <button
+              id="btn-alert-close"
+              class="btn btn-primary"
+              data-action="acknowledge"
+            >
+              Acknowledge
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div id="ovr-pause" class="modal modal-hidden">
+        <div class="modal-card">
+          <h3 class="modal-heading">Voyage Suspended</h3>
+          <p class="modal-body">
+            Manage coordinates or return safely to the world map view.
+          </p>
+          <div class="modal-actions">
+            <button
+              class="btn btn-primary"
+              data-action="resumePause"
+            >
+              Resume
+            </button>
+            <button class="btn btn-secondary" data-action="exitToMenu">
+              Return to Map
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <section
+        id="scr-auth-passport"
+        class="panel panel-active panel-fullscreen bg-login"
+      >
+        <div class="modal-card">
+          <img
+            src="public/ui/studio-logo.webp"
+            alt="Ship-A-Long Games Studio"
+            class="studio-crest-img"
+          />
+          <img
+            src="public/ui/astoria-logo.webp"
+            alt="The Astoria Chronicles"
+            class="astoria-title-logo"
+          />
+          <div class="embark-sub">
+            <span class="embark-kicker">VIP Embarkation</span>
+            <span
+              >Enter your first name or nickname to board (saved only on this
+              device).</span
+            >
+          </div>
+
+          <input
+            type="text"
+            id="passenger-identity-input"
+            class="input-field"
+            placeholder="Passenger First Name"
+            data-enter="verifyIdentity"
+          />
+          <button
+            class="btn btn-primary btn-block"
+            data-action="verifyIdentity"
+          >
+            Board The Astoria
+          </button>
+        </div>
+      </section>
+
+      <section id="scr-intro" class="panel panel-sunset">
+        <div class="intro-card intro-card-floating">
+          <img
+            src="public/ui/astoria-logo.webp"
+            alt="The Astoria Chronicles"
+            class="astoria-title-logo astoria-logo-compact"
+          />
+          <div class="intro-copy-stack">
+            <p class="intro-line">Step aboard</p>
+            <p class="intro-ship-name">
+              <b><i>The Astoria</i></b>
+            </p>
+            <p class="intro-line intro-gap">
+              Join us on the gilded ocean liner carrying more than just VIP
+              guests.
+            </p>
+            <p class="intro-line intro-gap"><b>Sail Legendary Voyages.</b></p>
+            <p class="intro-line">
+              From sun-drenched Mediterranean harbours to glowing Arctic
+              icefjords.
+            </p>
+            <p class="intro-line intro-gap">
+              <i
+                >While uncovering friendship, the joy of cruising, and uncharted
+                mysteries.</i
+              >
+            </p>
+          </div>
+          <div class="intro-actions">
+            <button
+              class="btn btn-primary btn-wide"
+              data-action="playIntroVideo"
+            >
+              Step Aboard
+            </button>
+            <button
+              id="btn-resume-voyage"
+              class="btn btn-secondary btn-wide modal-hidden"
+              data-action="resumeVoyage"
+            >
+              Resume Voyage
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <section id="scr-video" class="panel panel-dark">
+        <video id="intro-cinematic" class="video-player" preload="auto">
+          <source src="public/ui/intro-video.mp4" type="video/mp4" />
+        </video>
+        <button class="skip-button" data-action="skipVideo">
+          Skip Prologue &#10132;
+        </button>
+      </section>
+
+    <section id="scr-scene-video" class="panel panel-dark"><video id="voyage-interlude-video" class="video-player" preload="auto"></video><div id="voyage-video-caption" class="map-guide-pill"><span id="txt-voyage-video-label">At Sea Interlude</span></div><button class="skip-button" data-action="skipVoyageVideo">Continue Voyage ➔</button></section>
+
+    <section id="scr-world-map" class="panel">
+        <div class="map-stage">
+          <div id="route-matrix-container" class="stage-layer"></div>
+          <div id="world-map-guide" class="map-guide-pill">
+            <span
+              >Chart Your Course: Tap any glowing pearl pin to set sail.<br />We
+              recommend beginning with The Sapphire Chronicle</span
+            ><button type="button" data-action="dismissParent">
+              ✕
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <section id="scr-navigation" class="panel">
+        <div class="map-stage">
+          <div id="navigation-canvas" class="stage-layer">
+            <div id="vessel-sprite" class="vessel-sprite"></div>
+          </div>
+        </div>
+        <button
+          id="btn-manual-entry"
+          class="btn btn-primary anchor-button modal-hidden"
+          data-action="enterPort"
+        >
+          Resume Journey
+        </button>
+
+        <div id="ovr-arrival" class="modal modal-hidden modal-front">
+          <div class="modal-card">
+            <h3 id="txt-arrival-title" class="modal-heading">
+              Port Horizon Reached
+            </h3>
+            <p class="modal-body">
+              Will you drop anchor here or stay onboard your vessel?
+            </p>
+            <div class="modal-actions">
+              <button class="btn btn-primary" data-action="enterPort">
+                Enter Port
+              </button>
+              <button
+                class="btn btn-secondary"
+                data-action="hideArrival"
+              >
+                Stay Onboard
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="scr-story" class="panel">
+        <div class="story-book">
+          <div id="txt-story-body" class="story-pane">
+            <h2 id="txt-story-heading" class="story-heading"></h2>
+            <div id="txt-story-content-box" class="story-content"></div>
+          </div>
+          <div class="story-actions">
+            <button
+              class="btn btn-primary"
+              data-action="advanceToChallenge"
+            >
+              Continue
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <section id="scr-challenge" class="panel">
+        <div id="hog-viewport" class="hog-canvas"></div>
+        <div id="ui-tray-container" class="hog-tray">
+          <div class="hog-tray-left">
+            <ul id="list-manifest" class="hog-tray-list"></ul>
+          </div>
+          <div class="hog-tray-right">
+            <button
+              id="btn-hint"
+              class="hint-button"
+              data-action="triggerHint"
+            >
+              <div class="hint-button-radial-fill"></div>
+              <span class="hint-button-label">Hint</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <section id="scr-rewards" class="panel">
+        <div class="modal-card">
+          <h3 class="modal-heading">Port Excursion Complete</h3>
+          <p class="modal-body">
+            Your discoveries have been recorded in the ship's logbook.
+          </p>
+          <div class="modal-actions">
+            <button
+              class="btn btn-primary"
+              data-action="completePortSequence"
+            >
+              Set Sail
+            </button>
+          </div>
+        </div>
+      </section>
+      <section id="scr-shop" class="panel panel-sunset">
+        <div class="shop-wrapper">
+          <aside class="shop-sidebar">
+            <h4 class="shop-sidebar-heading">My Collections</h4>
+            <button
+              class="btn btn-secondary btn-block"
+              data-action="shopCollection" data-arg="club"
+            >
+              Astoria Club Rank
+            </button>
+            <button
+              class="btn btn-secondary btn-block"
+              data-action="shopCollection" data-arg="badges"
+            >
+              Astoria Club Pin
+            </button>
+            <button
+              class="btn btn-secondary btn-block"
+              data-action="shopCollection" data-arg="trophies"
+            >
+              Route Trophies
+            </button>
+            <button
+              class="btn btn-secondary btn-block"
+              data-action="shopCollection" data-arg="ducks"
+            >
+              Cruising Ducks
+            </button>
+            <button
+              class="btn btn-secondary btn-block"
+              data-action="shopCollection" data-arg="souvenirs"
+            >
+              My Souvenirs
+            </button>
+            <h4 class="shop-sidebar-heading">Boutiques</h4>
+            <button
+              class="btn btn-secondary btn-block"
+              data-action="shopBoutique" data-arg="estanteria"
+            >
+              Estantería de Mar
+            </button>
+            <button
+              class="btn btn-secondary btn-block"
+              data-action="shopBoutique" data-arg="astoria"
+            >
+              The Astoria
+            </button>
+            <button
+              class="btn btn-secondary btn-block"
+              data-action="shopBoutique" data-arg="blue"
+            >
+              The Sapphire Boutique
+            </button>
+            <button
+              class="btn btn-secondary btn-block"
+              data-action="shopBoutique" data-arg="pearl"
+            >
+              The Borealis Boutique
+            </button>
+            <button
+              class="btn btn-secondary btn-block"
+              data-action="shopBoutique" data-arg="coral"
+            >
+              The Coral Sea Boutique
+            </button>
+            <button
+              class="btn btn-secondary btn-block"
+              data-action="shopBoutique" data-arg="emerald"
+            >
+              The Emerald Boutique
+            </button>
+            <button
+              class="btn btn-secondary btn-block"
+              data-action="shopBoutique" data-arg="cobalt"
+            >
+              The Cobalt Boutique
+            </button>
+
+            <button
+              class="btn btn-secondary btn-block"
+              data-action="shopBoutique" data-arg="amber"
+            >
+              The Amber Boutique
+            </button>
+            <button
+              class="btn btn-secondary btn-block"
+              data-action="shopBoutique" data-arg="solis"
+            >
+              The Solis Boutique
+            </button>
+            <button
+              class="btn btn-secondary btn-block"
+              data-action="shopBoutique" data-arg="gold"
+            >
+              The Gold Boutique
+            </button>
+          </aside>
+          <main class="shop-content">
+            <header class="shop-content-header">
+              <h2 id="txt-shop-title" class="shop-content-title">
+                Estantería de Mar
+              </h2>
+            </header>
+            <div id="shop-items-grid" class="shop-content-grid"></div>
+          </main>
+        </div>
+      </section>
+
+      <section id="scr-tictactoe-view" class="panel bg-tictactoe">
+        <div class="minigame-container">
+          <h3 class="ttt-banner">High Tea Tic-Tac-Toe</h3>
+          <h4 id="ttt-turn-indicator" class="ttt-turn-banner">
+            Your Turn (Teacup)
+          </h4>
+          <div id="tictactoe-board-grid" class="ttt-grid"></div>
+
+          <button
+            id="btn-ttt-replay"
+            class="btn btn-primary modal-hidden replay-button"
+            data-action="initTicTacToe"
+          >
+            Play Again
+          </button>
+        </div>
+      </section>
+
+      <section id="scr-trivia-view" class="panel bg-trivia">
+        <div class="minigame-container">
+          <h3 class="ttt-banner">Poolside Trivia</h3>
+          <div class="trivia-card">
+            <h3 id="txt-trivia-question" class="trivia-question">
+              Loading Question...
+            </h3>
+            <div id="trivia-options-box" class="trivia-options"></div>
+            <div class="trivia-footer">
+              <button
+                class="btn btn-secondary flex-button"
+                data-action="advanceTrivia" data-arg="true"
+              >
+                Skip
+              </button>
+              <button
+                id="btn-trivia-next"
+                class="btn btn-primary flex-button"
+                data-action="advanceTrivia" data-arg="false"
+              >
+                Next Question &#10132;
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="scr-memory-view" class="panel bg-memory">
+        <div class="minigame-container">
+          <h3 class="ttt-banner">Palm Court Memory Match</h3>
+          <div id="memory-board-grid" class="memory-grid"></div>
+
+          <button
+            id="btn-memory-replay"
+            class="btn btn-primary modal-hidden replay-button"
+            data-action="initMemory"
+          >
+            Play Again
+          </button>
+        </div>
+      </section>
+      <section id="scr-jigsaw" class="panel panel-sunset">
+        <div class="jigsaw-parlor-wrap">
+          <div class="jigsaw-header-bar">
+            <h3 class="jigsaw-title">Promenade Jigsaw Parlor</h3>
+            <div class="jigsaw-controls">
+              <select
+                id="jigsaw-scene-select"
+                class="btn btn-secondary jigsaw-select"
+                data-change="jigsawScene"
+              >
+                <option value="public/hog/blue/backgrounds/barcelona-a.webp">
+                  Barcelona Harbour (Sapphire)
+                </option>
+                <option value="public/hog/blue/backgrounds/venice-b.webp">
+                  Venice Rialto Gondola (Sapphire)
+                </option>
+                <option value="public/hog/blue/backgrounds/mykonos-d.webp">
+                  Movies Under Mykonos Starlight (Sapphire)
+                </option>
+                <option value="public/hog/pearl/backgrounds/reykjavik-b.webp">
+                  Iceland Blue Lagoon (Borealis)
+                </option>
+                <option value="public/hog/pearl/backgrounds/ilulissat-a.webp">
+                  Ilulissat Icefjord (Borealis)
+                </option>
+                <option value="public/hog/pearl/backgrounds/svalbard-b.webp">
+                  Svalbard Husky Sledding (Borealis)
+                </option>
+                <option value="public/hog/emerald/backgrounds/amsterdam-d.webp">
+                  Zaanse Schans Windmills (Emerald)
+                </option>
+                <option
+                  value="public/hog/emerald/backgrounds/bruges-paris-c.webp"
+                >
+                  Paris Seine &amp; Eiffel Tower (Emerald)
+                </option>
+                <option
+                  value="public/hog/emerald/backgrounds/skye-hebrides-a.webp"
+                >
+                  Glenfinnan Viaduct Train (Emerald)
+                </option>
+                <option value="public/hog/coral/backgrounds/sydney-d.webp">
+                  Sydney Opera House &amp; Bridge (Coral)
+                </option>
+                <option value="public/hog/coral/backgrounds/pines-a.webp">
+                  Isle of Pines Lagoon (Coral)
+                </option>
+                <option value="public/hog/coral/backgrounds/tahiti-e.webp">
+                  Moorea Starlit Pier (Coral)
+                </option>
+                <option value="public/hog/cobalt/backgrounds/milford-c.webp">
+                  Fiordland Glacier Helicopter (Cobalt)
+                </option>
+                <option value="public/hog/cobalt/backgrounds/deception-c.webp">
+                  Antarctic Ice Diving (Cobalt)
+                </option>
+                <option value="public/hog/cobalt/backgrounds/lemaire-c.webp">
+                  Lemaire Whale &amp; Ice Arch (Cobalt)
+                </option>
+                <option value="public/hog/amber/backgrounds/stavanger-b.webp">
+                  Lysefjord Pulpit Rock (Amber)
+                </option>
+                <option value="public/hog/amber/backgrounds/lofoten-a.webp">
+                  Reine Lofoten Cabins (Amber)
+                </option>
+                <option value="public/hog/amber/backgrounds/skagen-b.webp">
+                  Skagen Two Seas Meet (Amber)
+                </option>
+                <option value="public/hog/gold/backgrounds/giza-a.webp">
+                  Giza Great Pyramids (Gold)
+                </option>
+                <option value="public/hog/gold/backgrounds/aswan-a.webp">
+                  Aswan Old Cataract Terrace (Gold)
+                </option>
+                <option value="public/hog/solis/backgrounds/machu-picchu-a.webp">
+                  Machu Picchu Intihuatana (Solis)
+                </option>
+                <option value="public/hog/solis/backgrounds/santarem-a.webp">
+                  Amazon Meeting of Waters (Solis)
+                </option>
+              </select>
+
+              <button
+                class="btn btn-primary jigsaw-btn"
+                data-action="jigsawGhost"
+              >
+                Preview Guide
+              </button>
+              <button
+                class="btn btn-secondary jigsaw-btn"
+                data-action="jigsawShuffle"
+              >
+                Shuffle
+              </button>
+              <button
+                class="btn btn-secondary jigsaw-btn"
+                data-action="closeView"
+              >
+                Back
+              </button>
+            </div>
+          </div>
+          <p class="jigsaw-howto-hint">
+            How to Play: Tap a piece in the tray to select it, then tap its
+            matching spot on the board (or drag on desktop).
+          </p>
+          <div class="jigsaw-main-grid">
+            <div id="jigsaw-board-frame" class="jigsaw-board-frame">
+              <img
+                id="jigsaw-ghost-bg"
+                class="jigsaw-ghost-img"
+                src=""
+                alt="Puzzle Guide"
+              />
+              <div id="jigsaw-slots-layer" class="jigsaw-slots-layer"></div>
+            </div>
+            <div id="jigsaw-tray-box" class="jigsaw-tray-box"></div>
+          </div>
+        </div>
+      </section>
+
+      <section id="scr-library" class="panel panel-sunset">
+        <div class="shop-wrapper">
+          <aside class="shop-sidebar">
+            <h4 class="shop-sidebar-heading">Library Catalog</h4>
+            <button
+              class="btn btn-secondary btn-block"
+              data-action="libraryTab" data-arg="shop"
+            >
+              The Astoria Novels
+            </button>
+            <button
+              class="btn btn-secondary btn-block"
+              data-action="libraryTab" data-arg="vault"
+            >
+              My Collection
+            </button>
+            <button
+              class="btn btn-secondary btn-block"
+              data-action="libraryTab" data-arg="memories"
+            >
+              Character Memories
+            </button>
+            <h4 class="shop-sidebar-heading">The Astoria Gazette</h4>
+            <button
+              class="btn btn-secondary btn-block"
+              data-action="libraryGazette" data-arg="blue"
+            >
+              The Sapphire Gazette
+            </button>
+            <button
+              class="btn btn-secondary btn-block"
+              data-action="libraryGazette" data-arg="pearl"
+            >
+              The Borealis Gazette
+            </button>
+            <button
+              class="btn btn-secondary btn-block"
+              data-action="libraryGazette" data-arg="coral"
+            >
+              The Coral Sea Gazette
+            </button>
+            <button
+              class="btn btn-secondary btn-block"
+              data-action="libraryGazette" data-arg="emerald"
+            >
+              The Emerald Gazette
+            </button>
+            <button
+              class="btn btn-secondary btn-block"
+              data-action="libraryGazette" data-arg="cobalt"
+            >
+              The Cobalt Gazette
+            </button>
+            <button
+              class="btn btn-secondary btn-block"
+              data-action="libraryGazette" data-arg="amber"
+            >
+              The Amber Gazette
+            </button>
+            <button
+              class="btn btn-secondary btn-block"
+              data-action="libraryGazette" data-arg="solis"
+            >
+              The Solis Gazette
+            </button>
+            <button
+              class="btn btn-secondary btn-block"
+              data-action="libraryGazette" data-arg="gold"
+            >
+              The Gold Gazette
+            </button>
+            <h4 class="shop-sidebar-heading">Onboard Menus</h4>
+            <button
+              class="btn btn-secondary btn-block"
+              data-action="libraryMenu" data-arg="dining"
+            >
+              Grand Saloon Dining
+            </button>
+            <button
+              class="btn btn-secondary btn-block"
+              data-action="libraryMenu" data-arg="spa"
+            >
+              Thermal Spa Sanctuary
+            </button>
+          </aside>
+          <main class="shop-content">
+            <header class="shop-content-header">
+              <h2 id="txt-library-panel-title" class="shop-content-title">
+                Ship's Library
+              </h2>
+              <select
+                id="library-day-select"
+                class="btn btn-secondary"
+                hidden
+                data-change="libraryDay"
+              ></select>
+            </header>
+            <div id="library-items-grid" class="shop-content-grid"></div>
+          </main>
+        </div>
+      </section>
+
+      <section id="scr-reader" class="panel">
+        <div class="story-book">
+          <div class="story-pane story-book-pane-reader">
+            <h2 id="txt-reader-title" class="story-heading">
+              Novel Volume Archive
+            </h2>
+            <p id="txt-reader-content" class="reader-text"></p>
+          </div>
+
+          <div class="reader-footer">
+            <button
+              class="btn btn-secondary"
+              data-action="libraryTurnPage" data-arg="-1"
+            >
+              &#8592; Previous
+            </button>
+            <span id="txt-reader-page-number" class="reader-page-label">
+              Page 1
+            </span>
+            <div class="reader-actions">
+              <button
+                class="btn btn-primary"
+                data-action="libraryTurnPage" data-arg="1"
+              >
+                Next Page &#8594;
+              </button>
+              <button
+                class="btn btn-gold"
+                data-action="changePanel" data-arg="library"
+              >
+                Close Book
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <script src="vendor/d3.min.js" defer></script>
+  <script src="vendor/topojson-client.min.js" defer></script>
+  <script type="module" src="src/main.js"></script>
+  </body>
+</html>

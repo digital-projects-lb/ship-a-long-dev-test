@@ -1,0 +1,68 @@
+{
+  "booksCatalog": [
+    {
+      "id": "novel_blue",
+      "name": "The Sapphire Chronicle:<br /><em>Secrets of the Astorine</em>",
+      "file": "data/books/book-blue.json",
+      "image": "public/ui/book/cover-blue.webp",
+      "price": 2000,
+      "type": "points"
+    },
+    {
+      "id": "novel_pearl",
+      "name": "The Borealis Chronicle:<br /><em>Postcards to Honningsvåg</em>",
+      "file": "data/books/book-pearl.json",
+      "image": "public/ui/book/cover-pearl.webp",
+      "price": 2000,
+      "type": "points"
+    },
+    {
+      "id": "novel_coral",
+      "name": "The Coral Sea Chronicle:<br /><em>Tides of the Conservatory</em>",
+      "file": "data/books/book-coral.json",
+      "image": "public/ui/book/cover-coral.webp",
+      "price": 2000,
+      "type": "points"
+    },
+    {
+      "id": "novel_emerald",
+      "name": "The Emerald Chronicle:<br /><em>Knots of the North</em>",
+      "file": "data/books/book-emerald.json",
+      "image": "public/ui/book/cover-emerald.webp",
+      "price": 2000,
+      "type": "points"
+    },
+    {
+      "id": "novel_cobalt",
+      "name": "The Cobalt Chronicle:<br /><em>Midnight Chessboard</em>",
+      "file": "data/books/book-cobalt.json",
+      "image": "public/ui/book/cover-cobalt.webp",
+      "price": 2000,
+      "type": "points"
+    },
+    {
+      "id": "novel_amber",
+      "name": "The Amber Chronicle:<br /><em>Golden Silk</em>",
+      "file": "data/books/book-amber.json",
+      "image": "public/ui/book/cover-amber.webp",
+      "price": 2000,
+      "type": "points"
+    },
+    {
+      "id": "novel_solis",
+      "name": "The Solis Chronicle:<br /><em>Under Equatorial Skies</em>",
+      "file": "data/books/book-solis.json",
+      "image": "public/ui/book/cover-solis.webp",
+      "price": 2000,
+      "type": "points"
+    },
+    {
+      "id": "novel_gold",
+      "name": "The Gold Chronicle:<br /><em>The Erythraean Compendium</em>",
+      "file": "data/books/book-gold.json",
+      "image": "public/ui/book/cover-gold.webp",
+      "price": 2000,
+      "type": "points"
+    }
+  ]
+}

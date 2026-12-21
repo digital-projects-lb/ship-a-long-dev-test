@@ -1,0 +1,2274 @@
+{
+  "nuuk": [
+    {
+      "bg": "public/hog/pearl/backgrounds/nuuk-a.webp",
+      "objects": [
+        {
+          "id": "prl_nuk_s1_0",
+          "name": "Postcard Bundle",
+          "img": "public/hog/pearl/ho/nuuk-000.webp",
+          "x": 175,
+          "y": 160,
+          "w": 68,
+          "h": 56
+        },
+        {
+          "id": "prl_nuk_s1_1",
+          "name": "Carved Polar Bear Charm",
+          "img": "public/hog/pearl/ho/nuuk-001.webp",
+          "x": 427,
+          "y": 293,
+          "w": 72,
+          "h": 58
+        },
+        {
+          "id": "prl_nuk_s1_2",
+          "name": "Arctic Almanac",
+          "img": "public/hog/pearl/ho/nuuk-002.webp",
+          "x": 699,
+          "y": 236,
+          "w": 70,
+          "h": 56
+        },
+        {
+          "id": "prl_nuk_s1_3",
+          "name": "Soapstone Seal",
+          "img": "public/hog/pearl/ho/nuuk-003.webp",
+          "x": 881,
+          "y": 339,
+          "w": 74,
+          "h": 60
+        },
+        {
+          "id": "prl_nuk_s1_4",
+          "name": "Table Globe",
+          "img": "public/hog/pearl/ho/nuuk-004.webp",
+          "x": 313,
+          "y": 432,
+          "w": 76,
+          "h": 58
+        }
+      ]
+    },
+    {
+      "bg": "public/hog/pearl/backgrounds/nuuk-b.webp",
+      "objects": [
+        {
+          "id": "prl_nuk_s2_0",
+          "name": "Pearl Sketch",
+          "img": "public/hog/pearl/ho/nuuk-005.webp",
+          "x": 433,
+          "y": 299,
+          "w": 72,
+          "h": 58
+        },
+        {
+          "id": "prl_nuk_s2_1",
+          "name": "Cloudberry Mug",
+          "img": "public/hog/pearl/ho/nuuk-006.webp",
+          "x": 705,
+          "y": 212,
+          "w": 70,
+          "h": 56
+        },
+        {
+          "id": "prl_nuk_s2_2",
+          "name": "Cardamom Buns",
+          "img": "public/hog/pearl/ho/nuuk-007.webp",
+          "x": 887,
+          "y": 345,
+          "w": 74,
+          "h": 60
+        },
+        {
+          "id": "prl_nuk_s2_3",
+          "name": "Knit Mittens",
+          "img": "public/hog/pearl/ho/nuuk-008.webp",
+          "x": 319,
+          "y": 438,
+          "w": 76,
+          "h": 58
+        },
+        {
+          "id": "prl_nuk_s2_4",
+          "name": "Cloudberry Compote Bowl",
+          "img": "public/hog/pearl/ho/nuuk-009.webp",
+          "x": 176,
+          "y": 171,
+          "w": 68,
+          "h": 56
+        }
+      ]
+    },
+    {
+      "bg": "public/hog/pearl/backgrounds/nuuk-c.webp",
+      "objects": [
+        {
+          "id": "prl_nuk_s3_0",
+          "name": "Baffin Chart",
+          "img": "public/hog/pearl/ho/nuuk-010.webp",
+          "x": 666,
+          "y": 218,
+          "w": 70,
+          "h": 56
+        },
+        {
+          "id": "prl_nuk_s3_1",
+          "name": "Borealis Book",
+          "img": "public/hog/pearl/ho/nuuk-011.webp",
+          "x": 893,
+          "y": 351,
+          "w": 74,
+          "h": 60
+        },
+        {
+          "id": "prl_nuk_s3_2",
+          "name": "Wooden Paddle",
+          "img": "public/hog/pearl/ho/nuuk-012.webp",
+          "x": 325,
+          "y": 414,
+          "w": 76,
+          "h": 58
+        },
+        {
+          "id": "prl_nuk_s3_3",
+          "name": "Brass Spyglass",
+          "img": "public/hog/pearl/ho/nuuk-013.webp",
+          "x": 182,
+          "y": 177,
+          "w": 68,
+          "h": 56
+        },
+        {
+          "id": "prl_nuk_s3_4",
+          "name": "Knitted Beanie",
+          "img": "public/hog/pearl/ho/nuuk-014.webp",
+          "x": 434,
+          "y": 280,
+          "w": 72,
+          "h": 58
+        }
+      ]
+    },
+    {
+      "bg": "public/hog/pearl/backgrounds/nuuk-d.webp",
+      "objects": [
+        {
+          "id": "prl_nuk_s4_0",
+          "name": "Cloudberry Fizz",
+          "img": "public/hog/pearl/ho/nuuk-015.webp",
+          "x": 899,
+          "y": 357,
+          "w": 74,
+          "h": 60
+        },
+        {
+          "id": "prl_nuk_s4_1",
+          "name": "Brass Trumpet",
+          "img": "public/hog/pearl/ho/nuuk-016.webp",
+          "x": 331,
+          "y": 420,
+          "w": 76,
+          "h": 58
+        },
+        {
+          "id": "prl_nuk_s4_2",
+          "name": "Festoon Bulb",
+          "img": "public/hog/pearl/ho/nuuk-017.webp",
+          "x": 188,
+          "y": 183,
+          "w": 68,
+          "h": 56
+        },
+        {
+          "id": "prl_nuk_s4_3",
+          "name": "Wooden Nuuk Harbour House",
+          "img": "public/hog/pearl/ho/nuuk-018.webp",
+          "x": 440,
+          "y": 286,
+          "w": 72,
+          "h": 58
+        },
+        {
+          "id": "prl_nuk_s4_4",
+          "name": "Baffin Map",
+          "img": "public/hog/pearl/ho/nuuk-019.webp",
+          "x": 667,
+          "y": 229,
+          "w": 70,
+          "h": 56
+        }
+      ]
+    }
+  ],
+  "ilulissat": [
+    {
+      "bg": "public/hog/pearl/backgrounds/ilulissat-a.webp",
+      "objects": [
+        {
+          "id": "ilu_s1_0",
+          "name": "Boarding Pass",
+          "img": "public/hog/pearl/ho/ilulissat-000.webp",
+          "x": 175,
+          "y": 160,
+          "w": 68,
+          "h": 56
+        },
+        {
+          "id": "ilu_s1_1",
+          "name": "Captain's Cap",
+          "img": "public/hog/pearl/ho/ilulissat-001.webp",
+          "x": 427,
+          "y": 293,
+          "w": 72,
+          "h": 58
+        },
+        {
+          "id": "ilu_s1_2",
+          "name": "Astoria Lifebuoy",
+          "img": "public/hog/pearl/ho/ilulissat-002.webp",
+          "x": 699,
+          "y": 236,
+          "w": 70,
+          "h": 56
+        },
+        {
+          "id": "ilu_s1_3",
+          "name": "Carved Bone Ulu Knife",
+          "img": "public/hog/pearl/ho/ilulissat-003.webp",
+          "x": 881,
+          "y": 339,
+          "w": 74,
+          "h": 60
+        },
+        {
+          "id": "ilu_s1_4",
+          "name": "Ship Bell",
+          "img": "public/hog/pearl/ho/ilulissat-004.webp",
+          "x": 313,
+          "y": 432,
+          "w": 76,
+          "h": 58
+        }
+      ]
+    },
+    {
+      "bg": "public/hog/pearl/backgrounds/ilulissat-b.webp",
+      "objects": [
+        {
+          "id": "ilu_s2_0",
+          "name": "Glacial Bucket",
+          "img": "public/hog/pearl/ho/ilulissat-005.webp",
+          "x": 433,
+          "y": 299,
+          "w": 72,
+          "h": 58
+        },
+        {
+          "id": "ilu_s2_1",
+          "name": "Specimen Jars",
+          "img": "public/hog/pearl/ho/ilulissat-006.webp",
+          "x": 705,
+          "y": 212,
+          "w": 70,
+          "h": 56
+        },
+        {
+          "id": "ilu_s2_2",
+          "name": "1967 Logbook",
+          "img": "public/hog/pearl/ho/ilulissat-007.webp",
+          "x": 887,
+          "y": 345,
+          "w": 74,
+          "h": 60
+        },
+        {
+          "id": "ilu_s2_3",
+          "name": "Aurora Glass Paperweight",
+          "img": "public/hog/pearl/ho/ilulissat-008.webp",
+          "x": 319,
+          "y": 438,
+          "w": 76,
+          "h": 58
+        },
+        {
+          "id": "ilu_s2_4",
+          "name": "Coiled Rope",
+          "img": "public/hog/pearl/ho/ilulissat-009.webp",
+          "x": 176,
+          "y": 171,
+          "w": 68,
+          "h": 56
+        }
+      ]
+    },
+    {
+      "bg": "public/hog/pearl/backgrounds/ilulissat-c.webp",
+      "objects": [
+        {
+          "id": "ilu_s3_0",
+          "name": "Vintage Camera",
+          "img": "public/hog/pearl/ho/ilulissat-010.webp",
+          "x": 666,
+          "y": 218,
+          "w": 70,
+          "h": 56
+        },
+        {
+          "id": "ilu_s3_1",
+          "name": "Whale Almanac",
+          "img": "public/hog/pearl/ho/ilulissat-011.webp",
+          "x": 893,
+          "y": 351,
+          "w": 74,
+          "h": 60
+        },
+        {
+          "id": "ilu_s3_2",
+          "name": "Thermos Flask",
+          "img": "public/hog/pearl/ho/ilulissat-012.webp",
+          "x": 325,
+          "y": 414,
+          "w": 76,
+          "h": 58
+        },
+        {
+          "id": "ilu_s3_3",
+          "name": "Glacial Ice Crystal",
+          "img": "public/hog/pearl/ho/ilulissat-013.webp",
+          "x": 182,
+          "y": 177,
+          "w": 68,
+          "h": 56
+        },
+        {
+          "id": "ilu_s3_4",
+          "name": "Folded Blanket",
+          "img": "public/hog/pearl/ho/ilulissat-014.webp",
+          "x": 434,
+          "y": 280,
+          "w": 72,
+          "h": 58
+        }
+      ]
+    },
+    {
+      "bg": "public/hog/pearl/backgrounds/ilulissat-d.webp",
+      "objects": [
+        {
+          "id": "ilu_s4_0",
+          "name": "Glacial Silt Vial",
+          "img": "public/hog/pearl/ho/ilulissat-015.webp",
+          "x": 899,
+          "y": 357,
+          "w": 74,
+          "h": 60
+        },
+        {
+          "id": "ilu_s4_1",
+          "name": "Herbal Teapot",
+          "img": "public/hog/pearl/ho/ilulissat-016.webp",
+          "x": 331,
+          "y": 420,
+          "w": 76,
+          "h": 58
+        },
+        {
+          "id": "ilu_s4_2",
+          "name": "Rolled Towels",
+          "img": "public/hog/pearl/ho/ilulissat-017.webp",
+          "x": 188,
+          "y": 183,
+          "w": 68,
+          "h": 56
+        },
+        {
+          "id": "ilu_s4_3",
+          "name": "Iceberg Postcard",
+          "img": "public/hog/pearl/ho/ilulissat-018.webp",
+          "x": 440,
+          "y": 286,
+          "w": 72,
+          "h": 58
+        },
+        {
+          "id": "ilu_s4_4",
+          "name": "Cedar Ladle",
+          "img": "public/hog/pearl/ho/ilulissat-019.webp",
+          "x": 667,
+          "y": 229,
+          "w": 70,
+          "h": 56
+        }
+      ]
+    }
+  ],
+  "qaanaaq_igloo": [
+    {
+      "bg": "public/hog/pearl/backgrounds/qaanaaq-a.webp",
+      "objects": [
+        {
+          "id": "qaa_s1_0",
+          "name": "Glowing Snow Igloo Model",
+          "img": "public/hog/pearl/ho/qaanaaq-000.webp",
+          "x": 175,
+          "y": 160,
+          "w": 68,
+          "h": 58
+        },
+        {
+          "id": "qaa_s1_1",
+          "name": "Igloo Key Tag",
+          "img": "public/hog/pearl/ho/qaanaaq-001.webp",
+          "x": 427,
+          "y": 293,
+          "w": 72,
+          "h": 62
+        },
+        {
+          "id": "qaa_s1_2",
+          "name": "Star Chart",
+          "img": "public/hog/pearl/ho/qaanaaq-002.webp",
+          "x": 699,
+          "y": 236,
+          "w": 70,
+          "h": 56
+        },
+        {
+          "id": "qaa_s1_3",
+          "name": "Fur Earmuffs",
+          "img": "public/hog/pearl/ho/qaanaaq-003.webp",
+          "x": 881,
+          "y": 339,
+          "w": 74,
+          "h": 60
+        },
+        {
+          "id": "qaa_s1_4",
+          "name": "Snowshoes",
+          "img": "public/hog/pearl/ho/qaanaaq-004.webp",
+          "x": 313,
+          "y": 432,
+          "w": 76,
+          "h": 58
+        }
+      ]
+    },
+    {
+      "bg": "public/hog/pearl/backgrounds/qaanaaq-b.webp",
+      "objects": [
+        {
+          "id": "qaa_s2_0",
+          "name": "Iron Sand Vial",
+          "img": "public/hog/pearl/ho/qaanaaq-005.webp",
+          "x": 433,
+          "y": 299,
+          "w": 72,
+          "h": 58
+        },
+        {
+          "id": "qaa_s2_1",
+          "name": "Hurricane Lamp",
+          "img": "public/hog/pearl/ho/qaanaaq-006.webp",
+          "x": 705,
+          "y": 212,
+          "w": 70,
+          "h": 58
+        },
+        {
+          "id": "qaa_s2_2",
+          "name": "Postcard Pad",
+          "img": "public/hog/pearl/ho/qaanaaq-007.webp",
+          "x": 887,
+          "y": 345,
+          "w": 74,
+          "h": 60
+        },
+        {
+          "id": "qaa_s2_3",
+          "name": "Dog-Sled Collar",
+          "img": "public/hog/pearl/ho/qaanaaq-008.webp",
+          "x": 319,
+          "y": 438,
+          "w": 76,
+          "h": 58
+        },
+        {
+          "id": "qaa_s2_4",
+          "name": "Inukshuk Cairn",
+          "img": "public/hog/pearl/ho/qaanaaq-009.webp",
+          "x": 176,
+          "y": 171,
+          "w": 68,
+          "h": 56
+        }
+      ]
+    },
+    {
+      "bg": "public/hog/pearl/backgrounds/qaanaaq-c.webp",
+      "objects": [
+        {
+          "id": "qaa_s3_0",
+          "name": "Berry Cordial",
+          "img": "public/hog/pearl/ho/qaanaaq-010.webp",
+          "x": 666,
+          "y": 218,
+          "w": 70,
+          "h": 56
+        },
+        {
+          "id": "qaa_s3_1",
+          "name": "Beaded Collar",
+          "img": "public/hog/pearl/ho/qaanaaq-011.webp",
+          "x": 893,
+          "y": 351,
+          "w": 74,
+          "h": 60
+        },
+        {
+          "id": "qaa_s3_2",
+          "name": "Sheepskin Pelt",
+          "img": "public/hog/pearl/ho/qaanaaq-012.webp",
+          "x": 325,
+          "y": 414,
+          "w": 76,
+          "h": 58
+        },
+        {
+          "id": "qaa_s3_3",
+          "name": "Hanging Lantern",
+          "img": "public/hog/pearl/ho/qaanaaq-013.webp",
+          "x": 182,
+          "y": 177,
+          "w": 68,
+          "h": 56
+        },
+        {
+          "id": "qaa_s3_4",
+          "name": "Star Stone Chart",
+          "img": "public/hog/pearl/ho/qaanaaq-014.webp",
+          "x": 434,
+          "y": 280,
+          "w": 72,
+          "h": 58
+        }
+      ]
+    },
+    {
+      "bg": "public/hog/pearl/backgrounds/qaanaaq-d.webp",
+      "objects": [
+        {
+          "id": "qaa_s4_0",
+          "name": "Brass Telescope",
+          "img": "public/hog/pearl/ho/qaanaaq-015.webp",
+          "x": 899,
+          "y": 357,
+          "w": 74,
+          "h": 60
+        },
+        {
+          "id": "qaa_s4_1",
+          "name": "Hot Chocolate",
+          "img": "public/hog/pearl/ho/qaanaaq-016.webp",
+          "x": 331,
+          "y": 420,
+          "w": 76,
+          "h": 58
+        },
+        {
+          "id": "qaa_s4_2",
+          "name": "Aurora Sketch",
+          "img": "public/hog/pearl/ho/qaanaaq-017.webp",
+          "x": 188,
+          "y": 183,
+          "w": 68,
+          "h": 56
+        },
+        {
+          "id": "qaa_s4_3",
+          "name": "Plaid Throw",
+          "img": "public/hog/pearl/ho/qaanaaq-018.webp",
+          "x": 440,
+          "y": 286,
+          "w": 72,
+          "h": 58
+        },
+        {
+          "id": "qaa_s4_4",
+          "name": "Soapstone Star Amulet",
+          "img": "public/hog/pearl/ho/qaanaaq-019.webp",
+          "x": 667,
+          "y": 229,
+          "w": 70,
+          "h": 56
+        }
+      ]
+    }
+  ],
+  "pond_inlet": [
+    {
+      "bg": "public/hog/pearl/backgrounds/pond-inlet-a.webp",
+      "objects": [
+        {
+          "id": "pnd_s1_0",
+          "name": "Snowy Owl Pin",
+          "img": "public/hog/pearl/ho/pond-inlet-000.webp",
+          "x": 175,
+          "y": 160,
+          "w": 68,
+          "h": 56
+        },
+        {
+          "id": "pnd_s1_1",
+          "name": "Tundra Berry Sprig",
+          "img": "public/hog/pearl/ho/pond-inlet-001.webp",
+          "x": 427,
+          "y": 293,
+          "w": 72,
+          "h": 58
+        },
+        {
+          "id": "pnd_s1_2",
+          "name": "Thule Stone",
+          "img": "public/hog/pearl/ho/pond-inlet-002.webp",
+          "x": 699,
+          "y": 236,
+          "w": 70,
+          "h": 56
+        },
+        {
+          "id": "pnd_s1_3",
+          "name": "Field Notebook",
+          "img": "public/hog/pearl/ho/pond-inlet-003.webp",
+          "x": 881,
+          "y": 339,
+          "w": 74,
+          "h": 84
+        },
+        {
+          "id": "pnd_s1_4",
+          "name": "Yellow Submersible Model",
+          "img": "public/hog/pearl/ho/pond-inlet-004.webp",
+          "x": 313,
+          "y": 432,
+          "w": 76,
+          "h": 58
+        }
+      ]
+    },
+    {
+      "bg": "public/hog/pearl/backgrounds/pond-inlet-b.webp",
+      "objects": [
+        {
+          "id": "pnd_s2_0",
+          "name": "Borealis Oyster",
+          "img": "public/hog/pearl/ho/pond-inlet-005.webp",
+          "x": 433,
+          "y": 299,
+          "w": 72,
+          "h": 58
+        },
+        {
+          "id": "pnd_s2_1",
+          "name": "Sea Angel",
+          "img": "public/hog/pearl/ho/pond-inlet-006.webp",
+          "x": 705,
+          "y": 212,
+          "w": 70,
+          "h": 56
+        },
+        {
+          "id": "pnd_s2_2",
+          "name": "Kelp Frond",
+          "img": "public/hog/pearl/ho/pond-inlet-007.webp",
+          "x": 887,
+          "y": 345,
+          "w": 74,
+          "h": 60
+        },
+        {
+          "id": "pnd_s2_3",
+          "name": "Submersible Gauge",
+          "img": "public/hog/pearl/ho/pond-inlet-008.webp",
+          "x": 319,
+          "y": 438,
+          "w": 76,
+          "h": 62
+        },
+        {
+          "id": "pnd_s2_4",
+          "name": "Dive Torch",
+          "img": "public/hog/pearl/ho/pond-inlet-009.webp",
+          "x": 176,
+          "y": 171,
+          "w": 68,
+          "h": 56
+        }
+      ]
+    },
+    {
+      "bg": "public/hog/pearl/backgrounds/pond-inlet-c.webp",
+      "objects": [
+        {
+          "id": "pnd_s3_0",
+          "name": "Mesh Sample Bag",
+          "img": "public/hog/pearl/ho/pond-inlet-010.webp",
+          "x": 666,
+          "y": 218,
+          "w": 70,
+          "h": 56
+        },
+        {
+          "id": "pnd_s3_1",
+          "name": "Brass Dive Helmet",
+          "img": "public/hog/pearl/ho/pond-inlet-011.webp",
+          "x": 893,
+          "y": 351,
+          "w": 74,
+          "h": 60
+        },
+        {
+          "id": "pnd_s3_2",
+          "name": "Oyster Shell",
+          "img": "public/hog/pearl/ho/pond-inlet-012.webp",
+          "x": 325,
+          "y": 414,
+          "w": 76,
+          "h": 58
+        },
+        {
+          "id": "pnd_s3_3",
+          "name": "Dive Tool",
+          "img": "public/hog/pearl/ho/pond-inlet-013.webp",
+          "x": 182,
+          "y": 177,
+          "w": 68,
+          "h": 56
+        },
+        {
+          "id": "pnd_s3_4",
+          "name": "Marker Buoy",
+          "img": "public/hog/pearl/ho/pond-inlet-014.webp",
+          "x": 434,
+          "y": 280,
+          "w": 72,
+          "h": 58
+        }
+      ]
+    },
+    {
+      "bg": "public/hog/pearl/backgrounds/pond-inlet-d.webp",
+      "objects": [
+        {
+          "id": "pnd_s4_0",
+          "name": "Trivia Bell",
+          "img": "public/hog/pearl/ho/pond-inlet-015.webp",
+          "x": 899,
+          "y": 357,
+          "w": 74,
+          "h": 60
+        },
+        {
+          "id": "pnd_s4_1",
+          "name": "Scorecard Pad",
+          "img": "public/hog/pearl/ho/pond-inlet-016.webp",
+          "x": 331,
+          "y": 420,
+          "w": 76,
+          "h": 58
+        },
+        {
+          "id": "pnd_s4_2",
+          "name": "Spiced Nut Bowl",
+          "img": "public/hog/pearl/ho/pond-inlet-017.webp",
+          "x": 188,
+          "y": 183,
+          "w": 68,
+          "h": 56
+        },
+        {
+          "id": "pnd_s4_3",
+          "name": "Wooden Pedestal",
+          "img": "public/hog/pearl/ho/pond-inlet-018.webp",
+          "x": 440,
+          "y": 286,
+          "w": 72,
+          "h": 58
+        },
+        {
+          "id": "pnd_s4_4",
+          "name": "Pearl Necklace",
+          "img": "public/hog/pearl/ho/pond-inlet-019.webp",
+          "x": 667,
+          "y": 229,
+          "w": 70,
+          "h": 56
+        }
+      ]
+    }
+  ],
+  "baffin_crossing": [
+    {
+      "bg": "public/hog/pearl/backgrounds/baffin-a.webp",
+      "objects": [
+        {
+          "id": "baf_s1_0",
+          "name": "Labrador Mug",
+          "img": "public/hog/pearl/ho/baffin-000.webp",
+          "x": 175,
+          "y": 160,
+          "w": 68,
+          "h": 56
+        },
+        {
+          "id": "baf_s1_1",
+          "name": "Telephoto Camera",
+          "img": "public/hog/pearl/ho/baffin-001.webp",
+          "x": 427,
+          "y": 293,
+          "w": 72,
+          "h": 58
+        },
+        {
+          "id": "baf_s1_2",
+          "name": "Narwhal Charm",
+          "img": "public/hog/pearl/ho/baffin-002.webp",
+          "x": 699,
+          "y": 236,
+          "w": 70,
+          "h": 56
+        },
+        {
+          "id": "baf_s1_3",
+          "name": "Spiralled Narwhal Tusk",
+          "img": "public/hog/pearl/ho/baffin-003.webp",
+          "x": 881,
+          "y": 339,
+          "w": 74,
+          "h": 60
+        },
+        {
+          "id": "baf_s1_4",
+          "name": "Polar Scarf",
+          "img": "public/hog/pearl/ho/baffin-004.webp",
+          "x": 313,
+          "y": 432,
+          "w": 76,
+          "h": 58
+        }
+      ]
+    },
+    {
+      "bg": "public/hog/pearl/backgrounds/baffin-b.webp",
+      "objects": [
+        {
+          "id": "baf_s2_0",
+          "name": "Ice-Water Flask",
+          "img": "public/hog/pearl/ho/baffin-005.webp",
+          "x": 433,
+          "y": 299,
+          "w": 72,
+          "h": 58
+        },
+        {
+          "id": "baf_s2_1",
+          "name": "Pressed Kelp",
+          "img": "public/hog/pearl/ho/baffin-006.webp",
+          "x": 705,
+          "y": 212,
+          "w": 70,
+          "h": 56
+        },
+        {
+          "id": "baf_s2_2",
+          "name": "Ice Anchor",
+          "img": "public/hog/pearl/ho/baffin-007.webp",
+          "x": 887,
+          "y": 345,
+          "w": 74,
+          "h": 60
+        },
+        {
+          "id": "baf_s2_3",
+          "name": "Postcard Stack",
+          "img": "public/hog/pearl/ho/baffin-008.webp",
+          "x": 319,
+          "y": 438,
+          "w": 76,
+          "h": 58
+        },
+        {
+          "id": "baf_s2_4",
+          "name": "Blue Sealing Wax",
+          "img": "public/hog/pearl/ho/baffin-009.webp",
+          "x": 176,
+          "y": 171,
+          "w": 68,
+          "h": 56
+        }
+      ]
+    },
+    {
+      "bg": "public/hog/pearl/backgrounds/baffin-c.webp",
+      "objects": [
+        {
+          "id": "baf_s3_0",
+          "name": "Open Compendium",
+          "img": "public/hog/pearl/ho/baffin-010.webp",
+          "x": 666,
+          "y": 218,
+          "w": 70,
+          "h": 56
+        },
+        {
+          "id": "baf_s3_1",
+          "name": "Brass Magnifier",
+          "img": "public/hog/pearl/ho/baffin-011.webp",
+          "x": 893,
+          "y": 351,
+          "w": 74,
+          "h": 60
+        },
+        {
+          "id": "baf_s3_2",
+          "name": "Porcelain Teacup",
+          "img": "public/hog/pearl/ho/baffin-012.webp",
+          "x": 325,
+          "y": 414,
+          "w": 76,
+          "h": 58
+        },
+        {
+          "id": "baf_s3_3",
+          "name": "Current Map",
+          "img": "public/hog/pearl/ho/baffin-013.webp",
+          "x": 182,
+          "y": 177,
+          "w": 68,
+          "h": 56
+        },
+        {
+          "id": "baf_s3_4",
+          "name": "Silver Bookmark",
+          "img": "public/hog/pearl/ho/baffin-014.webp",
+          "x": 434,
+          "y": 280,
+          "w": 72,
+          "h": 58
+        }
+      ]
+    },
+    {
+      "bg": "public/hog/pearl/backgrounds/baffin-d.webp",
+      "objects": [
+        {
+          "id": "baf_s4_0",
+          "name": "Polar Chart",
+          "img": "public/hog/pearl/ho/baffin-015.webp",
+          "x": 899,
+          "y": 357,
+          "w": 74,
+          "h": 60
+        },
+        {
+          "id": "baf_s4_1",
+          "name": "Brass Telegraph",
+          "img": "public/hog/pearl/ho/baffin-016.webp",
+          "x": 331,
+          "y": 420,
+          "w": 76,
+          "h": 58
+        },
+        {
+          "id": "baf_s4_2",
+          "name": "Parallel Ruler",
+          "img": "public/hog/pearl/ho/baffin-017.webp",
+          "x": 188,
+          "y": 183,
+          "w": 68,
+          "h": 56
+        },
+        {
+          "id": "baf_s4_3",
+          "name": "Radar Log",
+          "img": "public/hog/pearl/ho/baffin-018.webp",
+          "x": 440,
+          "y": 286,
+          "w": 72,
+          "h": 58
+        },
+        {
+          "id": "baf_s4_4",
+          "name": "Enamel Mug",
+          "img": "public/hog/pearl/ho/baffin-019.webp",
+          "x": 667,
+          "y": 229,
+          "w": 70,
+          "h": 56
+        }
+      ]
+    }
+  ],
+  "reykjavik": [
+    {
+      "bg": "public/hog/pearl/backgrounds/reykjavik-a.webp",
+      "objects": [
+        {
+          "id": "rey_s1_0",
+          "name": "Icelandic Lopapeysa Sweater",
+          "img": "public/hog/pearl/ho/reykjavik-000.webp",
+          "x": 175,
+          "y": 160,
+          "w": 68,
+          "h": 56
+        },
+        {
+          "id": "rey_s1_1",
+          "name": "Iceland Guide",
+          "img": "public/hog/pearl/ho/reykjavik-001.webp",
+          "x": 427,
+          "y": 293,
+          "w": 72,
+          "h": 58
+        },
+        {
+          "id": "rey_s1_2",
+          "name": "Basalt Crystal",
+          "img": "public/hog/pearl/ho/reykjavik-002.webp",
+          "x": 699,
+          "y": 236,
+          "w": 70,
+          "h": 56
+        },
+        {
+          "id": "rey_s1_3",
+          "name": "Travel Camera",
+          "img": "public/hog/pearl/ho/reykjavik-003.webp",
+          "x": 881,
+          "y": 339,
+          "w": 74,
+          "h": 60
+        },
+        {
+          "id": "rey_s1_4",
+          "name": "Travel Backpack",
+          "img": "public/hog/pearl/ho/reykjavik-004.webp",
+          "x": 313,
+          "y": 432,
+          "w": 76,
+          "h": 58
+        }
+      ]
+    },
+    {
+      "bg": "public/hog/pearl/backgrounds/reykjavik-b.webp",
+      "objects": [
+        {
+          "id": "rey_s2_0",
+          "name": "Stoneware Flask",
+          "img": "public/hog/pearl/ho/reykjavik-005.webp",
+          "x": 433,
+          "y": 299,
+          "w": 72,
+          "h": 58
+        },
+        {
+          "id": "rey_s2_1",
+          "name": "Silica Crystal",
+          "img": "public/hog/pearl/ho/reykjavik-006.webp",
+          "x": 705,
+          "y": 212,
+          "w": 70,
+          "h": 56
+        },
+        {
+          "id": "rey_s2_2",
+          "name": "Oyster Diagram",
+          "img": "public/hog/pearl/ho/reykjavik-007.webp",
+          "x": 887,
+          "y": 345,
+          "w": 74,
+          "h": 60
+        },
+        {
+          "id": "rey_s2_3",
+          "name": "Wooden Ladle",
+          "img": "public/hog/pearl/ho/reykjavik-008.webp",
+          "x": 319,
+          "y": 438,
+          "w": 76,
+          "h": 58
+        },
+        {
+          "id": "rey_s2_4",
+          "name": "Canvas Satchel",
+          "img": "public/hog/pearl/ho/reykjavik-009.webp",
+          "x": 176,
+          "y": 171,
+          "w": 68,
+          "h": 56
+        }
+      ]
+    },
+    {
+      "bg": "public/hog/pearl/backgrounds/reykjavik-c.webp",
+      "objects": [
+        {
+          "id": "rey_s3_0",
+          "name": "Silica Vial",
+          "img": "public/hog/pearl/ho/reykjavik-010.webp",
+          "x": 666,
+          "y": 218,
+          "w": 70,
+          "h": 56
+        },
+        {
+          "id": "rey_s3_1",
+          "name": "Concentric Diagram",
+          "img": "public/hog/pearl/ho/reykjavik-011.webp",
+          "x": 893,
+          "y": 351,
+          "w": 74,
+          "h": 60
+        },
+        {
+          "id": "rey_s3_2",
+          "name": "Blue Lagoon Silica Jar",
+          "img": "public/hog/pearl/ho/reykjavik-012.webp",
+          "x": 325,
+          "y": 414,
+          "w": 76,
+          "h": 58
+        },
+        {
+          "id": "rey_s3_3",
+          "name": "Coffee Thermos",
+          "img": "public/hog/pearl/ho/reykjavik-013.webp",
+          "x": 182,
+          "y": 177,
+          "w": 68,
+          "h": 56
+        },
+        {
+          "id": "rey_s3_4",
+          "name": "Puffin Postcard",
+          "img": "public/hog/pearl/ho/reykjavik-014.webp",
+          "x": 434,
+          "y": 280,
+          "w": 72,
+          "h": 58
+        }
+      ]
+    },
+    {
+      "bg": "public/hog/pearl/backgrounds/reykjavik-d.webp",
+      "objects": [
+        {
+          "id": "rey_s4_0",
+          "name": "High Tea Stand",
+          "img": "public/hog/pearl/ho/reykjavik-015.webp",
+          "x": 899,
+          "y": 357,
+          "w": 74,
+          "h": 60
+        },
+        {
+          "id": "rey_s4_1",
+          "name": "Pastries Plate",
+          "img": "public/hog/pearl/ho/reykjavik-016.webp",
+          "x": 331,
+          "y": 420,
+          "w": 76,
+          "h": 58
+        },
+        {
+          "id": "rey_s4_2",
+          "name": "Silver Teapot",
+          "img": "public/hog/pearl/ho/reykjavik-017.webp",
+          "x": 188,
+          "y": 183,
+          "w": 68,
+          "h": 56
+        },
+        {
+          "id": "rey_s4_3",
+          "name": "Cloudberry Jam",
+          "img": "public/hog/pearl/ho/reykjavik-018.webp",
+          "x": 440,
+          "y": 286,
+          "w": 72,
+          "h": 58
+        },
+        {
+          "id": "rey_s4_4",
+          "name": "Saga Book",
+          "img": "public/hog/pearl/ho/reykjavik-019.webp",
+          "x": 667,
+          "y": 229,
+          "w": 70,
+          "h": 56
+        }
+      ]
+    }
+  ],
+  "akureyri": [
+    {
+      "bg": "public/hog/pearl/backgrounds/akureyri-a.webp",
+      "objects": [
+        {
+          "id": "aku_s1_0",
+          "name": "Waterfall Map",
+          "img": "public/hog/pearl/ho/akureyri-000.webp",
+          "x": 175,
+          "y": 160,
+          "w": 68,
+          "h": 56
+        },
+        {
+          "id": "aku_s1_1",
+          "name": "Binoculars",
+          "img": "public/hog/pearl/ho/akureyri-001.webp",
+          "x": 427,
+          "y": 293,
+          "w": 72,
+          "h": 58
+        },
+        {
+          "id": "aku_s1_2",
+          "name": "Basalt Pebble",
+          "img": "public/hog/pearl/ho/akureyri-002.webp",
+          "x": 699,
+          "y": 236,
+          "w": 70,
+          "h": 56
+        },
+        {
+          "id": "aku_s1_3",
+          "name": "Knitted Beanie",
+          "img": "public/hog/pearl/ho/akureyri-003.webp",
+          "x": 881,
+          "y": 339,
+          "w": 74,
+          "h": 60
+        },
+        {
+          "id": "aku_s1_4",
+          "name": "Travel Flask",
+          "img": "public/hog/pearl/ho/akureyri-004.webp",
+          "x": 313,
+          "y": 432,
+          "w": 76,
+          "h": 58
+        }
+      ]
+    },
+    {
+      "bg": "public/hog/pearl/backgrounds/akureyri-b.webp",
+      "objects": [
+        {
+          "id": "aku_s2_0",
+          "name": "Basalt Dust Vial",
+          "img": "public/hog/pearl/ho/akureyri-005.webp",
+          "x": 433,
+          "y": 299,
+          "w": 72,
+          "h": 58
+        },
+        {
+          "id": "aku_s2_1",
+          "name": "Sample Brush",
+          "img": "public/hog/pearl/ho/akureyri-006.webp",
+          "x": 705,
+          "y": 212,
+          "w": 70,
+          "h": 56
+        },
+        {
+          "id": "aku_s2_2",
+          "name": "Field Pack",
+          "img": "public/hog/pearl/ho/akureyri-007.webp",
+          "x": 887,
+          "y": 345,
+          "w": 74,
+          "h": 60
+        },
+        {
+          "id": "aku_s2_3",
+          "name": "1967 Field Log",
+          "img": "public/hog/pearl/ho/akureyri-008.webp",
+          "x": 319,
+          "y": 438,
+          "w": 76,
+          "h": 58
+        },
+        {
+          "id": "aku_s2_4",
+          "name": "Margin Note",
+          "img": "public/hog/pearl/ho/akureyri-009.webp",
+          "x": 176,
+          "y": 171,
+          "w": 68,
+          "h": 56
+        }
+      ]
+    },
+    {
+      "bg": "public/hog/pearl/backgrounds/akureyri-c.webp",
+      "objects": [
+        {
+          "id": "aku_s3_0",
+          "name": "Arctic Poppy",
+          "img": "public/hog/pearl/ho/akureyri-010.webp",
+          "x": 666,
+          "y": 218,
+          "w": 70,
+          "h": 56
+        },
+        {
+          "id": "aku_s3_1",
+          "name": "Postcard Notes",
+          "img": "public/hog/pearl/ho/akureyri-011.webp",
+          "x": 893,
+          "y": 351,
+          "w": 74,
+          "h": 60
+        },
+        {
+          "id": "aku_s3_2",
+          "name": "Magnifying Loupe",
+          "img": "public/hog/pearl/ho/akureyri-012.webp",
+          "x": 325,
+          "y": 414,
+          "w": 76,
+          "h": 58
+        },
+        {
+          "id": "aku_s3_3",
+          "name": "Garden Guide",
+          "img": "public/hog/pearl/ho/akureyri-013.webp",
+          "x": 182,
+          "y": 177,
+          "w": 68,
+          "h": 56
+        },
+        {
+          "id": "aku_s3_4",
+          "name": "Straw Sun Hat",
+          "img": "public/hog/pearl/ho/akureyri-014.webp",
+          "x": 434,
+          "y": 280,
+          "w": 72,
+          "h": 58
+        }
+      ]
+    },
+    {
+      "bg": "public/hog/pearl/backgrounds/akureyri-d.webp",
+      "objects": [
+        {
+          "id": "aku_s4_0",
+          "name": "Cardamom Braids",
+          "img": "public/hog/pearl/ho/akureyri-015.webp",
+          "x": 899,
+          "y": 357,
+          "w": 74,
+          "h": 60
+        },
+        {
+          "id": "aku_s4_1",
+          "name": "Rolling Pin",
+          "img": "public/hog/pearl/ho/akureyri-016.webp",
+          "x": 331,
+          "y": 420,
+          "w": 76,
+          "h": 58
+        },
+        {
+          "id": "aku_s4_2",
+          "name": "Cloudberry Jam",
+          "img": "public/hog/pearl/ho/akureyri-017.webp",
+          "x": 188,
+          "y": 183,
+          "w": 68,
+          "h": 56
+        },
+        {
+          "id": "aku_s4_3",
+          "name": "Wire Whisk",
+          "img": "public/hog/pearl/ho/akureyri-018.webp",
+          "x": 440,
+          "y": 286,
+          "w": 72,
+          "h": 58
+        },
+        {
+          "id": "aku_s4_4",
+          "name": "Cinnamon Jar",
+          "img": "public/hog/pearl/ho/akureyri-019.webp",
+          "x": 667,
+          "y": 229,
+          "w": 70,
+          "h": 56
+        }
+      ]
+    }
+  ],
+  "jan_mayen": [
+    {
+      "bg": "public/hog/pearl/backgrounds/jan-mayen-a.webp",
+      "objects": [
+        {
+          "id": "jan_s1_0",
+          "name": "Volcano Chart",
+          "img": "public/hog/pearl/ho/jan-mayen-000.webp",
+          "x": 175,
+          "y": 160,
+          "w": 68,
+          "h": 56
+        },
+        {
+          "id": "jan_s1_1",
+          "name": "Binoculars",
+          "img": "public/hog/pearl/ho/jan-mayen-001.webp",
+          "x": 427,
+          "y": 293,
+          "w": 72,
+          "h": 58
+        },
+        {
+          "id": "jan_s1_2",
+          "name": "Lifebuoy Ring",
+          "img": "public/hog/pearl/ho/jan-mayen-002.webp",
+          "x": 699,
+          "y": 236,
+          "w": 70,
+          "h": 56
+        },
+        {
+          "id": "jan_s1_3",
+          "name": "Insulated Mug",
+          "img": "public/hog/pearl/ho/jan-mayen-003.webp",
+          "x": 881,
+          "y": 339,
+          "w": 74,
+          "h": 60
+        },
+        {
+          "id": "jan_s1_4",
+          "name": "Knit Scarf",
+          "img": "public/hog/pearl/ho/jan-mayen-004.webp",
+          "x": 313,
+          "y": 432,
+          "w": 76,
+          "h": 58
+        }
+      ]
+    },
+    {
+      "bg": "public/hog/pearl/backgrounds/jan-mayen-b.webp",
+      "objects": [
+        {
+          "id": "jan_s2_0",
+          "name": "Driftwood Log",
+          "img": "public/hog/pearl/ho/jan-mayen-005.webp",
+          "x": 433,
+          "y": 299,
+          "w": 72,
+          "h": 58
+        },
+        {
+          "id": "jan_s2_1",
+          "name": "Zodiac Paddle",
+          "img": "public/hog/pearl/ho/jan-mayen-006.webp",
+          "x": 705,
+          "y": 212,
+          "w": 70,
+          "h": 56
+        },
+        {
+          "id": "jan_s2_2",
+          "name": "Volcanic Rock",
+          "img": "public/hog/pearl/ho/jan-mayen-007.webp",
+          "x": 887,
+          "y": 345,
+          "w": 74,
+          "h": 60
+        },
+        {
+          "id": "jan_s2_3",
+          "name": "Field Satchel",
+          "img": "public/hog/pearl/ho/jan-mayen-008.webp",
+          "x": 319,
+          "y": 438,
+          "w": 76,
+          "h": 58
+        },
+        {
+          "id": "jan_s2_4",
+          "name": "Pocket Compass",
+          "img": "public/hog/pearl/ho/jan-mayen-009.webp",
+          "x": 176,
+          "y": 171,
+          "w": 68,
+          "h": 56
+        }
+      ]
+    },
+    {
+      "bg": "public/hog/pearl/backgrounds/jan-mayen-c.webp",
+      "objects": [
+        {
+          "id": "jan_s3_0",
+          "name": "Sea-Salt Pouch",
+          "img": "public/hog/pearl/ho/jan-mayen-010.webp",
+          "x": 666,
+          "y": 218,
+          "w": 70,
+          "h": 56
+        },
+        {
+          "id": "jan_s3_1",
+          "name": "Quartz Crystal",
+          "img": "public/hog/pearl/ho/jan-mayen-011.webp",
+          "x": 893,
+          "y": 351,
+          "w": 74,
+          "h": 60
+        },
+        {
+          "id": "jan_s3_2",
+          "name": "Brass Compass",
+          "img": "public/hog/pearl/ho/jan-mayen-012.webp",
+          "x": 325,
+          "y": 414,
+          "w": 76,
+          "h": 58
+        },
+        {
+          "id": "jan_s3_3",
+          "name": "Wooden Scoop",
+          "img": "public/hog/pearl/ho/jan-mayen-013.webp",
+          "x": 182,
+          "y": 177,
+          "w": 68,
+          "h": 56
+        },
+        {
+          "id": "jan_s3_4",
+          "name": "Dory Lantern",
+          "img": "public/hog/pearl/ho/jan-mayen-014.webp",
+          "x": 434,
+          "y": 280,
+          "w": 72,
+          "h": 58
+        }
+      ]
+    },
+    {
+      "bg": "public/hog/pearl/backgrounds/jan-mayen-d.webp",
+      "objects": [
+        {
+          "id": "jan_s4_0",
+          "name": "Seven Postcards",
+          "img": "public/hog/pearl/ho/jan-mayen-015.webp",
+          "x": 899,
+          "y": 357,
+          "w": 74,
+          "h": 60
+        },
+        {
+          "id": "jan_s4_1",
+          "name": "Lingonberry Fizz",
+          "img": "public/hog/pearl/ho/jan-mayen-016.webp",
+          "x": 331,
+          "y": 420,
+          "w": 76,
+          "h": 58
+        },
+        {
+          "id": "jan_s4_2",
+          "name": "Violin Bow",
+          "img": "public/hog/pearl/ho/jan-mayen-017.webp",
+          "x": 188,
+          "y": 183,
+          "w": 68,
+          "h": 56
+        },
+        {
+          "id": "jan_s4_3",
+          "name": "Quartet Folio",
+          "img": "public/hog/pearl/ho/jan-mayen-018.webp",
+          "x": 440,
+          "y": 286,
+          "w": 72,
+          "h": 58
+        },
+        {
+          "id": "jan_s4_4",
+          "name": "Evening Clutch",
+          "img": "public/hog/pearl/ho/jan-mayen-019.webp",
+          "x": 667,
+          "y": 229,
+          "w": 70,
+          "h": 56
+        }
+      ]
+    }
+  ],
+  "honningsvag": [
+    {
+      "bg": "public/hog/pearl/backgrounds/honningsvag-a.webp",
+      "objects": [
+        {
+          "id": "hon_s1_0",
+          "name": "Oyster Cage",
+          "img": "public/hog/pearl/ho/honningsvag-000.webp",
+          "x": 175,
+          "y": 160,
+          "w": 68,
+          "h": 58
+        },
+        {
+          "id": "hon_s1_1",
+          "name": "North Cape Map",
+          "img": "public/hog/pearl/ho/honningsvag-001.webp",
+          "x": 427,
+          "y": 293,
+          "w": 72,
+          "h": 58
+        },
+        {
+          "id": "hon_s1_2",
+          "name": "Harbour Buoy",
+          "img": "public/hog/pearl/ho/honningsvag-002.webp",
+          "x": 699,
+          "y": 236,
+          "w": 70,
+          "h": 56
+        },
+        {
+          "id": "hon_s1_3",
+          "name": "Harbour Bell",
+          "img": "public/hog/pearl/ho/honningsvag-003.webp",
+          "x": 881,
+          "y": 339,
+          "w": 74,
+          "h": 60
+        },
+        {
+          "id": "hon_s1_4",
+          "name": "North Cape Fishing Boat",
+          "img": "public/hog/pearl/ho/honningsvag-004.webp",
+          "x": 313,
+          "y": 432,
+          "w": 76,
+          "h": 58
+        }
+      ]
+    },
+    {
+      "bg": "public/hog/pearl/backgrounds/honningsvag-b.webp",
+      "objects": [
+        {
+          "id": "hon_s2_0",
+          "name": "Postcard Packet",
+          "img": "public/hog/pearl/ho/honningsvag-005.webp",
+          "x": 433,
+          "y": 299,
+          "w": 72,
+          "h": 58
+        },
+        {
+          "id": "hon_s2_1",
+          "name": "Selbu Mitten",
+          "img": "public/hog/pearl/ho/honningsvag-006.webp",
+          "x": 705,
+          "y": 212,
+          "w": 70,
+          "h": 56
+        },
+        {
+          "id": "hon_s2_2",
+          "name": "Pearl Brooch",
+          "img": "public/hog/pearl/ho/honningsvag-007.webp",
+          "x": 887,
+          "y": 345,
+          "w": 74,
+          "h": 60
+        },
+        {
+          "id": "hon_s2_3",
+          "name": "Oyster Crate",
+          "img": "public/hog/pearl/ho/honningsvag-008.webp",
+          "x": 319,
+          "y": 438,
+          "w": 76,
+          "h": 58
+        },
+        {
+          "id": "hon_s2_4",
+          "name": "Coiled Line",
+          "img": "public/hog/pearl/ho/honningsvag-009.webp",
+          "x": 176,
+          "y": 171,
+          "w": 68,
+          "h": 58
+        }
+      ]
+    },
+    {
+      "bg": "public/hog/pearl/backgrounds/honningsvag-c.webp",
+      "objects": [
+        {
+          "id": "hon_s3_0",
+          "name": "Pearl Tray",
+          "img": "public/hog/pearl/ho/honningsvag-010.webp",
+          "x": 666,
+          "y": 218,
+          "w": 70,
+          "h": 56
+        },
+        {
+          "id": "hon_s3_1",
+          "name": "Brass Microscope",
+          "img": "public/hog/pearl/ho/honningsvag-011.webp",
+          "x": 893,
+          "y": 351,
+          "w": 74,
+          "h": 60
+        },
+        {
+          "id": "hon_s3_2",
+          "name": "Oyster Shell",
+          "img": "public/hog/pearl/ho/honningsvag-012.webp",
+          "x": 325,
+          "y": 414,
+          "w": 76,
+          "h": 58
+        },
+        {
+          "id": "hon_s3_3",
+          "name": "Pearl Painting",
+          "img": "public/hog/pearl/ho/honningsvag-013.webp",
+          "x": 182,
+          "y": 177,
+          "w": 68,
+          "h": 56
+        },
+        {
+          "id": "hon_s3_4",
+          "name": "Mineral Jars",
+          "img": "public/hog/pearl/ho/honningsvag-014.webp",
+          "x": 434,
+          "y": 280,
+          "w": 72,
+          "h": 58
+        }
+      ]
+    },
+    {
+      "bg": "public/hog/pearl/backgrounds/honningsvag-d.webp",
+      "objects": [
+        {
+          "id": "hon_s4_0",
+          "name": "King Crab Platter",
+          "img": "public/hog/pearl/ho/honningsvag-015.webp",
+          "x": 899,
+          "y": 357,
+          "w": 74,
+          "h": 60
+        },
+        {
+          "id": "hon_s4_1",
+          "name": "Cloudberry Tart",
+          "img": "public/hog/pearl/ho/honningsvag-016.webp",
+          "x": 331,
+          "y": 420,
+          "w": 76,
+          "h": 58
+        },
+        {
+          "id": "hon_s4_2",
+          "name": "Silver Candle",
+          "img": "public/hog/pearl/ho/honningsvag-017.webp",
+          "x": 188,
+          "y": 183,
+          "w": 68,
+          "h": 56
+        },
+        {
+          "id": "hon_s4_3",
+          "name": "Lingonberry Punch",
+          "img": "public/hog/pearl/ho/honningsvag-018.webp",
+          "x": 440,
+          "y": 286,
+          "w": 72,
+          "h": 58
+        },
+        {
+          "id": "hon_s4_4",
+          "name": "Norwegian Silver Sølje Brooch",
+          "img": "public/hog/pearl/ho/honningsvag-019.webp",
+          "x": 667,
+          "y": 229,
+          "w": 70,
+          "h": 56
+        }
+      ]
+    }
+  ],
+  "longyearbyen": [
+    {
+      "bg": "public/hog/pearl/backgrounds/longyearbyen-a.webp",
+      "objects": [
+        {
+          "id": "lyb_s1_0",
+          "name": "Vault Keycard",
+          "img": "public/hog/pearl/ho/longyearbyen-000.webp",
+          "x": 175,
+          "y": 160,
+          "w": 68,
+          "h": 56
+        },
+        {
+          "id": "lyb_s1_1",
+          "name": "Svalbard Map",
+          "img": "public/hog/pearl/ho/longyearbyen-001.webp",
+          "x": 427,
+          "y": 293,
+          "w": 72,
+          "h": 58
+        },
+        {
+          "id": "lyb_s1_2",
+          "name": "Snow Lantern",
+          "img": "public/hog/pearl/ho/longyearbyen-002.webp",
+          "x": 699,
+          "y": 236,
+          "w": 70,
+          "h": 58
+        },
+        {
+          "id": "lyb_s1_3",
+          "name": "Seed Sample Box",
+          "img": "public/hog/pearl/ho/longyearbyen-003.webp",
+          "x": 881,
+          "y": 339,
+          "w": 74,
+          "h": 60
+        },
+        {
+          "id": "lyb_s1_4",
+          "name": "Seed Vault Wheat Vial",
+          "img": "public/hog/pearl/ho/longyearbyen-004.webp",
+          "x": 313,
+          "y": 432,
+          "w": 76,
+          "h": 58
+        }
+      ]
+    },
+    {
+      "bg": "public/hog/pearl/backgrounds/longyearbyen-b.webp",
+      "objects": [
+        {
+          "id": "lyb_s2_0",
+          "name": "Pearl Borealis",
+          "img": "public/hog/pearl/ho/longyearbyen-005.webp",
+          "x": 433,
+          "y": 299,
+          "w": 72,
+          "h": 58
+        },
+        {
+          "id": "lyb_s2_1",
+          "name": "Vault Brass Key",
+          "img": "public/hog/pearl/ho/longyearbyen-006.webp",
+          "x": 705,
+          "y": 212,
+          "w": 70,
+          "h": 56
+        },
+        {
+          "id": "lyb_s2_2",
+          "name": "Clipboard Log",
+          "img": "public/hog/pearl/ho/longyearbyen-007.webp",
+          "x": 887,
+          "y": 345,
+          "w": 74,
+          "h": 60
+        },
+        {
+          "id": "lyb_s2_3",
+          "name": "Frost Gauge",
+          "img": "public/hog/pearl/ho/longyearbyen-008.webp",
+          "x": 319,
+          "y": 438,
+          "w": 76,
+          "h": 58
+        },
+        {
+          "id": "lyb_s2_4",
+          "name": "Seed Canister",
+          "img": "public/hog/pearl/ho/longyearbyen-009.webp",
+          "x": 176,
+          "y": 171,
+          "w": 68,
+          "h": 56
+        }
+      ]
+    },
+    {
+      "bg": "public/hog/pearl/backgrounds/longyearbyen-c.webp",
+      "objects": [
+        {
+          "id": "lyb_s3_0",
+          "name": "Cryo Vials",
+          "img": "public/hog/pearl/ho/longyearbyen-010.webp",
+          "x": 666,
+          "y": 218,
+          "w": 70,
+          "h": 56
+        },
+        {
+          "id": "lyb_s3_1",
+          "name": "Kelp Seed Pack",
+          "img": "public/hog/pearl/ho/longyearbyen-011.webp",
+          "x": 893,
+          "y": 351,
+          "w": 74,
+          "h": 60
+        },
+        {
+          "id": "lyb_s3_2",
+          "name": "Berry Seed Pack",
+          "img": "public/hog/pearl/ho/longyearbyen-012.webp",
+          "x": 325,
+          "y": 414,
+          "w": 76,
+          "h": 58
+        },
+        {
+          "id": "lyb_s3_3",
+          "name": "Magnifying Loupe",
+          "img": "public/hog/pearl/ho/longyearbyen-013.webp",
+          "x": 182,
+          "y": 177,
+          "w": 68,
+          "h": 56
+        },
+        {
+          "id": "lyb_s3_4",
+          "name": "Archive Tag",
+          "img": "public/hog/pearl/ho/longyearbyen-014.webp",
+          "x": 434,
+          "y": 280,
+          "w": 72,
+          "h": 58
+        }
+      ]
+    },
+    {
+      "bg": "public/hog/pearl/backgrounds/longyearbyen-d.webp",
+      "objects": [
+        {
+          "id": "lyb_s4_0",
+          "name": "Baked Alaska",
+          "img": "public/hog/pearl/ho/longyearbyen-015.webp",
+          "x": 899,
+          "y": 357,
+          "w": 74,
+          "h": 60
+        },
+        {
+          "id": "lyb_s4_1",
+          "name": "Evening Fan",
+          "img": "public/hog/pearl/ho/longyearbyen-016.webp",
+          "x": 331,
+          "y": 420,
+          "w": 76,
+          "h": 58
+        },
+        {
+          "id": "lyb_s4_2",
+          "name": "Ballroom Menu",
+          "img": "public/hog/pearl/ho/longyearbyen-017.webp",
+          "x": 188,
+          "y": 183,
+          "w": 68,
+          "h": 56
+        },
+        {
+          "id": "lyb_s4_3",
+          "name": "Pearl Tiara",
+          "img": "public/hog/pearl/ho/longyearbyen-018.webp",
+          "x": 440,
+          "y": 286,
+          "w": 72,
+          "h": 58
+        },
+        {
+          "id": "lyb_s4_4",
+          "name": "Silver Spoon",
+          "img": "public/hog/pearl/ho/longyearbyen-019.webp",
+          "x": 667,
+          "y": 229,
+          "w": 70,
+          "h": 56
+        }
+      ]
+    }
+  ],
+  "svalbard": [
+    {
+      "bg": "public/hog/pearl/backgrounds/svalbard-a.webp",
+      "objects": [
+        {
+          "id": "svb_s1_0",
+          "name": "Spiced Cider Mug",
+          "img": "public/hog/pearl/ho/svalbard-000.webp",
+          "x": 175,
+          "y": 160,
+          "w": 68,
+          "h": 56
+        },
+        {
+          "id": "svb_s1_1",
+          "name": "Deck Binoculars",
+          "img": "public/hog/pearl/ho/svalbard-001.webp",
+          "x": 427,
+          "y": 293,
+          "w": 72,
+          "h": 58
+        },
+        {
+          "id": "svb_s1_2",
+          "name": "Reindeer Pin",
+          "img": "public/hog/pearl/ho/svalbard-002.webp",
+          "x": 699,
+          "y": 236,
+          "w": 70,
+          "h": 56
+        },
+        {
+          "id": "svb_s1_3",
+          "name": "Glacier Guide",
+          "img": "public/hog/pearl/ho/svalbard-003.webp",
+          "x": 881,
+          "y": 339,
+          "w": 74,
+          "h": 60
+        },
+        {
+          "id": "svb_s1_4",
+          "name": "Knit Mittens",
+          "img": "public/hog/pearl/ho/svalbard-004.webp",
+          "x": 313,
+          "y": 432,
+          "w": 76,
+          "h": 58
+        }
+      ]
+    },
+    {
+      "bg": "public/hog/pearl/backgrounds/svalbard-b.webp",
+      "objects": [
+        {
+          "id": "svb_s2_0",
+          "name": "Mineral Notes",
+          "img": "public/hog/pearl/ho/svalbard-005.webp",
+          "x": 433,
+          "y": 299,
+          "w": 72,
+          "h": 58
+        },
+        {
+          "id": "svb_s2_1",
+          "name": "Borealis Book",
+          "img": "public/hog/pearl/ho/svalbard-006.webp",
+          "x": 705,
+          "y": 212,
+          "w": 70,
+          "h": 56
+        },
+        {
+          "id": "svb_s2_2",
+          "name": "Brass Pen",
+          "img": "public/hog/pearl/ho/svalbard-007.webp",
+          "x": 887,
+          "y": 345,
+          "w": 74,
+          "h": 60
+        },
+        {
+          "id": "svb_s2_3",
+          "name": "Cider Pitcher",
+          "img": "public/hog/pearl/ho/svalbard-008.webp",
+          "x": 319,
+          "y": 438,
+          "w": 76,
+          "h": 58
+        },
+        {
+          "id": "svb_s2_4",
+          "name": "Pearl Bookmark",
+          "img": "public/hog/pearl/ho/svalbard-009.webp",
+          "x": 176,
+          "y": 171,
+          "w": 68,
+          "h": 56
+        }
+      ]
+    },
+    {
+      "bg": "public/hog/pearl/backgrounds/svalbard-c.webp",
+      "objects": [
+        {
+          "id": "svb_s3_0",
+          "name": "Society Emblem",
+          "img": "public/hog/pearl/ho/svalbard-010.webp",
+          "x": 666,
+          "y": 218,
+          "w": 70,
+          "h": 56
+        },
+        {
+          "id": "svb_s3_1",
+          "name": "Velvet Box",
+          "img": "public/hog/pearl/ho/svalbard-011.webp",
+          "x": 893,
+          "y": 351,
+          "w": 74,
+          "h": 60
+        },
+        {
+          "id": "svb_s3_2",
+          "name": "Carved Svalbard Reindeer",
+          "img": "public/hog/pearl/ho/svalbard-012.webp",
+          "x": 325,
+          "y": 414,
+          "w": 76,
+          "h": 58
+        },
+        {
+          "id": "svb_s3_3",
+          "name": "Aurora Postcard",
+          "img": "public/hog/pearl/ho/svalbard-013.webp",
+          "x": 182,
+          "y": 177,
+          "w": 68,
+          "h": 56
+        },
+        {
+          "id": "svb_s3_4",
+          "name": "Silk Scarf",
+          "img": "public/hog/pearl/ho/svalbard-014.webp",
+          "x": 434,
+          "y": 280,
+          "w": 72,
+          "h": 58
+        }
+      ]
+    },
+    {
+      "bg": "public/hog/pearl/backgrounds/svalbard-d.webp",
+      "objects": [
+        {
+          "id": "svb_s4_0",
+          "name": "Emerald Dispatch",
+          "img": "public/hog/pearl/ho/svalbard-015.webp",
+          "x": 899,
+          "y": 357,
+          "w": 74,
+          "h": 60
+        },
+        {
+          "id": "svb_s4_1",
+          "name": "Emerald Seal",
+          "img": "public/hog/pearl/ho/svalbard-016.webp",
+          "x": 331,
+          "y": 420,
+          "w": 76,
+          "h": 58
+        },
+        {
+          "id": "svb_s4_2",
+          "name": "Toast Glass",
+          "img": "public/hog/pearl/ho/svalbard-017.webp",
+          "x": 188,
+          "y": 183,
+          "w": 68,
+          "h": 56
+        },
+        {
+          "id": "svb_s4_3",
+          "name": "Amazon Map",
+          "img": "public/hog/pearl/ho/svalbard-018.webp",
+          "x": 440,
+          "y": 286,
+          "w": 72,
+          "h": 58
+        },
+        {
+          "id": "svb_s4_4",
+          "name": "Compass Crest",
+          "img": "public/hog/pearl/ho/svalbard-019.webp",
+          "x": 667,
+          "y": 229,
+          "w": 70,
+          "h": 56
+        }
+      ]
+    },
+    {
+      "bg": "public/hog/pearl/backgrounds/svalbard-e.webp",
+      "objects": [
+        {
+          "id": "pea_s5_0",
+          "name": "Voyage Dispatch",
+          "img": "public/hog/pearl/ho/svalbard-020.webp",
+          "x": 292,
+          "y": 426,
+          "w": 76,
+          "h": 58
+        },
+        {
+          "id": "pea_s5_1",
+          "name": "Brass Relic",
+          "img": "public/hog/pearl/ho/svalbard-021.webp",
+          "x": 194,
+          "y": 189,
+          "w": 68,
+          "h": 56
+        },
+        {
+          "id": "pea_s5_2",
+          "name": "Compendium Volume",
+          "img": "public/hog/pearl/ho/svalbard-022.webp",
+          "x": 446,
+          "y": 292,
+          "w": 72,
+          "h": 58
+        },
+        {
+          "id": "pea_s5_3",
+          "name": "Wax Seal",
+          "img": "public/hog/pearl/ho/svalbard-023.webp",
+          "x": 673,
+          "y": 235,
+          "w": 70,
+          "h": 56
+        },
+        {
+          "id": "pea_s5_4",
+          "name": "Route Chart",
+          "img": "public/hog/pearl/ho/svalbard-024.webp",
+          "x": 900,
+          "y": 338,
+          "w": 74,
+          "h": 60
+        }
+      ]
+    }
+  ]
+}

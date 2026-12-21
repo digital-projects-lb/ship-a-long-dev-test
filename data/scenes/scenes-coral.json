@@ -1,0 +1,1264 @@
+{
+  "sydney": [
+    {
+      "bg": "public/hog/coral/backgrounds/sydney-a.webp",
+      "objects": [
+        {
+          "id": "sydn_s1_0",
+          "name": "Jacaranda Blossom",
+          "img": "public/hog/coral/ho/sydney-000.webp",
+          "x": 120,
+          "y": 122,
+          "w": 82,
+          "h": 68
+        },
+        {
+          "id": "sydn_s1_1",
+          "name": "Sandstone Courtyard Key",
+          "img": "public/hog/coral/ho/sydney-001.webp",
+          "x": 883,
+          "y": 148,
+          "w": 82,
+          "h": 68
+        },
+        {
+          "id": "sydn_s1_2",
+          "name": "South Pacific Chart",
+          "img": "public/hog/coral/ho/sydney-002.webp",
+          "x": 516,
+          "y": 244,
+          "w": 86,
+          "h": 70
+        },
+        {
+          "id": "sydn_s1_3",
+          "name": "Australian Lamington Plate",
+          "img": "public/hog/coral/ho/sydney-003.webp",
+          "x": 209,
+          "y": 415,
+          "w": 88,
+          "h": 72
+        },
+        {
+          "id": "sydn_s1_4",
+          "name": "Flat White Cup",
+          "img": "public/hog/coral/ho/sydney-004.webp",
+          "x": 887,
+          "y": 385,
+          "w": 88,
+          "h": 72
+        }
+      ]
+    },
+    {
+      "bg": "public/hog/coral/backgrounds/sydney-b.webp",
+      "objects": [
+        {
+          "id": "sydn_s2_0",
+          "name": "Three Sisters Postcard",
+          "img": "public/hog/coral/ho/sydney-005.webp",
+          "x": 887,
+          "y": 160,
+          "w": 82,
+          "h": 68
+        },
+        {
+          "id": "sydn_s2_1",
+          "name": "1862 Star Catalogue",
+          "img": "public/hog/coral/ho/sydney-006.webp",
+          "x": 520,
+          "y": 256,
+          "w": 86,
+          "h": 70
+        },
+        {
+          "id": "sydn_s2_2",
+          "name": "Brass Parallel Ruler",
+          "img": "public/hog/coral/ho/sydney-007.webp",
+          "x": 213,
+          "y": 391,
+          "w": 88,
+          "h": 72
+        },
+        {
+          "id": "sydn_s2_3",
+          "name": "Eucalyptus Leaf",
+          "img": "public/hog/coral/ho/sydney-008.webp",
+          "x": 836,
+          "y": 397,
+          "w": 88,
+          "h": 72
+        },
+        {
+          "id": "sydn_s2_4",
+          "name": "Field Loupe",
+          "img": "public/hog/coral/ho/sydney-009.webp",
+          "x": 134,
+          "y": 153,
+          "w": 82,
+          "h": 68
+        }
+      ]
+    },
+    {
+      "bg": "public/hog/coral/backgrounds/sydney-c.webp",
+      "objects": [
+        {
+          "id": "sydn_s3_0",
+          "name": "Plate of Lamingtons",
+          "img": "public/hog/coral/ho/sydney-010.webp",
+          "x": 524,
+          "y": 232,
+          "w": 86,
+          "h": 70
+        },
+        {
+          "id": "sydn_s3_1",
+          "name": "Snorkel Mask",
+          "img": "public/hog/coral/ho/sydney-011.webp",
+          "x": 217,
+          "y": 403,
+          "w": 88,
+          "h": 72
+        },
+        {
+          "id": "sydn_s3_2",
+          "name": "Congwong Beach Map",
+          "img": "public/hog/coral/ho/sydney-012.webp",
+          "x": 840,
+          "y": 409,
+          "w": 88,
+          "h": 72
+        },
+        {
+          "id": "sydn_s3_3",
+          "name": "Banksia Cone",
+          "img": "public/hog/coral/ho/sydney-013.webp",
+          "x": 138,
+          "y": 129,
+          "w": 82,
+          "h": 68
+        },
+        {
+          "id": "sydn_s3_4",
+          "name": "Picnic Flask",
+          "img": "public/hog/coral/ho/sydney-014.webp",
+          "x": 901,
+          "y": 155,
+          "w": 82,
+          "h": 68
+        }
+      ]
+    },
+    {
+      "bg": "public/hog/coral/backgrounds/sydney-d.webp",
+      "objects": [
+        {
+          "id": "sydn_s4_0",
+          "name": "Opera House Postcard",
+          "img": "public/hog/coral/ho/sydney-015.webp",
+          "x": 221,
+          "y": 415,
+          "w": 88,
+          "h": 72
+        },
+        {
+          "id": "sydn_s4_1",
+          "name": "Harbour Bridge Pin",
+          "img": "public/hog/coral/ho/sydney-016.webp",
+          "x": 844,
+          "y": 385,
+          "w": 88,
+          "h": 72
+        },
+        {
+          "id": "sydn_s4_2",
+          "name": "Velvet Chart Tube",
+          "img": "public/hog/coral/ho/sydney-017.webp",
+          "x": 142,
+          "y": 141,
+          "w": 82,
+          "h": 68
+        },
+        {
+          "id": "sydn_s4_3",
+          "name": "Deck Lantern",
+          "img": "public/hog/coral/ho/sydney-018.webp",
+          "x": 905,
+          "y": 167,
+          "w": 82,
+          "h": 68
+        },
+        {
+          "id": "sydn_s4_4",
+          "name": "Binoculars",
+          "img": "public/hog/coral/ho/sydney-019.webp",
+          "x": 538,
+          "y": 227,
+          "w": 86,
+          "h": 70
+        }
+      ]
+    }
+  ],
+  "sea": [
+    {
+      "bg": "public/hog/coral/backgrounds/sea-a.webp",
+      "objects": [
+        {
+          "id": "cora_s1_0",
+          "name": "Deck Quoit Ring",
+          "img": "public/hog/coral/ho/sea-000.webp",
+          "x": 899,
+          "y": 156,
+          "w": 82,
+          "h": 68
+        },
+        {
+          "id": "cora_s1_1",
+          "name": "Scorecard",
+          "img": "public/hog/coral/ho/sea-001.webp",
+          "x": 532,
+          "y": 252,
+          "w": 86,
+          "h": 70
+        },
+        {
+          "id": "cora_s1_2",
+          "name": "Flying Fish Sketch",
+          "img": "public/hog/coral/ho/sea-002.webp",
+          "x": 170,
+          "y": 387,
+          "w": 88,
+          "h": 72
+        },
+        {
+          "id": "cora_s1_3",
+          "name": "Pacific Star-Chart Cards",
+          "img": "public/hog/coral/ho/sea-003.webp",
+          "x": 848,
+          "y": 393,
+          "w": 88,
+          "h": 72
+        },
+        {
+          "id": "cora_s1_4",
+          "name": "Sun Hat",
+          "img": "public/hog/coral/ho/sea-004.webp",
+          "x": 146,
+          "y": 149,
+          "w": 82,
+          "h": 68
+        }
+      ]
+    },
+    {
+      "bg": "public/hog/coral/backgrounds/sea-b.webp",
+      "objects": [
+        {
+          "id": "cora_s2_0",
+          "name": "Star Flashcard",
+          "img": "public/hog/coral/ho/sea-005.webp",
+          "x": 536,
+          "y": 228,
+          "w": 86,
+          "h": 70
+        },
+        {
+          "id": "cora_s2_1",
+          "name": "Coconut Macaroon",
+          "img": "public/hog/coral/ho/sea-006.webp",
+          "x": 174,
+          "y": 399,
+          "w": 88,
+          "h": 72
+        },
+        {
+          "id": "cora_s2_2",
+          "name": "Hibiscus Teapot",
+          "img": "public/hog/coral/ho/sea-007.webp",
+          "x": 852,
+          "y": 405,
+          "w": 88,
+          "h": 72
+        },
+        {
+          "id": "cora_s2_3",
+          "name": "Gold Spoon",
+          "img": "public/hog/coral/ho/sea-008.webp",
+          "x": 150,
+          "y": 125,
+          "w": 82,
+          "h": 68
+        },
+        {
+          "id": "cora_s2_4",
+          "name": "Compass Card",
+          "img": "public/hog/coral/ho/sea-009.webp",
+          "x": 913,
+          "y": 151,
+          "w": 82,
+          "h": 68
+        }
+      ]
+    },
+    {
+      "bg": "public/hog/coral/backgrounds/sea-c.webp",
+      "objects": [
+        {
+          "id": "cora_s3_0",
+          "name": "Brass Sextant",
+          "img": "public/hog/coral/ho/sea-010.webp",
+          "x": 178,
+          "y": 411,
+          "w": 88,
+          "h": 72
+        },
+        {
+          "id": "cora_s3_1",
+          "name": "Horizon Mirror",
+          "img": "public/hog/coral/ho/sea-011.webp",
+          "x": 856,
+          "y": 381,
+          "w": 88,
+          "h": 72
+        },
+        {
+          "id": "cora_s3_2",
+          "name": "Nautical Almanac",
+          "img": "public/hog/coral/ho/sea-012.webp",
+          "x": 154,
+          "y": 137,
+          "w": 82,
+          "h": 68
+        },
+        {
+          "id": "cora_s3_3",
+          "name": "Protractor",
+          "img": "public/hog/coral/ho/sea-013.webp",
+          "x": 917,
+          "y": 163,
+          "w": 82,
+          "h": 68
+        },
+        {
+          "id": "cora_s3_4",
+          "name": "Lantern",
+          "img": "public/hog/coral/ho/sea-014.webp",
+          "x": 495,
+          "y": 223,
+          "w": 86,
+          "h": 70
+        }
+      ]
+    },
+    {
+      "bg": "public/hog/coral/backgrounds/sea-d.webp",
+      "objects": [
+        {
+          "id": "cora_s4_0",
+          "name": "Star Wheel",
+          "img": "public/hog/coral/ho/sea-015.webp",
+          "x": 860,
+          "y": 393,
+          "w": 88,
+          "h": 72
+        },
+        {
+          "id": "cora_s4_1",
+          "name": "Cocoa Mug",
+          "img": "public/hog/coral/ho/sea-016.webp",
+          "x": 158,
+          "y": 149,
+          "w": 82,
+          "h": 68
+        },
+        {
+          "id": "cora_s4_2",
+          "name": "Fleece Shawl",
+          "img": "public/hog/coral/ho/sea-017.webp",
+          "x": 921,
+          "y": 139,
+          "w": 82,
+          "h": 68
+        },
+        {
+          "id": "cora_s4_3",
+          "name": "Hibiscus-Ginger Punch",
+          "img": "public/hog/coral/ho/sea-018.webp",
+          "x": 499,
+          "y": 235,
+          "w": 86,
+          "h": 70
+        },
+        {
+          "id": "cora_s4_4",
+          "name": "Pocket Watch",
+          "img": "public/hog/coral/ho/sea-019.webp",
+          "x": 192,
+          "y": 406,
+          "w": 88,
+          "h": 72
+        }
+      ]
+    }
+  ],
+  "pines": [
+    {
+      "bg": "public/hog/coral/backgrounds/pines-a.webp",
+      "objects": [
+        {
+          "id": "isle_s1_0",
+          "name": "Araucaria Cone",
+          "img": "public/hog/coral/ho/pines-000.webp",
+          "x": 493,
+          "y": 224,
+          "w": 86,
+          "h": 70
+        },
+        {
+          "id": "isle_s1_1",
+          "name": "Coral Sand Vial",
+          "img": "public/hog/coral/ho/pines-001.webp",
+          "x": 186,
+          "y": 395,
+          "w": 88,
+          "h": 72
+        },
+        {
+          "id": "isle_s1_2",
+          "name": "Tender Pass",
+          "img": "public/hog/coral/ho/pines-002.webp",
+          "x": 864,
+          "y": 401,
+          "w": 88,
+          "h": 72
+        },
+        {
+          "id": "isle_s1_3",
+          "name": "Carved Outrigger Paddle",
+          "img": "public/hog/coral/ho/pines-003.webp",
+          "x": 162,
+          "y": 157,
+          "w": 82,
+          "h": 68
+        },
+        {
+          "id": "isle_s1_4",
+          "name": "Binoculars",
+          "img": "public/hog/coral/ho/pines-004.webp",
+          "x": 870,
+          "y": 147,
+          "w": 82,
+          "h": 68
+        }
+      ]
+    },
+    {
+      "bg": "public/hog/coral/backgrounds/pines-b.webp",
+      "objects": [
+        {
+          "id": "isle_s2_0",
+          "name": "Pressed Araucaria Fern",
+          "img": "public/hog/coral/ho/pines-005.webp",
+          "x": 190,
+          "y": 407,
+          "w": 88,
+          "h": 72
+        },
+        {
+          "id": "isle_s2_1",
+          "name": "Copper Survey Cap",
+          "img": "public/hog/coral/ho/pines-006.webp",
+          "x": 868,
+          "y": 377,
+          "w": 88,
+          "h": 72
+        },
+        {
+          "id": "isle_s2_2",
+          "name": "Limestone Fossil",
+          "img": "public/hog/coral/ho/pines-007.webp",
+          "x": 166,
+          "y": 133,
+          "w": 82,
+          "h": 68
+        },
+        {
+          "id": "isle_s2_3",
+          "name": "Brass Dividers",
+          "img": "public/hog/coral/ho/pines-008.webp",
+          "x": 874,
+          "y": 159,
+          "w": 82,
+          "h": 68
+        },
+        {
+          "id": "isle_s2_4",
+          "name": "Field Notebook",
+          "img": "public/hog/coral/ho/pines-009.webp",
+          "x": 507,
+          "y": 255,
+          "w": 86,
+          "h": 70
+        }
+      ]
+    },
+    {
+      "bg": "public/hog/coral/backgrounds/pines-c.webp",
+      "objects": [
+        {
+          "id": "isle_s3_0",
+          "name": "Outrigger Paddle",
+          "img": "public/hog/coral/ho/pines-010.webp",
+          "x": 872,
+          "y": 389,
+          "w": 88,
+          "h": 72
+        },
+        {
+          "id": "isle_s3_1",
+          "name": "Reef Fish Guide",
+          "img": "public/hog/coral/ho/pines-011.webp",
+          "x": 170,
+          "y": 145,
+          "w": 82,
+          "h": 68
+        },
+        {
+          "id": "isle_s3_2",
+          "name": "Waterproof Pouch",
+          "img": "public/hog/coral/ho/pines-012.webp",
+          "x": 878,
+          "y": 171,
+          "w": 82,
+          "h": 68
+        },
+        {
+          "id": "isle_s3_3",
+          "name": "Spyglass",
+          "img": "public/hog/coral/ho/pines-013.webp",
+          "x": 511,
+          "y": 231,
+          "w": 86,
+          "h": 70
+        },
+        {
+          "id": "isle_s3_4",
+          "name": "Shell Brooch",
+          "img": "public/hog/coral/ho/pines-014.webp",
+          "x": 204,
+          "y": 402,
+          "w": 88,
+          "h": 72
+        }
+      ]
+    },
+    {
+      "bg": "public/hog/coral/backgrounds/pines-d.webp",
+      "objects": [
+        {
+          "id": "isle_s4_0",
+          "name": "Velvet Disc Case",
+          "img": "public/hog/coral/ho/pines-015.webp",
+          "x": 174,
+          "y": 157,
+          "w": 82,
+          "h": 68
+        },
+        {
+          "id": "isle_s4_1",
+          "name": "Turquoise Snorkel Set",
+          "img": "public/hog/coral/ho/pines-016.webp",
+          "x": 882,
+          "y": 147,
+          "w": 82,
+          "h": 68
+        },
+        {
+          "id": "isle_s4_2",
+          "name": "Vanuatu Chart",
+          "img": "public/hog/coral/ho/pines-017.webp",
+          "x": 515,
+          "y": 243,
+          "w": 86,
+          "h": 70
+        },
+        {
+          "id": "isle_s4_3",
+          "name": "Tea Caddy",
+          "img": "public/hog/coral/ho/pines-018.webp",
+          "x": 208,
+          "y": 414,
+          "w": 88,
+          "h": 72
+        },
+        {
+          "id": "isle_s4_4",
+          "name": "Sketchbook",
+          "img": "public/hog/coral/ho/pines-019.webp",
+          "x": 886,
+          "y": 384,
+          "w": 88,
+          "h": 72
+        }
+      ]
+    }
+  ],
+  "mystery": [
+    {
+      "bg": "public/hog/coral/backgrounds/mystery-a.webp",
+      "objects": [
+        {
+          "id": "myst_s1_0",
+          "name": "Coral Cay Map",
+          "img": "public/hog/coral/ho/mystery-000.webp",
+          "x": 202,
+          "y": 403,
+          "w": 88,
+          "h": 72
+        },
+        {
+          "id": "myst_s1_1",
+          "name": "Coconut Cup",
+          "img": "public/hog/coral/ho/mystery-001.webp",
+          "x": 880,
+          "y": 409,
+          "w": 88,
+          "h": 72
+        },
+        {
+          "id": "myst_s1_2",
+          "name": "Anchor Pin",
+          "img": "public/hog/coral/ho/mystery-002.webp",
+          "x": 123,
+          "y": 129,
+          "w": 82,
+          "h": 68
+        },
+        {
+          "id": "myst_s1_3",
+          "name": "Woven Palm Sun Hat",
+          "img": "public/hog/coral/ho/mystery-003.webp",
+          "x": 886,
+          "y": 155,
+          "w": 82,
+          "h": 68
+        },
+        {
+          "id": "myst_s1_4",
+          "name": "Postcard",
+          "img": "public/hog/coral/ho/mystery-004.webp",
+          "x": 519,
+          "y": 251,
+          "w": 86,
+          "h": 70
+        }
+      ]
+    },
+    {
+      "bg": "public/hog/coral/backgrounds/mystery-b.webp",
+      "objects": [
+        {
+          "id": "myst_s2_0",
+          "name": "Pressed Sea-Hibiscus",
+          "img": "public/hog/coral/ho/mystery-005.webp",
+          "x": 884,
+          "y": 385,
+          "w": 88,
+          "h": 72
+        },
+        {
+          "id": "myst_s2_1",
+          "name": "Oilcloth Wrap",
+          "img": "public/hog/coral/ho/mystery-006.webp",
+          "x": 127,
+          "y": 141,
+          "w": 82,
+          "h": 68
+        },
+        {
+          "id": "myst_s2_2",
+          "name": "Tripod Plumb-Bob",
+          "img": "public/hog/coral/ho/mystery-007.webp",
+          "x": 890,
+          "y": 167,
+          "w": 82,
+          "h": 68
+        },
+        {
+          "id": "myst_s2_3",
+          "name": "Magnifier",
+          "img": "public/hog/coral/ho/mystery-008.webp",
+          "x": 523,
+          "y": 227,
+          "w": 86,
+          "h": 70
+        },
+        {
+          "id": "myst_s2_4",
+          "name": "Survey Note",
+          "img": "public/hog/coral/ho/mystery-009.webp",
+          "x": 216,
+          "y": 398,
+          "w": 88,
+          "h": 72
+        }
+      ]
+    },
+    {
+      "bg": "public/hog/coral/backgrounds/mystery-c.webp",
+      "objects": [
+        {
+          "id": "myst_s3_0",
+          "name": "Snorkel Mask",
+          "img": "public/hog/coral/ho/mystery-010.webp",
+          "x": 131,
+          "y": 153,
+          "w": 82,
+          "h": 68
+        },
+        {
+          "id": "myst_s3_1",
+          "name": "Sea Turtle Sketch",
+          "img": "public/hog/coral/ho/mystery-011.webp",
+          "x": 894,
+          "y": 143,
+          "w": 82,
+          "h": 68
+        },
+        {
+          "id": "myst_s3_2",
+          "name": "Cowrie Shell",
+          "img": "public/hog/coral/ho/mystery-012.webp",
+          "x": 527,
+          "y": 239,
+          "w": 86,
+          "h": 70
+        },
+        {
+          "id": "myst_s3_3",
+          "name": "Brass Loupe",
+          "img": "public/hog/coral/ho/mystery-013.webp",
+          "x": 220,
+          "y": 410,
+          "w": 88,
+          "h": 72
+        },
+        {
+          "id": "myst_s3_4",
+          "name": "Tide Chart",
+          "img": "public/hog/coral/ho/mystery-014.webp",
+          "x": 843,
+          "y": 380,
+          "w": 88,
+          "h": 72
+        }
+      ]
+    },
+    {
+      "bg": "public/hog/coral/backgrounds/mystery-d.webp",
+      "objects": [
+        {
+          "id": "myst_s4_0",
+          "name": "Pineapple Plate",
+          "img": "public/hog/coral/ho/mystery-015.webp",
+          "x": 898,
+          "y": 155,
+          "w": 82,
+          "h": 68
+        },
+        {
+          "id": "myst_s4_1",
+          "name": "Fresh Golden Pineapple",
+          "img": "public/hog/coral/ho/mystery-016.webp",
+          "x": 531,
+          "y": 251,
+          "w": 86,
+          "h": 70
+        },
+        {
+          "id": "myst_s4_2",
+          "name": "Fiji Bearing Map",
+          "img": "public/hog/coral/ho/mystery-017.webp",
+          "x": 224,
+          "y": 386,
+          "w": 88,
+          "h": 72
+        },
+        {
+          "id": "myst_s4_3",
+          "name": "Deck Lantern",
+          "img": "public/hog/coral/ho/mystery-018.webp",
+          "x": 847,
+          "y": 392,
+          "w": 88,
+          "h": 72
+        },
+        {
+          "id": "myst_s4_4",
+          "name": "Journal",
+          "img": "public/hog/coral/ho/mystery-019.webp",
+          "x": 145,
+          "y": 148,
+          "w": 82,
+          "h": 68
+        }
+      ]
+    }
+  ],
+  "dravuni": [
+    {
+      "bg": "public/hog/coral/backgrounds/dravuni-a.webp",
+      "objects": [
+        {
+          "id": "drav_s1_0",
+          "name": "Ridge Trail Map",
+          "img": "public/hog/coral/ho/dravuni-000.webp",
+          "x": 841,
+          "y": 381,
+          "w": 88,
+          "h": 72
+        },
+        {
+          "id": "drav_s1_1",
+          "name": "Walking Stick",
+          "img": "public/hog/coral/ho/dravuni-001.webp",
+          "x": 139,
+          "y": 137,
+          "w": 82,
+          "h": 68
+        },
+        {
+          "id": "drav_s1_2",
+          "name": "Brass Telescope",
+          "img": "public/hog/coral/ho/dravuni-002.webp",
+          "x": 902,
+          "y": 163,
+          "w": 82,
+          "h": 68
+        },
+        {
+          "id": "drav_s1_3",
+          "name": "Woven Pandanus Fan",
+          "img": "public/hog/coral/ho/dravuni-003.webp",
+          "x": 535,
+          "y": 223,
+          "w": 86,
+          "h": 70
+        },
+        {
+          "id": "drav_s1_4",
+          "name": "Canteen",
+          "img": "public/hog/coral/ho/dravuni-004.webp",
+          "x": 173,
+          "y": 394,
+          "w": 88,
+          "h": 72
+        }
+      ]
+    },
+    {
+      "bg": "public/hog/coral/backgrounds/dravuni-b.webp",
+      "objects": [
+        {
+          "id": "drav_s2_0",
+          "name": "Pressed Pandanus Blossom",
+          "img": "public/hog/coral/ho/dravuni-005.webp",
+          "x": 143,
+          "y": 149,
+          "w": 82,
+          "h": 68
+        },
+        {
+          "id": "drav_s2_1",
+          "name": "Lookout Cairn Key",
+          "img": "public/hog/coral/ho/dravuni-006.webp",
+          "x": 906,
+          "y": 139,
+          "w": 82,
+          "h": 68
+        },
+        {
+          "id": "drav_s2_2",
+          "name": "Reef Bearing Chart",
+          "img": "public/hog/coral/ho/dravuni-007.webp",
+          "x": 539,
+          "y": 235,
+          "w": 86,
+          "h": 70
+        },
+        {
+          "id": "drav_s2_3",
+          "name": "Protractor",
+          "img": "public/hog/coral/ho/dravuni-008.webp",
+          "x": 177,
+          "y": 406,
+          "w": 88,
+          "h": 72
+        },
+        {
+          "id": "drav_s2_4",
+          "name": "Pencil",
+          "img": "public/hog/coral/ho/dravuni-009.webp",
+          "x": 855,
+          "y": 412,
+          "w": 88,
+          "h": 72
+        }
+      ]
+    },
+    {
+      "bg": "public/hog/coral/backgrounds/dravuni-c.webp",
+      "objects": [
+        {
+          "id": "drav_s3_0",
+          "name": "Whale Sanctuary Map",
+          "img": "public/hog/coral/ho/dravuni-010.webp",
+          "x": 910,
+          "y": 151,
+          "w": 82,
+          "h": 68
+        },
+        {
+          "id": "drav_s3_1",
+          "name": "Three Pearl Discs",
+          "img": "public/hog/coral/ho/dravuni-011.webp",
+          "x": 543,
+          "y": 247,
+          "w": 86,
+          "h": 70
+        },
+        {
+          "id": "drav_s3_2",
+          "name": "Brass Ruler",
+          "img": "public/hog/coral/ho/dravuni-012.webp",
+          "x": 181,
+          "y": 382,
+          "w": 88,
+          "h": 72
+        },
+        {
+          "id": "drav_s3_3",
+          "name": "Shell Necklace",
+          "img": "public/hog/coral/ho/dravuni-013.webp",
+          "x": 859,
+          "y": 388,
+          "w": 88,
+          "h": 72
+        },
+        {
+          "id": "drav_s3_4",
+          "name": "Notebook",
+          "img": "public/hog/coral/ho/dravuni-014.webp",
+          "x": 157,
+          "y": 144,
+          "w": 82,
+          "h": 68
+        }
+      ]
+    },
+    {
+      "bg": "public/hog/coral/backgrounds/dravuni-d.webp",
+      "objects": [
+        {
+          "id": "drav_s4_0",
+          "name": "Tropical Fruit Tart",
+          "img": "public/hog/coral/ho/dravuni-015.webp",
+          "x": 492,
+          "y": 223,
+          "w": 86,
+          "h": 70
+        },
+        {
+          "id": "drav_s4_1",
+          "name": "Tropical Fruit Bowl",
+          "img": "public/hog/coral/ho/dravuni-016.webp",
+          "x": 185,
+          "y": 394,
+          "w": 88,
+          "h": 72
+        },
+        {
+          "id": "drav_s4_2",
+          "name": "Brass Lamp",
+          "img": "public/hog/coral/ho/dravuni-017.webp",
+          "x": 863,
+          "y": 400,
+          "w": 88,
+          "h": 72
+        },
+        {
+          "id": "drav_s4_3",
+          "name": "Logbook",
+          "img": "public/hog/coral/ho/dravuni-018.webp",
+          "x": 161,
+          "y": 156,
+          "w": 82,
+          "h": 68
+        },
+        {
+          "id": "drav_s4_4",
+          "name": "Compass",
+          "img": "public/hog/coral/ho/dravuni-019.webp",
+          "x": 924,
+          "y": 146,
+          "w": 82,
+          "h": 68
+        }
+      ]
+    }
+  ],
+  "tahiti": [
+    {
+      "bg": "public/hog/coral/backgrounds/tahiti-a.webp",
+      "objects": [
+        {
+          "id": "tahi_s1_0",
+          "name": "Moorea Postcard",
+          "img": "public/hog/coral/ho/tahiti-000.webp",
+          "x": 155,
+          "y": 145,
+          "w": 82,
+          "h": 68
+        },
+        {
+          "id": "tahi_s1_1",
+          "name": "Outrigger Model",
+          "img": "public/hog/coral/ho/tahiti-001.webp",
+          "x": 918,
+          "y": 171,
+          "w": 82,
+          "h": 68
+        },
+        {
+          "id": "tahi_s1_2",
+          "name": "Vanilla Bean Pod",
+          "img": "public/hog/coral/ho/tahiti-002.webp",
+          "x": 496,
+          "y": 231,
+          "w": 86,
+          "h": 70
+        },
+        {
+          "id": "tahi_s1_3",
+          "name": "Tahitian Tiare Lei",
+          "img": "public/hog/coral/ho/tahiti-003.webp",
+          "x": 189,
+          "y": 402,
+          "w": 88,
+          "h": 72
+        },
+        {
+          "id": "tahi_s1_4",
+          "name": "Spyglass",
+          "img": "public/hog/coral/ho/tahiti-004.webp",
+          "x": 867,
+          "y": 408,
+          "w": 88,
+          "h": 72
+        }
+      ]
+    },
+    {
+      "bg": "public/hog/coral/backgrounds/tahiti-b.webp",
+      "objects": [
+        {
+          "id": "tahi_s2_0",
+          "name": "1862 Brass Astrolabe",
+          "img": "public/hog/coral/ho/tahiti-005.webp",
+          "x": 922,
+          "y": 147,
+          "w": 82,
+          "h": 68
+        },
+        {
+          "id": "tahi_s2_1",
+          "name": "Museum Key",
+          "img": "public/hog/coral/ho/tahiti-006.webp",
+          "x": 500,
+          "y": 243,
+          "w": 86,
+          "h": 70
+        },
+        {
+          "id": "tahi_s2_2",
+          "name": "Star Almanac",
+          "img": "public/hog/coral/ho/tahiti-007.webp",
+          "x": 193,
+          "y": 414,
+          "w": 88,
+          "h": 72
+        },
+        {
+          "id": "tahi_s2_3",
+          "name": "Velvet Cloth",
+          "img": "public/hog/coral/ho/tahiti-008.webp",
+          "x": 871,
+          "y": 384,
+          "w": 88,
+          "h": 72
+        },
+        {
+          "id": "tahi_s2_4",
+          "name": "Magnifier",
+          "img": "public/hog/coral/ho/tahiti-009.webp",
+          "x": 169,
+          "y": 140,
+          "w": 82,
+          "h": 68
+        }
+      ]
+    },
+    {
+      "bg": "public/hog/coral/backgrounds/tahiti-c.webp",
+      "objects": [
+        {
+          "id": "tahi_s3_0",
+          "name": "Coral Star-Beam Lens",
+          "img": "public/hog/coral/ho/tahiti-010.webp",
+          "x": 504,
+          "y": 255,
+          "w": 86,
+          "h": 70
+        },
+        {
+          "id": "tahi_s3_1",
+          "name": "Sanctuary Chart",
+          "img": "public/hog/coral/ho/tahiti-011.webp",
+          "x": 197,
+          "y": 390,
+          "w": 88,
+          "h": 72
+        },
+        {
+          "id": "tahi_s3_2",
+          "name": "Brass Vernier",
+          "img": "public/hog/coral/ho/tahiti-012.webp",
+          "x": 875,
+          "y": 396,
+          "w": 88,
+          "h": 72
+        },
+        {
+          "id": "tahi_s3_3",
+          "name": "Pearl Pin",
+          "img": "public/hog/coral/ho/tahiti-013.webp",
+          "x": 173,
+          "y": 152,
+          "w": 82,
+          "h": 68
+        },
+        {
+          "id": "tahi_s3_4",
+          "name": "Keeper's Seal",
+          "img": "public/hog/coral/ho/tahiti-014.webp",
+          "x": 881,
+          "y": 142,
+          "w": 82,
+          "h": 68
+        }
+      ]
+    },
+    {
+      "bg": "public/hog/coral/backgrounds/tahiti-d.webp",
+      "objects": [
+        {
+          "id": "tahi_s4_0",
+          "name": "Leather Herbarium Album",
+          "img": "public/hog/coral/ho/tahiti-015.webp",
+          "x": 201,
+          "y": 402,
+          "w": 88,
+          "h": 72
+        },
+        {
+          "id": "tahi_s4_1",
+          "name": "Gala Menu",
+          "img": "public/hog/coral/ho/tahiti-016.webp",
+          "x": 879,
+          "y": 408,
+          "w": 88,
+          "h": 72
+        },
+        {
+          "id": "tahi_s4_2",
+          "name": "Mango Mocktail",
+          "img": "public/hog/coral/ho/tahiti-017.webp",
+          "x": 122,
+          "y": 128,
+          "w": 82,
+          "h": 68
+        },
+        {
+          "id": "tahi_s4_3",
+          "name": "Tiare Blossom",
+          "img": "public/hog/coral/ho/tahiti-018.webp",
+          "x": 885,
+          "y": 154,
+          "w": 82,
+          "h": 68
+        },
+        {
+          "id": "tahi_s4_4",
+          "name": "Coral-Ribbon Brass Key",
+          "img": "public/hog/coral/ho/tahiti-019.webp",
+          "x": 518,
+          "y": 250,
+          "w": 86,
+          "h": 70
+        }
+      ]
+    },
+    {
+      "bg": "public/hog/coral/backgrounds/tahiti-e.webp",
+      "objects": [
+        {
+          "id": "tahi_s5_0",
+          "name": "Polar Magnetic Needle",
+          "img": "public/hog/coral/ho/tahiti-020.webp",
+          "x": 883,
+          "y": 384,
+          "w": 88,
+          "h": 72
+        },
+        {
+          "id": "tahi_s5_1",
+          "name": "Antarctic Chart",
+          "img": "public/hog/coral/ho/tahiti-021.webp",
+          "x": 126,
+          "y": 140,
+          "w": 82,
+          "h": 68
+        },
+        {
+          "id": "tahi_s5_2",
+          "name": "Velvet Astrolabe Case",
+          "img": "public/hog/coral/ho/tahiti-022.webp",
+          "x": 889,
+          "y": 166,
+          "w": 82,
+          "h": 68
+        },
+        {
+          "id": "tahi_s5_3",
+          "name": "Brass Dividers",
+          "img": "public/hog/coral/ho/tahiti-023.webp",
+          "x": 522,
+          "y": 226,
+          "w": 86,
+          "h": 70
+        },
+        {
+          "id": "tahi_s5_4",
+          "name": "Logbook",
+          "img": "public/hog/coral/ho/tahiti-024.webp",
+          "x": 215,
+          "y": 397,
+          "w": 88,
+          "h": 72
+        }
+      ]
+    }
+  ]
+}

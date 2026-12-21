@@ -1,0 +1,1 @@
+const t=e=>(Number(e)/1152*100).toFixed(3)+"%",o=e=>(Number(e)/530*100).toFixed(3)+"%",c={currentPanelId:"intro",activeRoute:null,activePortIdx:0,activeSceneIdx:0,ambienceMode:0,unlockedScore:1e3,isPaused:!1,purchasedSouvenirs:[],earnedBadges:[0],earnedDucks:[],routesConfig:{}};export{c as GameState,t as toPctX,o as toPctY};

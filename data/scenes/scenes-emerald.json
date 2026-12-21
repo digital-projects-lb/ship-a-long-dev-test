@@ -1,0 +1,1466 @@
+{
+  "amsterdam": [
+    {
+      "bg": "public/hog/emerald/backgrounds/amsterdam-a.webp",
+      "objects": [
+        {
+          "id": "amst_s1_0",
+          "name": "Tulip Planter",
+          "img": "public/hog/emerald/ho/amsterdam-000.webp",
+          "x": 120,
+          "y": 122,
+          "w": 82,
+          "h": 68
+        },
+        {
+          "id": "amst_s1_1",
+          "name": "Brass Parallel Ruler",
+          "img": "public/hog/emerald/ho/amsterdam-001.webp",
+          "x": 883,
+          "y": 148,
+          "w": 82,
+          "h": 68
+        },
+        {
+          "id": "amst_s1_2",
+          "name": "Canal Mooring Ring",
+          "img": "public/hog/emerald/ho/amsterdam-002.webp",
+          "x": 516,
+          "y": 244,
+          "w": 86,
+          "h": 70
+        },
+        {
+          "id": "amst_s1_3",
+          "name": "Maritime Spyglass",
+          "img": "public/hog/emerald/ho/amsterdam-003.webp",
+          "x": 209,
+          "y": 415,
+          "w": 88,
+          "h": 72
+        },
+        {
+          "id": "amst_s1_4",
+          "name": "Velvet Chart Tube",
+          "img": "public/hog/emerald/ho/amsterdam-004.webp",
+          "x": 887,
+          "y": 385,
+          "w": 88,
+          "h": 72
+        }
+      ]
+    },
+    {
+      "bg": "public/hog/emerald/backgrounds/amsterdam-b.webp",
+      "objects": [
+        {
+          "id": "amst_s2_0",
+          "name": "1854 Meridian Chart",
+          "img": "public/hog/emerald/ho/amsterdam-005.webp",
+          "x": 887,
+          "y": 160,
+          "w": 82,
+          "h": 68
+        },
+        {
+          "id": "amst_s2_1",
+          "name": "Dutch Stroopwafel Plate",
+          "img": "public/hog/emerald/ho/amsterdam-006.webp",
+          "x": 520,
+          "y": 256,
+          "w": 86,
+          "h": 70
+        },
+        {
+          "id": "amst_s2_2",
+          "name": "Magnifying Loupe",
+          "img": "public/hog/emerald/ho/amsterdam-007.webp",
+          "x": 213,
+          "y": 391,
+          "w": 88,
+          "h": 72
+        },
+        {
+          "id": "amst_s2_3",
+          "name": "Inkwell & Quill",
+          "img": "public/hog/emerald/ho/amsterdam-008.webp",
+          "x": 836,
+          "y": 397,
+          "w": 88,
+          "h": 72
+        },
+        {
+          "id": "amst_s2_4",
+          "name": "Shipwright Model",
+          "img": "public/hog/emerald/ho/amsterdam-009.webp",
+          "x": 134,
+          "y": 153,
+          "w": 82,
+          "h": 68
+        }
+      ]
+    },
+    {
+      "bg": "public/hog/emerald/backgrounds/amsterdam-c.webp",
+      "objects": [
+        {
+          "id": "amst_s3_0",
+          "name": "Stroopwafel Tin",
+          "img": "public/hog/emerald/ho/amsterdam-010.webp",
+          "x": 524,
+          "y": 232,
+          "w": 86,
+          "h": 70
+        },
+        {
+          "id": "amst_s3_1",
+          "name": "Canal Bridge Postcard",
+          "img": "public/hog/emerald/ho/amsterdam-011.webp",
+          "x": 217,
+          "y": 403,
+          "w": 88,
+          "h": 72
+        },
+        {
+          "id": "amst_s3_2",
+          "name": "Brass Compass",
+          "img": "public/hog/emerald/ho/amsterdam-012.webp",
+          "x": 840,
+          "y": 409,
+          "w": 88,
+          "h": 72
+        },
+        {
+          "id": "amst_s3_3",
+          "name": "Dutch Porcelain Cup",
+          "img": "public/hog/emerald/ho/amsterdam-013.webp",
+          "x": 138,
+          "y": 129,
+          "w": 82,
+          "h": 68
+        },
+        {
+          "id": "amst_s3_4",
+          "name": "Folding Map",
+          "img": "public/hog/emerald/ho/amsterdam-014.webp",
+          "x": 901,
+          "y": 155,
+          "w": 82,
+          "h": 68
+        }
+      ]
+    },
+    {
+      "bg": "public/hog/emerald/backgrounds/amsterdam-d.webp",
+      "objects": [
+        {
+          "id": "amst_s4_0",
+          "name": "Handwritten Clue Note",
+          "img": "public/hog/emerald/ho/amsterdam-015.webp",
+          "x": 221,
+          "y": 415,
+          "w": 88,
+          "h": 72
+        },
+        {
+          "id": "amst_s4_1",
+          "name": "Brass Scroll Case",
+          "img": "public/hog/emerald/ho/amsterdam-016.webp",
+          "x": 844,
+          "y": 385,
+          "w": 88,
+          "h": 72
+        },
+        {
+          "id": "amst_s4_2",
+          "name": "Table Lantern",
+          "img": "public/hog/emerald/ho/amsterdam-017.webp",
+          "x": 142,
+          "y": 141,
+          "w": 82,
+          "h": 68
+        },
+        {
+          "id": "amst_s4_3",
+          "name": "Tea Caddy",
+          "img": "public/hog/emerald/ho/amsterdam-018.webp",
+          "x": 905,
+          "y": 167,
+          "w": 82,
+          "h": 68
+        },
+        {
+          "id": "amst_s4_4",
+          "name": "Sketchbook",
+          "img": "public/hog/emerald/ho/amsterdam-019.webp",
+          "x": 538,
+          "y": 227,
+          "w": 86,
+          "h": 70
+        }
+      ]
+    }
+  ],
+  "bruges_paris": [
+    {
+      "bg": "public/hog/emerald/backgrounds/bruges-paris-a.webp",
+      "objects": [
+        {
+          "id": "brug_s1_0",
+          "name": "Belfry Postcard",
+          "img": "public/hog/emerald/ho/bruges-paris-000.webp",
+          "x": 899,
+          "y": 156,
+          "w": 82,
+          "h": 68
+        },
+        {
+          "id": "brug_s1_1",
+          "name": "Lace Bookmark",
+          "img": "public/hog/emerald/ho/bruges-paris-001.webp",
+          "x": 532,
+          "y": 252,
+          "w": 86,
+          "h": 70
+        },
+        {
+          "id": "brug_s1_2",
+          "name": "Canal Swan Pin",
+          "img": "public/hog/emerald/ho/bruges-paris-002.webp",
+          "x": 170,
+          "y": 387,
+          "w": 88,
+          "h": 72
+        },
+        {
+          "id": "brug_s1_3",
+          "name": "Pocket Watch",
+          "img": "public/hog/emerald/ho/bruges-paris-003.webp",
+          "x": 848,
+          "y": 393,
+          "w": 88,
+          "h": 72
+        },
+        {
+          "id": "brug_s1_4",
+          "name": "Cobblestone Sketch",
+          "img": "public/hog/emerald/ho/bruges-paris-004.webp",
+          "x": 146,
+          "y": 149,
+          "w": 82,
+          "h": 68
+        }
+      ]
+    },
+    {
+      "bg": "public/hog/emerald/backgrounds/bruges-paris-b.webp",
+      "objects": [
+        {
+          "id": "brug_s2_0",
+          "name": "Stained-Glass Prism",
+          "img": "public/hog/emerald/ho/bruges-paris-005.webp",
+          "x": 536,
+          "y": 228,
+          "w": 86,
+          "h": 70
+        },
+        {
+          "id": "brug_s2_1",
+          "name": "Belgian Waffle & Berries",
+          "img": "public/hog/emerald/ho/bruges-paris-006.webp",
+          "x": 174,
+          "y": 399,
+          "w": 88,
+          "h": 72
+        },
+        {
+          "id": "brug_s2_2",
+          "name": "Brass Astrolabe",
+          "img": "public/hog/emerald/ho/bruges-paris-007.webp",
+          "x": 852,
+          "y": 405,
+          "w": 88,
+          "h": 72
+        },
+        {
+          "id": "brug_s2_3",
+          "name": "Velvet Pouch",
+          "img": "public/hog/emerald/ho/bruges-paris-008.webp",
+          "x": 150,
+          "y": 125,
+          "w": 82,
+          "h": 68
+        },
+        {
+          "id": "brug_s2_4",
+          "name": "Cathedral Guide",
+          "img": "public/hog/emerald/ho/bruges-paris-009.webp",
+          "x": 913,
+          "y": 151,
+          "w": 82,
+          "h": 68
+        }
+      ]
+    },
+    {
+      "bg": "public/hog/emerald/backgrounds/bruges-paris-c.webp",
+      "objects": [
+        {
+          "id": "brug_s3_0",
+          "name": "Figure-Eight Rigging Cord",
+          "img": "public/hog/emerald/ho/bruges-paris-010.webp",
+          "x": 178,
+          "y": 411,
+          "w": 88,
+          "h": 72
+        },
+        {
+          "id": "brug_s3_1",
+          "name": "1854 Optics Pamphlet",
+          "img": "public/hog/emerald/ho/bruges-paris-011.webp",
+          "x": 856,
+          "y": 381,
+          "w": 88,
+          "h": 72
+        },
+        {
+          "id": "brug_s3_2",
+          "name": "Cedar Slipcase",
+          "img": "public/hog/emerald/ho/bruges-paris-012.webp",
+          "x": 154,
+          "y": 137,
+          "w": 82,
+          "h": 68
+        },
+        {
+          "id": "brug_s3_3",
+          "name": "Brass Reading Glass",
+          "img": "public/hog/emerald/ho/bruges-paris-013.webp",
+          "x": 917,
+          "y": 163,
+          "w": 82,
+          "h": 68
+        },
+        {
+          "id": "brug_s3_4",
+          "name": "Seine Bookstamp",
+          "img": "public/hog/emerald/ho/bruges-paris-014.webp",
+          "x": 495,
+          "y": 223,
+          "w": 86,
+          "h": 70
+        }
+      ]
+    },
+    {
+      "bg": "public/hog/emerald/backgrounds/bruges-paris-d.webp",
+      "objects": [
+        {
+          "id": "brug_s4_0",
+          "name": "Waffle Plate",
+          "img": "public/hog/emerald/ho/bruges-paris-015.webp",
+          "x": 860,
+          "y": 393,
+          "w": 88,
+          "h": 72
+        },
+        {
+          "id": "brug_s4_1",
+          "name": "Hot Chocolate Pot",
+          "img": "public/hog/emerald/ho/bruges-paris-016.webp",
+          "x": 158,
+          "y": 149,
+          "w": 82,
+          "h": 68
+        },
+        {
+          "id": "brug_s4_2",
+          "name": "Brass Table Lamp",
+          "img": "public/hog/emerald/ho/bruges-paris-017.webp",
+          "x": 921,
+          "y": 139,
+          "w": 82,
+          "h": 68
+        },
+        {
+          "id": "brug_s4_3",
+          "name": "Lighthouse Token",
+          "img": "public/hog/emerald/ho/bruges-paris-018.webp",
+          "x": 499,
+          "y": 235,
+          "w": 86,
+          "h": 70
+        },
+        {
+          "id": "brug_s4_4",
+          "name": "Flanders Map",
+          "img": "public/hog/emerald/ho/bruges-paris-019.webp",
+          "x": 192,
+          "y": 406,
+          "w": 88,
+          "h": 72
+        }
+      ]
+    }
+  ],
+  "dublin_moher": [
+    {
+      "bg": "public/hog/emerald/backgrounds/dublin-moher-a.webp",
+      "objects": [
+        {
+          "id": "dubl_s1_0",
+          "name": "Trinity Library Key",
+          "img": "public/hog/emerald/ho/dublin-moher-000.webp",
+          "x": 493,
+          "y": 224,
+          "w": 86,
+          "h": 70
+        },
+        {
+          "id": "dubl_s1_1",
+          "name": "Leather Folio",
+          "img": "public/hog/emerald/ho/dublin-moher-001.webp",
+          "x": 186,
+          "y": 395,
+          "w": 88,
+          "h": 72
+        },
+        {
+          "id": "dubl_s1_2",
+          "name": "Brass Bookend",
+          "img": "public/hog/emerald/ho/dublin-moher-002.webp",
+          "x": 864,
+          "y": 401,
+          "w": 88,
+          "h": 72
+        },
+        {
+          "id": "dubl_s1_3",
+          "name": "Celtic Knot Pin",
+          "img": "public/hog/emerald/ho/dublin-moher-003.webp",
+          "x": 162,
+          "y": 157,
+          "w": 82,
+          "h": 68
+        },
+        {
+          "id": "dubl_s1_4",
+          "name": "Quill Pen",
+          "img": "public/hog/emerald/ho/dublin-moher-004.webp",
+          "x": 870,
+          "y": 147,
+          "w": 82,
+          "h": 68
+        }
+      ]
+    },
+    {
+      "bg": "public/hog/emerald/backgrounds/dublin-moher-b.webp",
+      "objects": [
+        {
+          "id": "dubl_s2_0",
+          "name": "Pressed Shamrock",
+          "img": "public/hog/emerald/ho/dublin-moher-005.webp",
+          "x": 190,
+          "y": 407,
+          "w": 88,
+          "h": 72
+        },
+        {
+          "id": "dubl_s2_1",
+          "name": "Irish Soda Bread & Jam",
+          "img": "public/hog/emerald/ho/dublin-moher-006.webp",
+          "x": 868,
+          "y": 377,
+          "w": 88,
+          "h": 72
+        },
+        {
+          "id": "dubl_s2_2",
+          "name": "Brass Dividers",
+          "img": "public/hog/emerald/ho/dublin-moher-007.webp",
+          "x": 166,
+          "y": 133,
+          "w": 82,
+          "h": 68
+        },
+        {
+          "id": "dubl_s2_3",
+          "name": "Harbour Chart",
+          "img": "public/hog/emerald/ho/dublin-moher-008.webp",
+          "x": 874,
+          "y": 159,
+          "w": 82,
+          "h": 68
+        },
+        {
+          "id": "dubl_s2_4",
+          "name": "Magnifier",
+          "img": "public/hog/emerald/ho/dublin-moher-009.webp",
+          "x": 507,
+          "y": 255,
+          "w": 86,
+          "h": 70
+        }
+      ]
+    },
+    {
+      "bg": "public/hog/emerald/backgrounds/dublin-moher-c.webp",
+      "objects": [
+        {
+          "id": "dubl_s3_0",
+          "name": "French Knot-Tying Manual",
+          "img": "public/hog/emerald/ho/dublin-moher-010.webp",
+          "x": 872,
+          "y": 389,
+          "w": 88,
+          "h": 72
+        },
+        {
+          "id": "dubl_s3_1",
+          "name": "Brass Surveyor Tube",
+          "img": "public/hog/emerald/ho/dublin-moher-011.webp",
+          "x": 170,
+          "y": 145,
+          "w": 82,
+          "h": 68
+        },
+        {
+          "id": "dubl_s3_2",
+          "name": "Watchtower Key",
+          "img": "public/hog/emerald/ho/dublin-moher-012.webp",
+          "x": 878,
+          "y": 171,
+          "w": 82,
+          "h": 68
+        },
+        {
+          "id": "dubl_s3_3",
+          "name": "Puffin Feather",
+          "img": "public/hog/emerald/ho/dublin-moher-013.webp",
+          "x": 511,
+          "y": 231,
+          "w": 86,
+          "h": 70
+        },
+        {
+          "id": "dubl_s3_4",
+          "name": "Cliff Sketch",
+          "img": "public/hog/emerald/ho/dublin-moher-014.webp",
+          "x": 204,
+          "y": 402,
+          "w": 88,
+          "h": 72
+        }
+      ]
+    },
+    {
+      "bg": "public/hog/emerald/backgrounds/dublin-moher-d.webp",
+      "objects": [
+        {
+          "id": "dubl_s4_0",
+          "name": "Soda Bread Basket",
+          "img": "public/hog/emerald/ho/dublin-moher-015.webp",
+          "x": 174,
+          "y": 157,
+          "w": 82,
+          "h": 68
+        },
+        {
+          "id": "dubl_s4_1",
+          "name": "Blackberry Jam Jar",
+          "img": "public/hog/emerald/ho/dublin-moher-016.webp",
+          "x": 882,
+          "y": 147,
+          "w": 82,
+          "h": 68
+        },
+        {
+          "id": "dubl_s4_2",
+          "name": "Trinity Library Lamp",
+          "img": "public/hog/emerald/ho/dublin-moher-017.webp",
+          "x": 515,
+          "y": 243,
+          "w": 86,
+          "h": 70
+        },
+        {
+          "id": "dubl_s4_3",
+          "name": "Irish Linen Napkin",
+          "img": "public/hog/emerald/ho/dublin-moher-018.webp",
+          "x": 208,
+          "y": 414,
+          "w": 88,
+          "h": 72
+        },
+        {
+          "id": "dubl_s4_4",
+          "name": "Sea Chart",
+          "img": "public/hog/emerald/ho/dublin-moher-019.webp",
+          "x": 886,
+          "y": 384,
+          "w": 88,
+          "h": 72
+        }
+      ]
+    }
+  ],
+  "north_channel_sea": [
+    {
+      "bg": "public/hog/emerald/backgrounds/north-channel-a.webp",
+      "objects": [
+        {
+          "id": "nort_s1_0",
+          "name": "Shuffleboard Cue",
+          "img": "public/hog/emerald/ho/north-channel-sea-000.webp",
+          "x": 202,
+          "y": 403,
+          "w": 88,
+          "h": 72
+        },
+        {
+          "id": "nort_s1_1",
+          "name": "Wooden Disc",
+          "img": "public/hog/emerald/ho/north-channel-sea-001.webp",
+          "x": 880,
+          "y": 409,
+          "w": 88,
+          "h": 72
+        },
+        {
+          "id": "nort_s1_2",
+          "name": "Scorecard",
+          "img": "public/hog/emerald/ho/north-channel-sea-002.webp",
+          "x": 123,
+          "y": 129,
+          "w": 82,
+          "h": 68
+        },
+        {
+          "id": "nort_s1_3",
+          "name": "Brass Ship Bell",
+          "img": "public/hog/emerald/ho/north-channel-sea-003.webp",
+          "x": 886,
+          "y": 155,
+          "w": 82,
+          "h": 68
+        },
+        {
+          "id": "nort_s1_4",
+          "name": "Binoculars",
+          "img": "public/hog/emerald/ho/north-channel-sea-004.webp",
+          "x": 519,
+          "y": 251,
+          "w": 86,
+          "h": 70
+        }
+      ]
+    },
+    {
+      "bg": "public/hog/emerald/backgrounds/north-channel-b.webp",
+      "objects": [
+        {
+          "id": "nort_s2_0",
+          "name": "Tiered Scone Stand",
+          "img": "public/hog/emerald/ho/north-channel-sea-005.webp",
+          "x": 884,
+          "y": 385,
+          "w": 88,
+          "h": 72
+        },
+        {
+          "id": "nort_s2_1",
+          "name": "Deck Shuffleboard Cue",
+          "img": "public/hog/emerald/ho/north-channel-sea-006.webp",
+          "x": 127,
+          "y": 141,
+          "w": 82,
+          "h": 68
+        },
+        {
+          "id": "nort_s2_2",
+          "name": "Two Sea-Glass Prisms",
+          "img": "public/hog/emerald/ho/north-channel-sea-007.webp",
+          "x": 890,
+          "y": 167,
+          "w": 82,
+          "h": 68
+        },
+        {
+          "id": "nort_s2_3",
+          "name": "Gold Teaspoon",
+          "img": "public/hog/emerald/ho/north-channel-sea-008.webp",
+          "x": 523,
+          "y": 227,
+          "w": 86,
+          "h": 70
+        },
+        {
+          "id": "nort_s2_4",
+          "name": "Optical Diagram",
+          "img": "public/hog/emerald/ho/north-channel-sea-009.webp",
+          "x": 216,
+          "y": 398,
+          "w": 88,
+          "h": 72
+        }
+      ]
+    },
+    {
+      "bg": "public/hog/emerald/backgrounds/north-channel-c.webp",
+      "objects": [
+        {
+          "id": "nort_s3_0",
+          "name": "Geometry Napkin",
+          "img": "public/hog/emerald/ho/north-channel-sea-010.webp",
+          "x": 131,
+          "y": 153,
+          "w": 82,
+          "h": 68
+        },
+        {
+          "id": "nort_s3_1",
+          "name": "Brass Protractor",
+          "img": "public/hog/emerald/ho/north-channel-sea-011.webp",
+          "x": 894,
+          "y": 143,
+          "w": 82,
+          "h": 68
+        },
+        {
+          "id": "nort_s3_2",
+          "name": "Sunset Spyglass",
+          "img": "public/hog/emerald/ho/north-channel-sea-012.webp",
+          "x": 527,
+          "y": 239,
+          "w": 86,
+          "h": 70
+        },
+        {
+          "id": "nort_s3_3",
+          "name": "Deck Lantern",
+          "img": "public/hog/emerald/ho/north-channel-sea-013.webp",
+          "x": 220,
+          "y": 410,
+          "w": 88,
+          "h": 72
+        },
+        {
+          "id": "nort_s3_4",
+          "name": "Tide Table",
+          "img": "public/hog/emerald/ho/north-channel-sea-014.webp",
+          "x": 843,
+          "y": 380,
+          "w": 88,
+          "h": 72
+        }
+      ]
+    },
+    {
+      "bg": "public/hog/emerald/backgrounds/north-channel-d.webp",
+      "objects": [
+        {
+          "id": "nort_s4_0",
+          "name": "Fiddle Rosin",
+          "img": "public/hog/emerald/ho/north-channel-sea-015.webp",
+          "x": 898,
+          "y": 155,
+          "w": 82,
+          "h": 68
+        },
+        {
+          "id": "nort_s4_1",
+          "name": "Cocoa Mug",
+          "img": "public/hog/emerald/ho/north-channel-sea-016.webp",
+          "x": 531,
+          "y": 251,
+          "w": 86,
+          "h": 70
+        },
+        {
+          "id": "nort_s4_2",
+          "name": "Tiered Sultana Scones",
+          "img": "public/hog/emerald/ho/north-channel-sea-017.webp",
+          "x": 224,
+          "y": 386,
+          "w": 88,
+          "h": 72
+        },
+        {
+          "id": "nort_s4_3",
+          "name": "Star Finder",
+          "img": "public/hog/emerald/ho/north-channel-sea-018.webp",
+          "x": 847,
+          "y": 392,
+          "w": 88,
+          "h": 72
+        },
+        {
+          "id": "nort_s4_4",
+          "name": "Ship Logbook",
+          "img": "public/hog/emerald/ho/north-channel-sea-019.webp",
+          "x": 145,
+          "y": 148,
+          "w": 82,
+          "h": 68
+        }
+      ]
+    }
+  ],
+  "skye_hebrides": [
+    {
+      "bg": "public/hog/emerald/backgrounds/skye-hebrides-a.webp",
+      "objects": [
+        {
+          "id": "skye_s1_0",
+          "name": "Heather Sprig",
+          "img": "public/hog/emerald/ho/skye-hebrides-000.webp",
+          "x": 841,
+          "y": 381,
+          "w": 88,
+          "h": 72
+        },
+        {
+          "id": "skye_s1_1",
+          "name": "Lighthouse Postcard",
+          "img": "public/hog/emerald/ho/skye-hebrides-001.webp",
+          "x": 139,
+          "y": 137,
+          "w": 82,
+          "h": 68
+        },
+        {
+          "id": "skye_s1_2",
+          "name": "Brass Key",
+          "img": "public/hog/emerald/ho/skye-hebrides-002.webp",
+          "x": 902,
+          "y": 163,
+          "w": 82,
+          "h": 68
+        },
+        {
+          "id": "skye_s1_3",
+          "name": "Raincoat Clasp",
+          "img": "public/hog/emerald/ho/skye-hebrides-003.webp",
+          "x": 535,
+          "y": 223,
+          "w": 86,
+          "h": 70
+        },
+        {
+          "id": "skye_s1_4",
+          "name": "Moorland Map",
+          "img": "public/hog/emerald/ho/skye-hebrides-004.webp",
+          "x": 173,
+          "y": 394,
+          "w": 88,
+          "h": 72
+        }
+      ]
+    },
+    {
+      "bg": "public/hog/emerald/backgrounds/skye-hebrides-b.webp",
+      "objects": [
+        {
+          "id": "skye_s2_0",
+          "name": "1854 Watch-Log",
+          "img": "public/hog/emerald/ho/skye-hebrides-005.webp",
+          "x": 143,
+          "y": 149,
+          "w": 82,
+          "h": 68
+        },
+        {
+          "id": "skye_s2_1",
+          "name": "Tartan Shortbread Tin",
+          "img": "public/hog/emerald/ho/skye-hebrides-006.webp",
+          "x": 906,
+          "y": 139,
+          "w": 82,
+          "h": 68
+        },
+        {
+          "id": "skye_s2_2",
+          "name": "Signal Flag",
+          "img": "public/hog/emerald/ho/skye-hebrides-007.webp",
+          "x": 539,
+          "y": 235,
+          "w": 86,
+          "h": 70
+        },
+        {
+          "id": "skye_s2_3",
+          "name": "Brass Telescope",
+          "img": "public/hog/emerald/ho/skye-hebrides-008.webp",
+          "x": 177,
+          "y": 406,
+          "w": 88,
+          "h": 72
+        },
+        {
+          "id": "skye_s2_4",
+          "name": "Keeper's Log",
+          "img": "public/hog/emerald/ho/skye-hebrides-009.webp",
+          "x": 855,
+          "y": 412,
+          "w": 88,
+          "h": 72
+        }
+      ]
+    },
+    {
+      "bg": "public/hog/emerald/backgrounds/skye-hebrides-c.webp",
+      "objects": [
+        {
+          "id": "skye_s3_0",
+          "name": "Highland Steam Carriage",
+          "img": "public/hog/emerald/ho/skye-hebrides-010.webp",
+          "x": 910,
+          "y": 151,
+          "w": 82,
+          "h": 68
+        },
+        {
+          "id": "skye_s3_1",
+          "name": "Brass Pelorus",
+          "img": "public/hog/emerald/ho/skye-hebrides-011.webp",
+          "x": 543,
+          "y": 247,
+          "w": 86,
+          "h": 70
+        },
+        {
+          "id": "skye_s3_2",
+          "name": "Kelp Specimen",
+          "img": "public/hog/emerald/ho/skye-hebrides-012.webp",
+          "x": 181,
+          "y": 382,
+          "w": 88,
+          "h": 72
+        },
+        {
+          "id": "skye_s3_3",
+          "name": "Tide Gauge",
+          "img": "public/hog/emerald/ho/skye-hebrides-013.webp",
+          "x": 859,
+          "y": 388,
+          "w": 88,
+          "h": 72
+        },
+        {
+          "id": "skye_s3_4",
+          "name": "Compass Rose",
+          "img": "public/hog/emerald/ho/skye-hebrides-014.webp",
+          "x": 157,
+          "y": 144,
+          "w": 82,
+          "h": 68
+        }
+      ]
+    },
+    {
+      "bg": "public/hog/emerald/backgrounds/skye-hebrides-d.webp",
+      "objects": [
+        {
+          "id": "skye_s4_0",
+          "name": "Shortbread Tin",
+          "img": "public/hog/emerald/ho/skye-hebrides-015.webp",
+          "x": 492,
+          "y": 223,
+          "w": 86,
+          "h": 70
+        },
+        {
+          "id": "skye_s4_1",
+          "name": "Tartan Ribbon",
+          "img": "public/hog/emerald/ho/skye-hebrides-016.webp",
+          "x": 185,
+          "y": 394,
+          "w": 88,
+          "h": 72
+        },
+        {
+          "id": "skye_s4_2",
+          "name": "Neist Point Lighthouse",
+          "img": "public/hog/emerald/ho/skye-hebrides-017.webp",
+          "x": 863,
+          "y": 400,
+          "w": 88,
+          "h": 72
+        },
+        {
+          "id": "skye_s4_3",
+          "name": "Hebrides Chart",
+          "img": "public/hog/emerald/ho/skye-hebrides-018.webp",
+          "x": 161,
+          "y": 156,
+          "w": 82,
+          "h": 68
+        },
+        {
+          "id": "skye_s4_4",
+          "name": "Teacup",
+          "img": "public/hog/emerald/ho/skye-hebrides-019.webp",
+          "x": 924,
+          "y": 146,
+          "w": 82,
+          "h": 68
+        }
+      ]
+    }
+  ],
+  "ness_orkney": [
+    {
+      "bg": "public/hog/emerald/backgrounds/ness-orkney-a.webp",
+      "objects": [
+        {
+          "id": "ness_s1_0",
+          "name": "Castle Gate Key",
+          "img": "public/hog/emerald/ho/ness-orkney-000.webp",
+          "x": 155,
+          "y": 145,
+          "w": 82,
+          "h": 68
+        },
+        {
+          "id": "ness_s1_1",
+          "name": "Loch Spyglass",
+          "img": "public/hog/emerald/ho/ness-orkney-001.webp",
+          "x": 918,
+          "y": 171,
+          "w": 82,
+          "h": 68
+        },
+        {
+          "id": "ness_s1_2",
+          "name": "Stone Rubbing",
+          "img": "public/hog/emerald/ho/ness-orkney-002.webp",
+          "x": 496,
+          "y": 231,
+          "w": 86,
+          "h": 70
+        },
+        {
+          "id": "ness_s1_3",
+          "name": "Highland Brooch",
+          "img": "public/hog/emerald/ho/ness-orkney-003.webp",
+          "x": 189,
+          "y": 402,
+          "w": 88,
+          "h": 72
+        },
+        {
+          "id": "ness_s1_4",
+          "name": "Field Notebook",
+          "img": "public/hog/emerald/ho/ness-orkney-004.webp",
+          "x": 867,
+          "y": 408,
+          "w": 88,
+          "h": 72
+        }
+      ]
+    },
+    {
+      "bg": "public/hog/emerald/backgrounds/ness-orkney-b.webp",
+      "objects": [
+        {
+          "id": "ness_s2_0",
+          "name": "Standing Stone Sketch",
+          "img": "public/hog/emerald/ho/ness-orkney-005.webp",
+          "x": 922,
+          "y": 147,
+          "w": 82,
+          "h": 68
+        },
+        {
+          "id": "ness_s2_1",
+          "name": "Highland Tartan Scarf",
+          "img": "public/hog/emerald/ho/ness-orkney-006.webp",
+          "x": 500,
+          "y": 243,
+          "w": 86,
+          "h": 70
+        },
+        {
+          "id": "ness_s2_2",
+          "name": "Brass Compass",
+          "img": "public/hog/emerald/ho/ness-orkney-007.webp",
+          "x": 193,
+          "y": 414,
+          "w": 88,
+          "h": 72
+        },
+        {
+          "id": "ness_s2_3",
+          "name": "Orkney Map",
+          "img": "public/hog/emerald/ho/ness-orkney-008.webp",
+          "x": 871,
+          "y": 384,
+          "w": 88,
+          "h": 72
+        },
+        {
+          "id": "ness_s2_4",
+          "name": "Wool Scarf",
+          "img": "public/hog/emerald/ho/ness-orkney-009.webp",
+          "x": 169,
+          "y": 140,
+          "w": 82,
+          "h": 68
+        }
+      ]
+    },
+    {
+      "bg": "public/hog/emerald/backgrounds/ness-orkney-c.webp",
+      "objects": [
+        {
+          "id": "ness_s3_0",
+          "name": "Orkney Spiral Medallion",
+          "img": "public/hog/emerald/ho/ness-orkney-010.webp",
+          "x": 504,
+          "y": 255,
+          "w": 86,
+          "h": 70
+        },
+        {
+          "id": "ness_s3_1",
+          "name": "Carved Compass Box",
+          "img": "public/hog/emerald/ho/ness-orkney-011.webp",
+          "x": 197,
+          "y": 390,
+          "w": 88,
+          "h": 72
+        },
+        {
+          "id": "ness_s3_2",
+          "name": "Whaling Logbook",
+          "img": "public/hog/emerald/ho/ness-orkney-012.webp",
+          "x": 875,
+          "y": 396,
+          "w": 88,
+          "h": 72
+        },
+        {
+          "id": "ness_s3_3",
+          "name": "Brass Magnifier",
+          "img": "public/hog/emerald/ho/ness-orkney-013.webp",
+          "x": 173,
+          "y": 152,
+          "w": 82,
+          "h": 68
+        },
+        {
+          "id": "ness_s3_4",
+          "name": "Harbour Seal",
+          "img": "public/hog/emerald/ho/ness-orkney-014.webp",
+          "x": 881,
+          "y": 142,
+          "w": 82,
+          "h": 68
+        }
+      ]
+    },
+    {
+      "bg": "public/hog/emerald/backgrounds/ness-orkney-d.webp",
+      "objects": [
+        {
+          "id": "ness_s4_0",
+          "name": "Velvet Prism Wrap",
+          "img": "public/hog/emerald/ho/ness-orkney-015.webp",
+          "x": 201,
+          "y": 402,
+          "w": 88,
+          "h": 72
+        },
+        {
+          "id": "ness_s4_1",
+          "name": "Ferry Ticket",
+          "img": "public/hog/emerald/ho/ness-orkney-016.webp",
+          "x": 879,
+          "y": 408,
+          "w": 88,
+          "h": 72
+        },
+        {
+          "id": "ness_s4_2",
+          "name": "Engraved Pewter Quaich",
+          "img": "public/hog/emerald/ho/ness-orkney-017.webp",
+          "x": 122,
+          "y": 128,
+          "w": 82,
+          "h": 68
+        },
+        {
+          "id": "ness_s4_3",
+          "name": "Scapa Flow Chart",
+          "img": "public/hog/emerald/ho/ness-orkney-018.webp",
+          "x": 885,
+          "y": 154,
+          "w": 82,
+          "h": 68
+        },
+        {
+          "id": "ness_s4_4",
+          "name": "Pewter Picnic Flask",
+          "img": "public/hog/emerald/ho/ness-orkney-019.webp",
+          "x": 518,
+          "y": 250,
+          "w": 86,
+          "h": 70
+        }
+      ]
+    }
+  ],
+  "edinburgh": [
+    {
+      "bg": "public/hog/emerald/backgrounds/edinburgh-a.webp",
+      "objects": [
+        {
+          "id": "edin_s1_0",
+          "name": "Royal Mile Map",
+          "img": "public/hog/emerald/ho/edinburgh-000.webp",
+          "x": 879,
+          "y": 143,
+          "w": 82,
+          "h": 68
+        },
+        {
+          "id": "edin_s1_1",
+          "name": "Bookshop Stamp",
+          "img": "public/hog/emerald/ho/edinburgh-001.webp",
+          "x": 512,
+          "y": 239,
+          "w": 86,
+          "h": 70
+        },
+        {
+          "id": "edin_s1_2",
+          "name": "Tartan Bookmark",
+          "img": "public/hog/emerald/ho/edinburgh-002.webp",
+          "x": 205,
+          "y": 410,
+          "w": 88,
+          "h": 72
+        },
+        {
+          "id": "edin_s1_3",
+          "name": "Brass Thistle Pin",
+          "img": "public/hog/emerald/ho/edinburgh-003.webp",
+          "x": 883,
+          "y": 380,
+          "w": 88,
+          "h": 72
+        },
+        {
+          "id": "edin_s1_4",
+          "name": "Pocket Watch",
+          "img": "public/hog/emerald/ho/edinburgh-004.webp",
+          "x": 126,
+          "y": 136,
+          "w": 82,
+          "h": 68
+        }
+      ]
+    },
+    {
+      "bg": "public/hog/emerald/backgrounds/edinburgh-b.webp",
+      "objects": [
+        {
+          "id": "edin_s2_0",
+          "name": "Observatory Key",
+          "img": "public/hog/emerald/ho/edinburgh-005.webp",
+          "x": 516,
+          "y": 251,
+          "w": 86,
+          "h": 70
+        },
+        {
+          "id": "edin_s2_1",
+          "name": "Meridian Transit Lens",
+          "img": "public/hog/emerald/ho/edinburgh-006.webp",
+          "x": 209,
+          "y": 386,
+          "w": 88,
+          "h": 72
+        },
+        {
+          "id": "edin_s2_2",
+          "name": "1854 Chart",
+          "img": "public/hog/emerald/ho/edinburgh-007.webp",
+          "x": 887,
+          "y": 392,
+          "w": 88,
+          "h": 72
+        },
+        {
+          "id": "edin_s2_3",
+          "name": "Brass Vernier",
+          "img": "public/hog/emerald/ho/edinburgh-008.webp",
+          "x": 130,
+          "y": 148,
+          "w": 82,
+          "h": 68
+        },
+        {
+          "id": "edin_s2_4",
+          "name": "Star Almanac",
+          "img": "public/hog/emerald/ho/edinburgh-009.webp",
+          "x": 893,
+          "y": 138,
+          "w": 82,
+          "h": 68
+        }
+      ]
+    },
+    {
+      "bg": "public/hog/emerald/backgrounds/edinburgh-c.webp",
+      "objects": [
+        {
+          "id": "edin_s3_0",
+          "name": "Emerald Compass Wheel",
+          "img": "public/hog/emerald/ho/edinburgh-010.webp",
+          "x": 213,
+          "y": 398,
+          "w": 88,
+          "h": 72
+        },
+        {
+          "id": "edin_s3_1",
+          "name": "Sanctuary Chart",
+          "img": "public/hog/emerald/ho/edinburgh-011.webp",
+          "x": 836,
+          "y": 404,
+          "w": 88,
+          "h": 72
+        },
+        {
+          "id": "edin_s3_2",
+          "name": "Refraction Mirror",
+          "img": "public/hog/emerald/ho/edinburgh-012.webp",
+          "x": 134,
+          "y": 124,
+          "w": 82,
+          "h": 68
+        },
+        {
+          "id": "edin_s3_3",
+          "name": "Brass Ruler",
+          "img": "public/hog/emerald/ho/edinburgh-013.webp",
+          "x": 897,
+          "y": 150,
+          "w": 82,
+          "h": 68
+        },
+        {
+          "id": "edin_s3_4",
+          "name": "Keeper's Seal",
+          "img": "public/hog/emerald/ho/edinburgh-014.webp",
+          "x": 530,
+          "y": 246,
+          "w": 86,
+          "h": 70
+        }
+      ]
+    },
+    {
+      "bg": "public/hog/emerald/backgrounds/edinburgh-d.webp",
+      "objects": [
+        {
+          "id": "edin_s4_0",
+          "name": "Emerald Circle Medallion",
+          "img": "public/hog/emerald/ho/edinburgh-015.webp",
+          "x": 840,
+          "y": 380,
+          "w": 88,
+          "h": 72
+        },
+        {
+          "id": "edin_s4_1",
+          "name": "Gala Menu",
+          "img": "public/hog/emerald/ho/edinburgh-016.webp",
+          "x": 138,
+          "y": 136,
+          "w": 82,
+          "h": 68
+        },
+        {
+          "id": "edin_s4_2",
+          "name": "Crystal Glass",
+          "img": "public/hog/emerald/ho/edinburgh-017.webp",
+          "x": 901,
+          "y": 162,
+          "w": 82,
+          "h": 68
+        },
+        {
+          "id": "edin_s4_3",
+          "name": "Shortbread Platter",
+          "img": "public/hog/emerald/ho/edinburgh-018.webp",
+          "x": 534,
+          "y": 222,
+          "w": 86,
+          "h": 70
+        },
+        {
+          "id": "edin_s4_4",
+          "name": "Royal Mile Brass Key",
+          "img": "public/hog/emerald/ho/edinburgh-019.webp",
+          "x": 172,
+          "y": 393,
+          "w": 88,
+          "h": 72
+        }
+      ]
+    },
+    {
+      "bg": "public/hog/emerald/backgrounds/edinburgh-e.webp",
+      "objects": [
+        {
+          "id": "edin_s5_0",
+          "name": "South Pacific Chart",
+          "img": "public/hog/emerald/ho/edinburgh-020.webp",
+          "x": 142,
+          "y": 148,
+          "w": 82,
+          "h": 68
+        },
+        {
+          "id": "edin_s5_1",
+          "name": "Coral Compass Rose",
+          "img": "public/hog/emerald/ho/edinburgh-021.webp",
+          "x": 905,
+          "y": 138,
+          "w": 82,
+          "h": 68
+        },
+        {
+          "id": "edin_s5_2",
+          "name": "Velvet Transit Case",
+          "img": "public/hog/emerald/ho/edinburgh-022.webp",
+          "x": 538,
+          "y": 234,
+          "w": 86,
+          "h": 70
+        },
+        {
+          "id": "edin_s5_3",
+          "name": "Brass Dividers",
+          "img": "public/hog/emerald/ho/edinburgh-023.webp",
+          "x": 176,
+          "y": 405,
+          "w": 88,
+          "h": 72
+        },
+        {
+          "id": "edin_s5_4",
+          "name": "Logbook",
+          "img": "public/hog/emerald/ho/edinburgh-024.webp",
+          "x": 854,
+          "y": 411,
+          "w": 88,
+          "h": 72
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2274 @@
+{
+  "barcelona": [
+    {
+      "bg": "public/hog/blue/backgrounds/barcelona-a.webp",
+      "objects": [
+        {
+          "id": "bcn_s1_0",
+          "name": "Churros & Hot Chocolate",
+          "img": "public/hog/blue/ho/barcelona-000.webp",
+          "x": 175,
+          "y": 160,
+          "w": 68,
+          "h": 56
+        },
+        {
+          "id": "bcn_s1_1",
+          "name": "Map",
+          "img": "public/hog/blue/ho/barcelona-001.webp",
+          "x": 427,
+          "y": 293,
+          "w": 80,
+          "h": 58
+        },
+        {
+          "id": "bcn_s1_2",
+          "name": "Notebook",
+          "img": "public/hog/blue/ho/barcelona-002.webp",
+          "x": 699,
+          "y": 236,
+          "w": 70,
+          "h": 56
+        },
+        {
+          "id": "bcn_s1_3",
+          "name": "Fruit Basket",
+          "img": "public/hog/blue/ho/barcelona-003.webp",
+          "x": 881,
+          "y": 339,
+          "w": 74,
+          "h": 60
+        },
+        {
+          "id": "bcn_s1_4",
+          "name": "Oil Bottle",
+          "img": "public/hog/blue/ho/barcelona-004.webp",
+          "x": 313,
+          "y": 432,
+          "w": 76,
+          "h": 58
+        }
+      ]
+    },
+    {
+      "bg": "public/hog/blue/backgrounds/barcelona-b.webp",
+      "objects": [
+        {
+          "id": "bcn_s2_0",
+          "name": "Bowl",
+          "img": "public/hog/blue/ho/barcelona-005.webp",
+          "x": 433,
+          "y": 299,
+          "w": 72,
+          "h": 58
+        },
+        {
+          "id": "bcn_s2_1",
+          "name": "Scarf",
+          "img": "public/hog/blue/ho/barcelona-006.webp",
+          "x": 705,
+          "y": 212,
+          "w": 72,
+          "h": 56
+        },
+        {
+          "id": "bcn_s2_2",
+          "name": "Snow Globe",
+          "img": "public/hog/blue/ho/barcelona-007.webp",
+          "x": 887,
+          "y": 345,
+          "w": 74,
+          "h": 60
+        },
+        {
+          "id": "bcn_s2_3",
+          "name": "Catalan Ribbon Castanets",
+          "img": "public/hog/blue/ho/barcelona-008.webp",
+          "x": 319,
+          "y": 438,
+          "w": 76,
+          "h": 58
+        },
+        {
+          "id": "bcn_s2_4",
+          "name": "Inkwell",
+          "img": "public/hog/blue/ho/barcelona-009.webp",
+          "x": 176,
+          "y": 171,
+          "w": 68,
+          "h": 56
+        }
+      ]
+    },
+    {
+      "bg": "public/hog/blue/backgrounds/barcelona-c.webp",
+      "objects": [
+        {
+          "id": "bcn_s3_0",
+          "name": "Gaudí Mosaic Lizard",
+          "img": "public/hog/blue/ho/barcelona-010.webp",
+          "x": 666,
+          "y": 218,
+          "w": 70,
+          "h": 56
+        },
+        {
+          "id": "bcn_s3_1",
+          "name": "Oil",
+          "img": "public/hog/blue/ho/barcelona-011.webp",
+          "x": 893,
+          "y": 351,
+          "w": 74,
+          "h": 60
+        },
+        {
+          "id": "bcn_s3_2",
+          "name": "Lamp",
+          "img": "public/hog/blue/ho/barcelona-012.webp",
+          "x": 325,
+          "y": 414,
+          "w": 76,
+          "h": 66
+        },
+        {
+          "id": "bcn_s3_3",
+          "name": "Map",
+          "img": "public/hog/blue/ho/barcelona-013.webp",
+          "x": 182,
+          "y": 177,
+          "w": 78,
+          "h": 56
+        },
+        {
+          "id": "bcn_s3_4",
+          "name": "Ladder",
+          "img": "public/hog/blue/ho/barcelona-014.webp",
+          "x": 434,
+          "y": 280,
+          "w": 72,
+          "h": 125
+        }
+      ]
+    },
+    {
+      "bg": "public/hog/blue/backgrounds/barcelona-d.webp",
+      "objects": [
+        {
+          "id": "bcn_s4_0",
+          "name": "Teapot",
+          "img": "public/hog/blue/ho/barcelona-015.webp",
+          "x": 899,
+          "y": 357,
+          "w": 74,
+          "h": 60
+        },
+        {
+          "id": "bcn_s4_1",
+          "name": "Gecko",
+          "img": "public/hog/blue/ho/barcelona-016.webp",
+          "x": 331,
+          "y": 420,
+          "w": 76,
+          "h": 58
+        },
+        {
+          "id": "bcn_s4_2",
+          "name": "Fan",
+          "img": "public/hog/blue/ho/barcelona-017.webp",
+          "x": 188,
+          "y": 183,
+          "w": 68,
+          "h": 56
+        },
+        {
+          "id": "bcn_s4_3",
+          "name": "Sun Hat",
+          "img": "public/hog/blue/ho/barcelona-018.webp",
+          "x": 440,
+          "y": 286,
+          "w": 72,
+          "h": 58
+        },
+        {
+          "id": "bcn_s4_4",
+          "name": "Serving Plate",
+          "img": "public/hog/blue/ho/barcelona-019.webp",
+          "x": 667,
+          "y": 229,
+          "w": 70,
+          "h": 56
+        }
+      ]
+    }
+  ],
+  "palma": [
+    {
+      "bg": "public/hog/blue/backgrounds/palma-a.webp",
+      "objects": [
+        {
+          "id": "pmi_s1_0",
+          "name": "Binoculars",
+          "img": "public/hog/blue/ho/palma-000.webp",
+          "x": 175,
+          "y": 160,
+          "w": 68,
+          "h": 56
+        },
+        {
+          "id": "pmi_s1_1",
+          "name": "Rope",
+          "img": "public/hog/blue/ho/palma-001.webp",
+          "x": 427,
+          "y": 293,
+          "w": 72,
+          "h": 58
+        },
+        {
+          "id": "pmi_s1_2",
+          "name": "Bag",
+          "img": "public/hog/blue/ho/palma-002.webp",
+          "x": 699,
+          "y": 236,
+          "w": 70,
+          "h": 58
+        },
+        {
+          "id": "pmi_s1_3",
+          "name": "Fruit",
+          "img": "public/hog/blue/ho/palma-003.webp",
+          "x": 881,
+          "y": 339,
+          "w": 74,
+          "h": 60
+        },
+        {
+          "id": "pmi_s1_4",
+          "name": "Glass Ornament",
+          "img": "public/hog/blue/ho/palma-004.webp",
+          "x": 313,
+          "y": 432,
+          "w": 76,
+          "h": 58
+        }
+      ]
+    },
+    {
+      "bg": "public/hog/blue/backgrounds/palma-b.webp",
+      "objects": [
+        {
+          "id": "pmi_s2_0",
+          "name": "Mallorcan Orange Basket",
+          "img": "public/hog/blue/ho/palma-005.webp",
+          "x": 433,
+          "y": 299,
+          "w": 78,
+          "h": 58
+        },
+        {
+          "id": "pmi_s2_1",
+          "name": "Tile",
+          "img": "public/hog/blue/ho/palma-006.webp",
+          "x": 705,
+          "y": 212,
+          "w": 70,
+          "h": 56
+        },
+        {
+          "id": "pmi_s2_2",
+          "name": "Honey",
+          "img": "public/hog/blue/ho/palma-007.webp",
+          "x": 887,
+          "y": 345,
+          "w": 74,
+          "h": 60
+        },
+        {
+          "id": "pmi_s2_3",
+          "name": "Pigment Trio",
+          "img": "public/hog/blue/ho/palma-008.webp",
+          "x": 319,
+          "y": 438,
+          "w": 76,
+          "h": 58
+        },
+        {
+          "id": "pmi_s2_4",
+          "name": "Balearic Pearl Strand",
+          "img": "public/hog/blue/ho/palma-009.webp",
+          "x": 176,
+          "y": 171,
+          "w": 68,
+          "h": 56
+        }
+      ]
+    },
+    {
+      "bg": "public/hog/blue/backgrounds/palma-c.webp",
+      "objects": [
+        {
+          "id": "pmi_s3_0",
+          "name": "Sun Hat",
+          "img": "public/hog/blue/ho/palma-010.webp",
+          "x": 666,
+          "y": 218,
+          "w": 70,
+          "h": 56
+        },
+        {
+          "id": "pmi_s3_1",
+          "name": "Lantern",
+          "img": "public/hog/blue/ho/palma-011.webp",
+          "x": 893,
+          "y": 351,
+          "w": 74,
+          "h": 60
+        },
+        {
+          "id": "pmi_s3_2",
+          "name": "Figs & Nuts",
+          "img": "public/hog/blue/ho/palma-012.webp",
+          "x": 325,
+          "y": 414,
+          "w": 76,
+          "h": 58
+        },
+        {
+          "id": "pmi_s3_3",
+          "name": "Notebook",
+          "img": "public/hog/blue/ho/palma-013.webp",
+          "x": 182,
+          "y": 177,
+          "w": 68,
+          "h": 56
+        },
+        {
+          "id": "pmi_s3_4",
+          "name": "Cathedral Stone",
+          "img": "public/hog/blue/ho/palma-014.webp",
+          "x": 434,
+          "y": 280,
+          "w": 72,
+          "h": 58
+        }
+      ]
+    },
+    {
+      "bg": "public/hog/blue/backgrounds/palma-d.webp",
+      "objects": [
+        {
+          "id": "pmi_s4_0",
+          "name": "Plate",
+          "img": "public/hog/blue/ho/palma-015.webp",
+          "x": 899,
+          "y": 357,
+          "w": 74,
+          "h": 60
+        },
+        {
+          "id": "pmi_s4_1",
+          "name": "Jug",
+          "img": "public/hog/blue/ho/palma-016.webp",
+          "x": 331,
+          "y": 420,
+          "w": 76,
+          "h": 58
+        },
+        {
+          "id": "pmi_s4_2",
+          "name": "Scarf",
+          "img": "public/hog/blue/ho/palma-017.webp",
+          "x": 188,
+          "y": 183,
+          "w": 68,
+          "h": 56
+        },
+        {
+          "id": "pmi_s4_3",
+          "name": "La Seu",
+          "img": "public/hog/blue/ho/palma-018.webp",
+          "x": 440,
+          "y": 286,
+          "w": 72,
+          "h": 58
+        },
+        {
+          "id": "pmi_s4_4",
+          "name": "High Tea",
+          "img": "public/hog/blue/ho/palma-019.webp",
+          "x": 667,
+          "y": 229,
+          "w": 72,
+          "h": 58
+        }
+      ]
+    }
+  ],
+  "ajaccio": [
+    {
+      "bg": "public/hog/blue/backgrounds/ajaccio-a.webp",
+      "objects": [
+        {
+          "id": "ajc_s1_0",
+          "name": "Notebook",
+          "img": "public/hog/blue/ho/ajaccio-000.webp",
+          "x": 175,
+          "y": 160,
+          "w": 68,
+          "h": 56
+        },
+        {
+          "id": "ajc_s1_1",
+          "name": "Olive Oil",
+          "img": "public/hog/blue/ho/ajaccio-001.webp",
+          "x": 427,
+          "y": 293,
+          "w": 72,
+          "h": 58
+        },
+        {
+          "id": "ajc_s1_2",
+          "name": "Rope",
+          "img": "public/hog/blue/ho/ajaccio-002.webp",
+          "x": 699,
+          "y": 236,
+          "w": 70,
+          "h": 56
+        },
+        {
+          "id": "ajc_s1_3",
+          "name": "Corsican Wave Amphora",
+          "img": "public/hog/blue/ho/ajaccio-003.webp",
+          "x": 881,
+          "y": 339,
+          "w": 74,
+          "h": 60
+        },
+        {
+          "id": "ajc_s1_4",
+          "name": "Lavender Basket",
+          "img": "public/hog/blue/ho/ajaccio-004.webp",
+          "x": 313,
+          "y": 432,
+          "w": 76,
+          "h": 58
+        }
+      ]
+    },
+    {
+      "bg": "public/hog/blue/backgrounds/ajaccio-b.webp",
+      "objects": [
+        {
+          "id": "ajc_s2_0",
+          "name": "Kite",
+          "img": "public/hog/blue/ho/ajaccio-005.webp",
+          "x": 433,
+          "y": 299,
+          "w": 72,
+          "h": 58
+        },
+        {
+          "id": "ajc_s2_1",
+          "name": "Tea Cup",
+          "img": "public/hog/blue/ho/ajaccio-006.webp",
+          "x": 705,
+          "y": 212,
+          "w": 70,
+          "h": 56
+        },
+        {
+          "id": "ajc_s2_2",
+          "name": "Book Stand",
+          "img": "public/hog/blue/ho/ajaccio-007.webp",
+          "x": 887,
+          "y": 345,
+          "w": 74,
+          "h": 60
+        },
+        {
+          "id": "ajc_s2_3",
+          "name": "Cannon",
+          "img": "public/hog/blue/ho/ajaccio-008.webp",
+          "x": 319,
+          "y": 438,
+          "w": 76,
+          "h": 58
+        },
+        {
+          "id": "ajc_s2_4",
+          "name": "Vintage Map",
+          "img": "public/hog/blue/ho/ajaccio-009.webp",
+          "x": 176,
+          "y": 171,
+          "w": 74,
+          "h": 56
+        }
+      ]
+    },
+    {
+      "bg": "public/hog/blue/backgrounds/ajaccio-c.webp",
+      "objects": [
+        {
+          "id": "ajc_s3_0",
+          "name": "Statue",
+          "img": "public/hog/blue/ho/ajaccio-010.webp",
+          "x": 666,
+          "y": 218,
+          "w": 70,
+          "h": 58
+        },
+        {
+          "id": "ajc_s3_1",
+          "name": "Feather & Ink",
+          "img": "public/hog/blue/ho/ajaccio-011.webp",
+          "x": 893,
+          "y": 351,
+          "w": 74,
+          "h": 60
+        },
+        {
+          "id": "ajc_s3_2",
+          "name": "Miniature Bicorne Hat",
+          "img": "public/hog/blue/ho/ajaccio-012.webp",
+          "x": 325,
+          "y": 414,
+          "w": 76,
+          "h": 58
+        },
+        {
+          "id": "ajc_s3_3",
+          "name": "Wooden Box",
+          "img": "public/hog/blue/ho/ajaccio-013.webp",
+          "x": 182,
+          "y": 177,
+          "w": 68,
+          "h": 56
+        },
+        {
+          "id": "ajc_s3_4",
+          "name": "Captain's hat",
+          "img": "public/hog/blue/ho/ajaccio-014.webp",
+          "x": 434,
+          "y": 280,
+          "w": 72,
+          "h": 58
+        }
+      ]
+    },
+    {
+      "bg": "public/hog/blue/backgrounds/ajaccio-d.webp",
+      "objects": [
+        {
+          "id": "ajc_s4_0",
+          "name": "Drum",
+          "img": "public/hog/blue/ho/ajaccio-015.webp",
+          "x": 899,
+          "y": 357,
+          "w": 74,
+          "h": 60
+        },
+        {
+          "id": "ajc_s4_1",
+          "name": "Rosette",
+          "img": "public/hog/blue/ho/ajaccio-016.webp",
+          "x": 331,
+          "y": 420,
+          "w": 76,
+          "h": 58
+        },
+        {
+          "id": "ajc_s4_2",
+          "name": "Rooster",
+          "img": "public/hog/blue/ho/ajaccio-017.webp",
+          "x": 188,
+          "y": 183,
+          "w": 68,
+          "h": 56
+        },
+        {
+          "id": "ajc_s4_3",
+          "name": "Spinning Top",
+          "img": "public/hog/blue/ho/ajaccio-018.webp",
+          "x": 440,
+          "y": 286,
+          "w": 72,
+          "h": 58
+        },
+        {
+          "id": "ajc_s4_4",
+          "name": "Bouquet",
+          "img": "public/hog/blue/ho/ajaccio-019.webp",
+          "x": 667,
+          "y": 229,
+          "w": 70,
+          "h": 56
+        }
+      ]
+    }
+  ],
+  "pisa": [
+    {
+      "bg": "public/hog/blue/backgrounds/pisa-a.webp",
+      "objects": [
+        {
+          "id": "psa_s1_0",
+          "name": "Leaning Tower",
+          "img": "public/hog/blue/ho/pisa-000.webp",
+          "x": 175,
+          "y": 160,
+          "w": 68,
+          "h": 56
+        },
+        {
+          "id": "psa_s1_1",
+          "name": "Umbrella",
+          "img": "public/hog/blue/ho/pisa-001.webp",
+          "x": 427,
+          "y": 293,
+          "w": 72,
+          "h": 58
+        },
+        {
+          "id": "psa_s1_2",
+          "name": "Gelato",
+          "img": "public/hog/blue/ho/pisa-002.webp",
+          "x": 699,
+          "y": 236,
+          "w": 70,
+          "h": 56
+        },
+        {
+          "id": "psa_s1_3",
+          "name": "Camera",
+          "img": "public/hog/blue/ho/pisa-003.webp",
+          "x": 881,
+          "y": 339,
+          "w": 74,
+          "h": 60
+        },
+        {
+          "id": "psa_s1_4",
+          "name": "Postcards",
+          "img": "public/hog/blue/ho/pisa-004.webp",
+          "x": 313,
+          "y": 432,
+          "w": 76,
+          "h": 58
+        }
+      ]
+    },
+    {
+      "bg": "public/hog/blue/backgrounds/pisa-b.webp",
+      "objects": [
+        {
+          "id": "psa_s2_0",
+          "name": "Italian Moka Espresso Pot",
+          "img": "public/hog/blue/ho/pisa-005.webp",
+          "x": 433,
+          "y": 299,
+          "w": 72,
+          "h": 58
+        },
+        {
+          "id": "psa_s2_1",
+          "name": "Basket",
+          "img": "public/hog/blue/ho/pisa-006.webp",
+          "x": 705,
+          "y": 212,
+          "w": 70,
+          "h": 56
+        },
+        {
+          "id": "psa_s2_2",
+          "name": "Column",
+          "img": "public/hog/blue/ho/pisa-007.webp",
+          "x": 887,
+          "y": 345,
+          "w": 74,
+          "h": 62
+        },
+        {
+          "id": "psa_s2_3",
+          "name": "Stained Glass",
+          "img": "public/hog/blue/ho/pisa-008.webp",
+          "x": 319,
+          "y": 438,
+          "w": 76,
+          "h": 58
+        },
+        {
+          "id": "psa_s2_4",
+          "name": "Blueprints",
+          "img": "public/hog/blue/ho/pisa-009.webp",
+          "x": 176,
+          "y": 171,
+          "w": 74,
+          "h": 56
+        }
+      ]
+    },
+    {
+      "bg": "public/hog/blue/backgrounds/pisa-c.webp",
+      "objects": [
+        {
+          "id": "psa_s3_0",
+          "name": "Memento Coin",
+          "img": "public/hog/blue/ho/pisa-010.webp",
+          "x": 666,
+          "y": 218,
+          "w": 70,
+          "h": 56
+        },
+        {
+          "id": "psa_s3_1",
+          "name": "Postcard",
+          "img": "public/hog/blue/ho/pisa-011.webp",
+          "x": 893,
+          "y": 351,
+          "w": 74,
+          "h": 60
+        },
+        {
+          "id": "psa_s3_2",
+          "name": "Leather Purse",
+          "img": "public/hog/blue/ho/pisa-012.webp",
+          "x": 325,
+          "y": 414,
+          "w": 76,
+          "h": 58
+        },
+        {
+          "id": "psa_s3_3",
+          "name": "Pisa Ornament",
+          "img": "public/hog/blue/ho/pisa-013.webp",
+          "x": 182,
+          "y": 177,
+          "w": 68,
+          "h": 56
+        },
+        {
+          "id": "psa_s3_4",
+          "name": "Telescopes",
+          "img": "public/hog/blue/ho/pisa-014.webp",
+          "x": 434,
+          "y": 280,
+          "w": 72,
+          "h": 58
+        }
+      ]
+    },
+    {
+      "bg": "public/hog/blue/backgrounds/pisa-d.webp",
+      "objects": [
+        {
+          "id": "psa_s4_0",
+          "name": "Invitation",
+          "img": "public/hog/blue/ho/pisa-015.webp",
+          "x": 899,
+          "y": 357,
+          "w": 74,
+          "h": 60
+        },
+        {
+          "id": "psa_s4_1",
+          "name": "Canapé",
+          "img": "public/hog/blue/ho/pisa-016.webp",
+          "x": 331,
+          "y": 420,
+          "w": 76,
+          "h": 58
+        },
+        {
+          "id": "psa_s4_2",
+          "name": "Hair Pins",
+          "img": "public/hog/blue/ho/pisa-017.webp",
+          "x": 188,
+          "y": 183,
+          "w": 68,
+          "h": 56
+        },
+        {
+          "id": "psa_s4_3",
+          "name": "Cushion",
+          "img": "public/hog/blue/ho/pisa-018.webp",
+          "x": 440,
+          "y": 286,
+          "w": 72,
+          "h": 58
+        },
+        {
+          "id": "psa_s4_4",
+          "name": "Sicilian Orange Carafe",
+          "img": "public/hog/blue/ho/pisa-019.webp",
+          "x": 667,
+          "y": 229,
+          "w": 70,
+          "h": 56
+        }
+      ]
+    }
+  ],
+  "rome": [
+    {
+      "bg": "public/hog/blue/backgrounds/rome-a.webp",
+      "objects": [
+        {
+          "id": "rom_s1_0",
+          "name": "Walking Stick",
+          "img": "public/hog/blue/ho/rome-000.webp",
+          "x": 175,
+          "y": 160,
+          "w": 68,
+          "h": 92
+        },
+        {
+          "id": "rom_s1_1",
+          "name": "Brooch",
+          "img": "public/hog/blue/ho/rome-001.webp",
+          "x": 427,
+          "y": 293,
+          "w": 72,
+          "h": 58
+        },
+        {
+          "id": "rom_s1_2",
+          "name": "Purse",
+          "img": "public/hog/blue/ho/rome-002.webp",
+          "x": 699,
+          "y": 236,
+          "w": 70,
+          "h": 56
+        },
+        {
+          "id": "rom_s1_3",
+          "name": "Brochure",
+          "img": "public/hog/blue/ho/rome-003.webp",
+          "x": 881,
+          "y": 339,
+          "w": 74,
+          "h": 60
+        },
+        {
+          "id": "rom_s1_4",
+          "name": "Pistachio & Berry Gelato",
+          "img": "public/hog/blue/ho/rome-004.webp",
+          "x": 313,
+          "y": 432,
+          "w": 76,
+          "h": 58
+        }
+      ]
+    },
+    {
+      "bg": "public/hog/blue/backgrounds/rome-b.webp",
+      "objects": [
+        {
+          "id": "rom_s2_0",
+          "name": "Trumpet",
+          "img": "public/hog/blue/ho/rome-005.webp",
+          "x": 433,
+          "y": 299,
+          "w": 72,
+          "h": 58
+        },
+        {
+          "id": "rom_s2_1",
+          "name": "Spectator Token",
+          "img": "public/hog/blue/ho/rome-006.webp",
+          "x": 705,
+          "y": 212,
+          "w": 70,
+          "h": 56
+        },
+        {
+          "id": "rom_s2_2",
+          "name": "Helmet",
+          "img": "public/hog/blue/ho/rome-007.webp",
+          "x": 887,
+          "y": 345,
+          "w": 74,
+          "h": 60
+        },
+        {
+          "id": "rom_s2_3",
+          "name": "Wreath",
+          "img": "public/hog/blue/ho/rome-008.webp",
+          "x": 319,
+          "y": 438,
+          "w": 76,
+          "h": 58
+        },
+        {
+          "id": "rom_s2_4",
+          "name": "Flag",
+          "img": "public/hog/blue/ho/rome-009.webp",
+          "x": 176,
+          "y": 171,
+          "w": 68,
+          "h": 64
+        }
+      ]
+    },
+    {
+      "bg": "public/hog/blue/backgrounds/rome-c.webp",
+      "objects": [
+        {
+          "id": "rom_s3_0",
+          "name": "Brass Jug",
+          "img": "public/hog/blue/ho/rome-010.webp",
+          "x": 666,
+          "y": 218,
+          "w": 70,
+          "h": 56
+        },
+        {
+          "id": "rom_s3_1",
+          "name": "Plaque",
+          "img": "public/hog/blue/ho/rome-011.webp",
+          "x": 893,
+          "y": 351,
+          "w": 74,
+          "h": 60
+        },
+        {
+          "id": "rom_s3_2",
+          "name": "Key",
+          "img": "public/hog/blue/ho/rome-012.webp",
+          "x": 325,
+          "y": 414,
+          "w": 76,
+          "h": 58
+        },
+        {
+          "id": "rom_s3_3",
+          "name": "Bronze Roman Chariot",
+          "img": "public/hog/blue/ho/rome-013.webp",
+          "x": 182,
+          "y": 177,
+          "w": 68,
+          "h": 56
+        },
+        {
+          "id": "rom_s3_4",
+          "name": "Shield",
+          "img": "public/hog/blue/ho/rome-014.webp",
+          "x": 434,
+          "y": 280,
+          "w": 72,
+          "h": 64
+        }
+      ]
+    },
+    {
+      "bg": "public/hog/blue/backgrounds/rome-d.webp",
+      "objects": [
+        {
+          "id": "rom_s4_0",
+          "name": "Robe",
+          "img": "public/hog/blue/ho/rome-015.webp",
+          "x": 899,
+          "y": 357,
+          "w": 74,
+          "h": 68
+        },
+        {
+          "id": "rom_s4_1",
+          "name": "Perfumes",
+          "img": "public/hog/blue/ho/rome-016.webp",
+          "x": 331,
+          "y": 420,
+          "w": 76,
+          "h": 58
+        },
+        {
+          "id": "rom_s4_2",
+          "name": "Towel Trio",
+          "img": "public/hog/blue/ho/rome-017.webp",
+          "x": 188,
+          "y": 183,
+          "w": 68,
+          "h": 56
+        },
+        {
+          "id": "rom_s4_3",
+          "name": "Bath Salts",
+          "img": "public/hog/blue/ho/rome-018.webp",
+          "x": 440,
+          "y": 286,
+          "w": 72,
+          "h": 58
+        },
+        {
+          "id": "rom_s4_4",
+          "name": "Tray",
+          "img": "public/hog/blue/ho/rome-019.webp",
+          "x": 667,
+          "y": 229,
+          "w": 70,
+          "h": 56
+        }
+      ]
+    }
+  ],
+  "naples": [
+    {
+      "bg": "public/hog/blue/backgrounds/naples-a.webp",
+      "objects": [
+        {
+          "id": "nap_s1_0",
+          "name": "Statue",
+          "img": "public/hog/blue/ho/naples-000.webp",
+          "x": 175,
+          "y": 160,
+          "w": 68,
+          "h": 58
+        },
+        {
+          "id": "nap_s1_1",
+          "name": "Inlaid Neapolitan Mandolin",
+          "img": "public/hog/blue/ho/naples-001.webp",
+          "x": 427,
+          "y": 293,
+          "w": 72,
+          "h": 58
+        },
+        {
+          "id": "nap_s1_2",
+          "name": "Brass Pot",
+          "img": "public/hog/blue/ho/naples-002.webp",
+          "x": 699,
+          "y": 236,
+          "w": 70,
+          "h": 56
+        },
+        {
+          "id": "nap_s1_3",
+          "name": "Wooden Scoop",
+          "img": "public/hog/blue/ho/naples-003.webp",
+          "x": 881,
+          "y": 339,
+          "w": 74,
+          "h": 60
+        },
+        {
+          "id": "nap_s1_4",
+          "name": "Fruit Tile",
+          "img": "public/hog/blue/ho/naples-004.webp",
+          "x": 313,
+          "y": 432,
+          "w": 76,
+          "h": 58
+        }
+      ]
+    },
+    {
+      "bg": "public/hog/blue/backgrounds/naples-b.webp",
+      "objects": [
+        {
+          "id": "nap_s2_0",
+          "name": "Fish Bowl",
+          "img": "public/hog/blue/ho/naples-005.webp",
+          "x": 433,
+          "y": 299,
+          "w": 72,
+          "h": 58
+        },
+        {
+          "id": "nap_s2_1",
+          "name": "Pizza",
+          "img": "public/hog/blue/ho/naples-006.webp",
+          "x": 705,
+          "y": 212,
+          "w": 70,
+          "h": 56
+        },
+        {
+          "id": "nap_s2_2",
+          "name": "Candle Lamp",
+          "img": "public/hog/blue/ho/naples-007.webp",
+          "x": 887,
+          "y": 345,
+          "w": 74,
+          "h": 60
+        },
+        {
+          "id": "nap_s2_3",
+          "name": "Jewellery Box",
+          "img": "public/hog/blue/ho/naples-008.webp",
+          "x": 319,
+          "y": 438,
+          "w": 76,
+          "h": 58
+        },
+        {
+          "id": "nap_s2_4",
+          "name": "Charcoal Bread",
+          "img": "public/hog/blue/ho/naples-009.webp",
+          "x": 176,
+          "y": 171,
+          "w": 68,
+          "h": 56
+        }
+      ]
+    },
+    {
+      "bg": "public/hog/blue/backgrounds/naples-c.webp",
+      "objects": [
+        {
+          "id": "nap_s3_0",
+          "name": "Velvet Cushion",
+          "img": "public/hog/blue/ho/naples-010.webp",
+          "x": 666,
+          "y": 218,
+          "w": 70,
+          "h": 56
+        },
+        {
+          "id": "nap_s3_1",
+          "name": "Cameo",
+          "img": "public/hog/blue/ho/naples-011.webp",
+          "x": 893,
+          "y": 351,
+          "w": 74,
+          "h": 60
+        },
+        {
+          "id": "nap_s3_2",
+          "name": "Sorrento Lemon Bowl",
+          "img": "public/hog/blue/ho/naples-012.webp",
+          "x": 325,
+          "y": 414,
+          "w": 76,
+          "h": 58
+        },
+        {
+          "id": "nap_s3_3",
+          "name": "Key",
+          "img": "public/hog/blue/ho/naples-013.webp",
+          "x": 182,
+          "y": 177,
+          "w": 68,
+          "h": 56
+        },
+        {
+          "id": "nap_s3_4",
+          "name": "Lamp",
+          "img": "public/hog/blue/ho/naples-014.webp",
+          "x": 434,
+          "y": 280,
+          "w": 72,
+          "h": 58
+        }
+      ]
+    },
+    {
+      "bg": "public/hog/blue/backgrounds/naples-d.webp",
+      "objects": [
+        {
+          "id": "nap_s4_0",
+          "name": "Luggage Tag",
+          "img": "public/hog/blue/ho/naples-015.webp",
+          "x": 899,
+          "y": 357,
+          "w": 74,
+          "h": 60
+        },
+        {
+          "id": "nap_s4_1",
+          "name": "Chocolates",
+          "img": "public/hog/blue/ho/naples-016.webp",
+          "x": 331,
+          "y": 420,
+          "w": 76,
+          "h": 58
+        },
+        {
+          "id": "nap_s4_2",
+          "name": "Lifesaver",
+          "img": "public/hog/blue/ho/naples-017.webp",
+          "x": 188,
+          "y": 183,
+          "w": 68,
+          "h": 56
+        },
+        {
+          "id": "nap_s4_3",
+          "name": "Lollies",
+          "img": "public/hog/blue/ho/naples-018.webp",
+          "x": 440,
+          "y": 286,
+          "w": 72,
+          "h": 58
+        },
+        {
+          "id": "nap_s4_4",
+          "name": "Astoria Brochure",
+          "img": "public/hog/blue/ho/naples-019.webp",
+          "x": 667,
+          "y": 229,
+          "w": 70,
+          "h": 56
+        }
+      ]
+    }
+  ],
+  "fincantieri": [
+    {
+      "bg": "public/hog/blue/backgrounds/fincantieri-a.webp",
+      "objects": [
+        {
+          "id": "fin_s1_0",
+          "name": "Loyalty Button",
+          "img": "public/hog/blue/ho/fincantieri-000.webp",
+          "x": 175,
+          "y": 160,
+          "w": 68,
+          "h": 56
+        },
+        {
+          "id": "fin_s1_1",
+          "name": "Handbag",
+          "img": "public/hog/blue/ho/fincantieri-001.webp",
+          "x": 427,
+          "y": 293,
+          "w": 72,
+          "h": 58
+        },
+        {
+          "id": "fin_s1_2",
+          "name": "Invitation",
+          "img": "public/hog/blue/ho/fincantieri-002.webp",
+          "x": 699,
+          "y": 236,
+          "w": 70,
+          "h": 56
+        },
+        {
+          "id": "fin_s1_3",
+          "name": "Watch",
+          "img": "public/hog/blue/ho/fincantieri-003.webp",
+          "x": 881,
+          "y": 339,
+          "w": 74,
+          "h": 60
+        },
+        {
+          "id": "fin_s1_4",
+          "name": "Trivia Board",
+          "img": "public/hog/blue/ho/fincantieri-004.webp",
+          "x": 313,
+          "y": 432,
+          "w": 76,
+          "h": 58
+        }
+      ]
+    },
+    {
+      "bg": "public/hog/blue/backgrounds/fincantieri-b.webp",
+      "objects": [
+        {
+          "id": "fin_s2_0",
+          "name": "Ship Model",
+          "img": "public/hog/blue/ho/fincantieri-005.webp",
+          "x": 433,
+          "y": 299,
+          "w": 72,
+          "h": 58
+        },
+        {
+          "id": "fin_s2_1",
+          "name": "Pulley",
+          "img": "public/hog/blue/ho/fincantieri-006.webp",
+          "x": 705,
+          "y": 212,
+          "w": 70,
+          "h": 56
+        },
+        {
+          "id": "fin_s2_2",
+          "name": "Ruler",
+          "img": "public/hog/blue/ho/fincantieri-007.webp",
+          "x": 887,
+          "y": 345,
+          "w": 74,
+          "h": 60
+        },
+        {
+          "id": "fin_s2_3",
+          "name": "Scroll",
+          "img": "public/hog/blue/ho/fincantieri-008.webp",
+          "x": 319,
+          "y": 438,
+          "w": 76,
+          "h": 58
+        },
+        {
+          "id": "fin_s2_4",
+          "name": "Nails",
+          "img": "public/hog/blue/ho/fincantieri-009.webp",
+          "x": 176,
+          "y": 171,
+          "w": 68,
+          "h": 56
+        }
+      ]
+    },
+    {
+      "bg": "public/hog/blue/backgrounds/fincantieri-c.webp",
+      "objects": [
+        {
+          "id": "fin_s3_0",
+          "name": "Ship Model",
+          "img": "public/hog/blue/ho/fincantieri-010.webp",
+          "x": 666,
+          "y": 218,
+          "w": 70,
+          "h": 56
+        },
+        {
+          "id": "fin_s3_1",
+          "name": "Compass Set",
+          "img": "public/hog/blue/ho/fincantieri-011.webp",
+          "x": 893,
+          "y": 351,
+          "w": 74,
+          "h": 60
+        },
+        {
+          "id": "fin_s3_2",
+          "name": "Book",
+          "img": "public/hog/blue/ho/fincantieri-012.webp",
+          "x": 325,
+          "y": 414,
+          "w": 76,
+          "h": 58
+        },
+        {
+          "id": "fin_s3_3",
+          "name": "Tea Cup",
+          "img": "public/hog/blue/ho/fincantieri-013.webp",
+          "x": 182,
+          "y": 177,
+          "w": 68,
+          "h": 56
+        },
+        {
+          "id": "fin_s3_4",
+          "name": "Transfer Files",
+          "img": "public/hog/blue/ho/fincantieri-014.webp",
+          "x": 434,
+          "y": 280,
+          "w": 72,
+          "h": 58
+        }
+      ]
+    },
+    {
+      "bg": "public/hog/blue/backgrounds/fincantieri-d.webp",
+      "objects": [
+        {
+          "id": "fin_s4_0",
+          "name": "Stamp",
+          "img": "public/hog/blue/ho/fincantieri-015.webp",
+          "x": 899,
+          "y": 357,
+          "w": 74,
+          "h": 60
+        },
+        {
+          "id": "fin_s4_1",
+          "name": "Globe",
+          "img": "public/hog/blue/ho/fincantieri-016.webp",
+          "x": 331,
+          "y": 420,
+          "w": 76,
+          "h": 58
+        },
+        {
+          "id": "fin_s4_2",
+          "name": "Epaulette",
+          "img": "public/hog/blue/ho/fincantieri-017.webp",
+          "x": 188,
+          "y": 183,
+          "w": 68,
+          "h": 56
+        },
+        {
+          "id": "fin_s4_3",
+          "name": "Ship Model",
+          "img": "public/hog/blue/ho/fincantieri-018.webp",
+          "x": 440,
+          "y": 286,
+          "w": 72,
+          "h": 58
+        },
+        {
+          "id": "fin_s4_4",
+          "name": "Nav iPad",
+          "img": "public/hog/blue/ho/fincantieri-019.webp",
+          "x": 667,
+          "y": 229,
+          "w": 70,
+          "h": 56
+        }
+      ]
+    }
+  ],
+  "venice": [
+    {
+      "bg": "public/hog/blue/backgrounds/venice-a.webp",
+      "objects": [
+        {
+          "id": "ven_s1_0",
+          "name": "Handkerchief",
+          "img": "public/hog/blue/ho/venice-000.webp",
+          "x": 175,
+          "y": 160,
+          "w": 68,
+          "h": 56
+        },
+        {
+          "id": "ven_s1_1",
+          "name": "Venetian Jester Mask",
+          "img": "public/hog/blue/ho/venice-001.webp",
+          "x": 427,
+          "y": 293,
+          "w": 72,
+          "h": 58
+        },
+        {
+          "id": "ven_s1_2",
+          "name": "Gondola",
+          "img": "public/hog/blue/ho/venice-002.webp",
+          "x": 699,
+          "y": 236,
+          "w": 70,
+          "h": 56
+        },
+        {
+          "id": "ven_s1_3",
+          "name": "Purse",
+          "img": "public/hog/blue/ho/venice-003.webp",
+          "x": 881,
+          "y": 339,
+          "w": 74,
+          "h": 60
+        },
+        {
+          "id": "ven_s1_4",
+          "name": "Statue",
+          "img": "public/hog/blue/ho/venice-004.webp",
+          "x": 313,
+          "y": 432,
+          "w": 76,
+          "h": 58
+        }
+      ]
+    },
+    {
+      "bg": "public/hog/blue/backgrounds/venice-b.webp",
+      "objects": [
+        {
+          "id": "ven_s2_0",
+          "name": "Bracelet",
+          "img": "public/hog/blue/ho/venice-005.webp",
+          "x": 433,
+          "y": 299,
+          "w": 72,
+          "h": 58
+        },
+        {
+          "id": "ven_s2_1",
+          "name": "Elderflower Cordial",
+          "img": "public/hog/blue/ho/venice-006.webp",
+          "x": 705,
+          "y": 212,
+          "w": 70,
+          "h": 56
+        },
+        {
+          "id": "ven_s2_2",
+          "name": "Marbles",
+          "img": "public/hog/blue/ho/venice-007.webp",
+          "x": 887,
+          "y": 345,
+          "w": 74,
+          "h": 60
+        },
+        {
+          "id": "ven_s2_3",
+          "name": "Glass Ornament",
+          "img": "public/hog/blue/ho/venice-008.webp",
+          "x": 319,
+          "y": 438,
+          "w": 76,
+          "h": 58
+        },
+        {
+          "id": "ven_s2_4",
+          "name": "Glass Fish",
+          "img": "public/hog/blue/ho/venice-009.webp",
+          "x": 176,
+          "y": 171,
+          "w": 68,
+          "h": 56
+        }
+      ]
+    },
+    {
+      "bg": "public/hog/blue/backgrounds/venice-c.webp",
+      "objects": [
+        {
+          "id": "ven_s3_0",
+          "name": "Perfume Bottle",
+          "img": "public/hog/blue/ho/venice-010.webp",
+          "x": 666,
+          "y": 218,
+          "w": 70,
+          "h": 56
+        },
+        {
+          "id": "ven_s3_1",
+          "name": "Design Book",
+          "img": "public/hog/blue/ho/venice-011.webp",
+          "x": 893,
+          "y": 351,
+          "w": 74,
+          "h": 60
+        },
+        {
+          "id": "ven_s3_2",
+          "name": "Murano Water Goblet",
+          "img": "public/hog/blue/ho/venice-012.webp",
+          "x": 325,
+          "y": 414,
+          "w": 76,
+          "h": 58
+        },
+        {
+          "id": "ven_s3_3",
+          "name": "Colours",
+          "img": "public/hog/blue/ho/venice-013.webp",
+          "x": 182,
+          "y": 177,
+          "w": 68,
+          "h": 56
+        },
+        {
+          "id": "ven_s3_4",
+          "name": "Apron",
+          "img": "public/hog/blue/ho/venice-014.webp",
+          "x": 434,
+          "y": 280,
+          "w": 72,
+          "h": 64
+        }
+      ]
+    },
+    {
+      "bg": "public/hog/blue/backgrounds/venice-d.webp",
+      "objects": [
+        {
+          "id": "ven_s4_0",
+          "name": "Gloves",
+          "img": "public/hog/blue/ho/venice-015.webp",
+          "x": 899,
+          "y": 357,
+          "w": 74,
+          "h": 60
+        },
+        {
+          "id": "ven_s4_1",
+          "name": "Pass Card",
+          "img": "public/hog/blue/ho/venice-016.webp",
+          "x": 331,
+          "y": 420,
+          "w": 76,
+          "h": 58
+        },
+        {
+          "id": "ven_s4_2",
+          "name": "Candelabra",
+          "img": "public/hog/blue/ho/venice-017.webp",
+          "x": 188,
+          "y": 183,
+          "w": 68,
+          "h": 58
+        },
+        {
+          "id": "ven_s4_3",
+          "name": "Glass Swan",
+          "img": "public/hog/blue/ho/venice-018.webp",
+          "x": 440,
+          "y": 286,
+          "w": 72,
+          "h": 58
+        },
+        {
+          "id": "ven_s4_4",
+          "name": "Masquerade",
+          "img": "public/hog/blue/ho/venice-019.webp",
+          "x": 667,
+          "y": 229,
+          "w": 70,
+          "h": 56
+        }
+      ]
+    }
+  ],
+  "olympia": [
+    {
+      "bg": "public/hog/blue/backgrounds/olympia-a.webp",
+      "objects": [
+        {
+          "id": "oly_s1_0",
+          "name": "Camera",
+          "img": "public/hog/blue/ho/olympia-000.webp",
+          "x": 175,
+          "y": 160,
+          "w": 68,
+          "h": 56
+        },
+        {
+          "id": "oly_s1_1",
+          "name": "Esky",
+          "img": "public/hog/blue/ho/olympia-001.webp",
+          "x": 427,
+          "y": 293,
+          "w": 72,
+          "h": 58
+        },
+        {
+          "id": "oly_s1_2",
+          "name": "Cherry Drink",
+          "img": "public/hog/blue/ho/olympia-002.webp",
+          "x": 699,
+          "y": 236,
+          "w": 70,
+          "h": 56
+        },
+        {
+          "id": "oly_s1_3",
+          "name": "Guide Book",
+          "img": "public/hog/blue/ho/olympia-003.webp",
+          "x": 881,
+          "y": 339,
+          "w": 74,
+          "h": 60
+        },
+        {
+          "id": "oly_s1_4",
+          "name": "Sun Hat",
+          "img": "public/hog/blue/ho/olympia-004.webp",
+          "x": 313,
+          "y": 432,
+          "w": 76,
+          "h": 58
+        }
+      ]
+    },
+    {
+      "bg": "public/hog/blue/backgrounds/olympia-b.webp",
+      "objects": [
+        {
+          "id": "oly_s2_0",
+          "name": "Backpack",
+          "img": "public/hog/blue/ho/olympia-005.webp",
+          "x": 433,
+          "y": 299,
+          "w": 72,
+          "h": 64
+        },
+        {
+          "id": "oly_s2_1",
+          "name": "Glass Case",
+          "img": "public/hog/blue/ho/olympia-006.webp",
+          "x": 705,
+          "y": 212,
+          "w": 70,
+          "h": 56
+        },
+        {
+          "id": "oly_s2_2",
+          "name": "Urn",
+          "img": "public/hog/blue/ho/olympia-007.webp",
+          "x": 887,
+          "y": 345,
+          "w": 74,
+          "h": 62
+        },
+        {
+          "id": "oly_s2_3",
+          "name": "Olympic Wreath",
+          "img": "public/hog/blue/ho/olympia-008.webp",
+          "x": 319,
+          "y": 438,
+          "w": 76,
+          "h": 58
+        },
+        {
+          "id": "oly_s2_4",
+          "name": "Plaque",
+          "img": "public/hog/blue/ho/olympia-009.webp",
+          "x": 176,
+          "y": 171,
+          "w": 68,
+          "h": 56
+        }
+      ]
+    },
+    {
+      "bg": "public/hog/blue/backgrounds/olympia-c.webp",
+      "objects": [
+        {
+          "id": "oly_s3_0",
+          "name": "Evidence Folder",
+          "img": "public/hog/blue/ho/olympia-010.webp",
+          "x": 666,
+          "y": 218,
+          "w": 70,
+          "h": 56
+        },
+        {
+          "id": "oly_s3_1",
+          "name": "Police File",
+          "img": "public/hog/blue/ho/olympia-011.webp",
+          "x": 893,
+          "y": 351,
+          "w": 74,
+          "h": 60
+        },
+        {
+          "id": "oly_s3_2",
+          "name": "Evidence Case",
+          "img": "public/hog/blue/ho/olympia-012.webp",
+          "x": 325,
+          "y": 414,
+          "w": 76,
+          "h": 58
+        },
+        {
+          "id": "oly_s3_3",
+          "name": "File",
+          "img": "public/hog/blue/ho/olympia-013.webp",
+          "x": 182,
+          "y": 177,
+          "w": 68,
+          "h": 56
+        },
+        {
+          "id": "oly_s3_4",
+          "name": "Stamp",
+          "img": "public/hog/blue/ho/olympia-014.webp",
+          "x": 434,
+          "y": 280,
+          "w": 72,
+          "h": 58
+        }
+      ]
+    },
+    {
+      "bg": "public/hog/blue/backgrounds/olympia-d.webp",
+      "objects": [
+        {
+          "id": "oly_s4_0",
+          "name": "Souvenir Medal",
+          "img": "public/hog/blue/ho/olympia-015.webp",
+          "x": 899,
+          "y": 357,
+          "w": 74,
+          "h": 60
+        },
+        {
+          "id": "oly_s4_1",
+          "name": "Award",
+          "img": "public/hog/blue/ho/olympia-016.webp",
+          "x": 331,
+          "y": 420,
+          "w": 76,
+          "h": 58
+        },
+        {
+          "id": "oly_s4_2",
+          "name": "Flag",
+          "img": "public/hog/blue/ho/olympia-017.webp",
+          "x": 188,
+          "y": 183,
+          "w": 68,
+          "h": 58
+        },
+        {
+          "id": "oly_s4_3",
+          "name": "Honey-Lemonade Pitcher",
+          "img": "public/hog/blue/ho/olympia-018.webp",
+          "x": 440,
+          "y": 286,
+          "w": 72,
+          "h": 58
+        },
+        {
+          "id": "oly_s4_4",
+          "name": "Olive Branch",
+          "img": "public/hog/blue/ho/olympia-019.webp",
+          "x": 667,
+          "y": 229,
+          "w": 70,
+          "h": 56
+        }
+      ]
+    }
+  ],
+  "mykonos": [
+    {
+      "bg": "public/hog/blue/backgrounds/mykonos-a.webp",
+      "objects": [
+        {
+          "id": "myk_s1_0",
+          "name": "Olive Bowl",
+          "img": "public/hog/blue/ho/mykonos-000.webp",
+          "x": 175,
+          "y": 160,
+          "w": 68,
+          "h": 56
+        },
+        {
+          "id": "myk_s1_1",
+          "name": "Honey Jar",
+          "img": "public/hog/blue/ho/mykonos-001.webp",
+          "x": 427,
+          "y": 293,
+          "w": 72,
+          "h": 58
+        },
+        {
+          "id": "myk_s1_2",
+          "name": "Necklace",
+          "img": "public/hog/blue/ho/mykonos-002.webp",
+          "x": 699,
+          "y": 236,
+          "w": 70,
+          "h": 56
+        },
+        {
+          "id": "myk_s1_3",
+          "name": "Wind Mill",
+          "img": "public/hog/blue/ho/mykonos-003.webp",
+          "x": 881,
+          "y": 339,
+          "w": 74,
+          "h": 60
+        },
+        {
+          "id": "myk_s1_4",
+          "name": "Basket",
+          "img": "public/hog/blue/ho/mykonos-004.webp",
+          "x": 313,
+          "y": 432,
+          "w": 76,
+          "h": 58
+        }
+      ]
+    },
+    {
+      "bg": "public/hog/blue/backgrounds/mykonos-b.webp",
+      "objects": [
+        {
+          "id": "myk_s2_0",
+          "name": "Parchment",
+          "img": "public/hog/blue/ho/mykonos-005.webp",
+          "x": 433,
+          "y": 299,
+          "w": 72,
+          "h": 58
+        },
+        {
+          "id": "myk_s2_1",
+          "name": "Statue",
+          "img": "public/hog/blue/ho/mykonos-006.webp",
+          "x": 705,
+          "y": 212,
+          "w": 70,
+          "h": 58
+        },
+        {
+          "id": "myk_s2_2",
+          "name": "Bowl",
+          "img": "public/hog/blue/ho/mykonos-007.webp",
+          "x": 887,
+          "y": 345,
+          "w": 74,
+          "h": 60
+        },
+        {
+          "id": "myk_s2_3",
+          "name": "Plans",
+          "img": "public/hog/blue/ho/mykonos-008.webp",
+          "x": 319,
+          "y": 438,
+          "w": 76,
+          "h": 58
+        },
+        {
+          "id": "myk_s2_4",
+          "name": "Fragment",
+          "img": "public/hog/blue/ho/mykonos-009.webp",
+          "x": 176,
+          "y": 171,
+          "w": 68,
+          "h": 56
+        }
+      ]
+    },
+    {
+      "bg": "public/hog/blue/backgrounds/mykonos-c.webp",
+      "objects": [
+        {
+          "id": "myk_s3_0",
+          "name": "Map Box",
+          "img": "public/hog/blue/ho/mykonos-010.webp",
+          "x": 666,
+          "y": 218,
+          "w": 70,
+          "h": 56
+        },
+        {
+          "id": "myk_s3_1",
+          "name": "Certificate",
+          "img": "public/hog/blue/ho/mykonos-011.webp",
+          "x": 893,
+          "y": 351,
+          "w": 74,
+          "h": 60
+        },
+        {
+          "id": "myk_s3_2",
+          "name": "Archive Box",
+          "img": "public/hog/blue/ho/mykonos-012.webp",
+          "x": 325,
+          "y": 414,
+          "w": 76,
+          "h": 58
+        },
+        {
+          "id": "myk_s3_3",
+          "name": "Greek Inlaid Bouzouki",
+          "img": "public/hog/blue/ho/mykonos-013.webp",
+          "x": 182,
+          "y": 177,
+          "w": 68,
+          "h": 56
+        },
+        {
+          "id": "myk_s3_4",
+          "name": "Official Document",
+          "img": "public/hog/blue/ho/mykonos-014.webp",
+          "x": 434,
+          "y": 280,
+          "w": 72,
+          "h": 58
+        }
+      ]
+    },
+    {
+      "bg": "public/hog/blue/backgrounds/mykonos-d.webp",
+      "objects": [
+        {
+          "id": "myk_s4_0",
+          "name": "Open Air Tickets",
+          "img": "public/hog/blue/ho/mykonos-015.webp",
+          "x": 899,
+          "y": 357,
+          "w": 74,
+          "h": 60
+        },
+        {
+          "id": "myk_s4_1",
+          "name": "Hors d'oeuvres",
+          "img": "public/hog/blue/ho/mykonos-016.webp",
+          "x": 331,
+          "y": 420,
+          "w": 76,
+          "h": 58
+        },
+        {
+          "id": "myk_s4_2",
+          "name": "Hour Glass",
+          "img": "public/hog/blue/ho/mykonos-017.webp",
+          "x": 188,
+          "y": 183,
+          "w": 68,
+          "h": 56
+        },
+        {
+          "id": "myk_s4_3",
+          "name": "Local Grape Juice",
+          "img": "public/hog/blue/ho/mykonos-018.webp",
+          "x": 440,
+          "y": 286,
+          "w": 72,
+          "h": 58
+        },
+        {
+          "id": "myk_s4_4",
+          "name": "Fetta Cheese",
+          "img": "public/hog/blue/ho/mykonos-019.webp",
+          "x": 667,
+          "y": 229,
+          "w": 70,
+          "h": 56
+        }
+      ]
+    }
+  ],
+  "athens": [
+    {
+      "bg": "public/hog/blue/backgrounds/athens-a.webp",
+      "objects": [
+        {
+          "id": "ath_s1_0",
+          "name": "Snow Globe",
+          "img": "public/hog/blue/ho/athens-000.webp",
+          "x": 175,
+          "y": 160,
+          "w": 68,
+          "h": 56
+        },
+        {
+          "id": "ath_s1_1",
+          "name": "Wood Box",
+          "img": "public/hog/blue/ho/athens-001.webp",
+          "x": 427,
+          "y": 293,
+          "w": 72,
+          "h": 58
+        },
+        {
+          "id": "ath_s1_2",
+          "name": "Panthéon",
+          "img": "public/hog/blue/ho/athens-002.webp",
+          "x": 699,
+          "y": 236,
+          "w": 70,
+          "h": 56
+        },
+        {
+          "id": "ath_s1_3",
+          "name": "Cards",
+          "img": "public/hog/blue/ho/athens-003.webp",
+          "x": 881,
+          "y": 339,
+          "w": 74,
+          "h": 60
+        },
+        {
+          "id": "ath_s1_4",
+          "name": "Owl",
+          "img": "public/hog/blue/ho/athens-004.webp",
+          "x": 313,
+          "y": 432,
+          "w": 76,
+          "h": 58
+        }
+      ]
+    },
+    {
+      "bg": "public/hog/blue/backgrounds/athens-b.webp",
+      "objects": [
+        {
+          "id": "ath_s2_0",
+          "name": "Athenian Owl Silver Coin",
+          "img": "public/hog/blue/ho/athens-005.webp",
+          "x": 433,
+          "y": 299,
+          "w": 72,
+          "h": 58
+        },
+        {
+          "id": "ath_s2_1",
+          "name": "Brush set",
+          "img": "public/hog/blue/ho/athens-006.webp",
+          "x": 705,
+          "y": 212,
+          "w": 70,
+          "h": 56
+        },
+        {
+          "id": "ath_s2_2",
+          "name": "Lantern",
+          "img": "public/hog/blue/ho/athens-007.webp",
+          "x": 887,
+          "y": 345,
+          "w": 74,
+          "h": 60
+        },
+        {
+          "id": "ath_s2_3",
+          "name": "Book",
+          "img": "public/hog/blue/ho/athens-008.webp",
+          "x": 319,
+          "y": 438,
+          "w": 76,
+          "h": 58
+        },
+        {
+          "id": "ath_s2_4",
+          "name": "Keys",
+          "img": "public/hog/blue/ho/athens-009.webp",
+          "x": 176,
+          "y": 171,
+          "w": 68,
+          "h": 56
+        }
+      ]
+    },
+    {
+      "bg": "public/hog/blue/backgrounds/athens-c.webp",
+      "objects": [
+        {
+          "id": "ath_s3_0",
+          "name": "Grape Juice",
+          "img": "public/hog/blue/ho/athens-010.webp",
+          "x": 666,
+          "y": 218,
+          "w": 70,
+          "h": 56
+        },
+        {
+          "id": "ath_s3_1",
+          "name": "Baked Alaska",
+          "img": "public/hog/blue/ho/athens-011.webp",
+          "x": 893,
+          "y": 351,
+          "w": 74,
+          "h": 60
+        },
+        {
+          "id": "ath_s3_2",
+          "name": "Cufflinks",
+          "img": "public/hog/blue/ho/athens-012.webp",
+          "x": 325,
+          "y": 414,
+          "w": 76,
+          "h": 58
+        },
+        {
+          "id": "ath_s3_3",
+          "name": "Silver Fork",
+          "img": "public/hog/blue/ho/athens-013.webp",
+          "x": 182,
+          "y": 177,
+          "w": 68,
+          "h": 56
+        },
+        {
+          "id": "ath_s3_4",
+          "name": "Pearl Necklace",
+          "img": "public/hog/blue/ho/athens-014.webp",
+          "x": 434,
+          "y": 280,
+          "w": 72,
+          "h": 58
+        }
+      ]
+    },
+    {
+      "bg": "public/hog/blue/backgrounds/athens-d.webp",
+      "objects": [
+        {
+          "id": "ath_s4_0",
+          "name": "Golden Globe",
+          "img": "public/hog/blue/ho/athens-015.webp",
+          "x": 899,
+          "y": 357,
+          "w": 74,
+          "h": 60
+        },
+        {
+          "id": "ath_s4_1",
+          "name": "Book Mark",
+          "img": "public/hog/blue/ho/athens-016.webp",
+          "x": 331,
+          "y": 420,
+          "w": 76,
+          "h": 58
+        },
+        {
+          "id": "ath_s4_2",
+          "name": "Invitation",
+          "img": "public/hog/blue/ho/athens-017.webp",
+          "x": 188,
+          "y": 183,
+          "w": 68,
+          "h": 56
+        },
+        {
+          "id": "ath_s4_3",
+          "name": "Olive Brooch",
+          "img": "public/hog/blue/ho/athens-018.webp",
+          "x": 440,
+          "y": 286,
+          "w": 72,
+          "h": 58
+        },
+        {
+          "id": "ath_s4_4",
+          "name": "Ring",
+          "img": "public/hog/blue/ho/athens-019.webp",
+          "x": 667,
+          "y": 229,
+          "w": 70,
+          "h": 56
+        }
+      ]
+    },
+    {
+      "bg": "public/hog/blue/backgrounds/athens-e.webp",
+      "objects": [
+        {
+          "id": "ath_s5_0",
+          "name": "Compendium",
+          "img": "public/hog/blue/ho/athens-020.webp",
+          "x": 292,
+          "y": 426,
+          "w": 76,
+          "h": 58
+        },
+        {
+          "id": "ath_s5_1",
+          "name": "Stamp",
+          "img": "public/hog/blue/ho/athens-021.webp",
+          "x": 194,
+          "y": 189,
+          "w": 68,
+          "h": 56
+        },
+        {
+          "id": "ath_s5_2",
+          "name": "Book",
+          "img": "public/hog/blue/ho/athens-022.webp",
+          "x": 446,
+          "y": 292,
+          "w": 72,
+          "h": 58
+        },
+        {
+          "id": "ath_s5_3",
+          "name": "Scroll",
+          "img": "public/hog/blue/ho/athens-023.webp",
+          "x": 673,
+          "y": 235,
+          "w": 70,
+          "h": 56
+        },
+        {
+          "id": "ath_s5_4",
+          "name": "Scarab",
+          "img": "public/hog/blue/ho/athens-024.webp",
+          "x": 900,
+          "y": 338,
+          "w": 74,
+          "h": 60
+        }
+      ]
+    }
+  ]
+}

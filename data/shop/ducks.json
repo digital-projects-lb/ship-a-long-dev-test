@@ -1,0 +1,629 @@
+{
+  "portDucks": [
+    {
+      "id": "barcelona",
+      "route": "blue",
+      "name": "Barcelona Flamenco Duck",
+      "port": "Barcelona",
+      "img": "public/shop/blue/ducks/award-barcelona.webp"
+    },
+    {
+      "id": "palma",
+      "route": "blue",
+      "name": "Palma Citrus Duck",
+      "port": "Palma de Mallorca",
+      "img": "public/shop/blue/ducks/award-palma.webp"
+    },
+    {
+      "id": "ajaccio",
+      "route": "blue",
+      "name": "Ajaccio Lavender Duck",
+      "port": "Ajaccio",
+      "img": "public/shop/blue/ducks/award-ajaccio.webp"
+    },
+    {
+      "id": "pisa",
+      "route": "blue",
+      "name": "Pisa Renaissance Duck",
+      "port": "Pisa",
+      "img": "public/shop/blue/ducks/award-pisa.webp"
+    },
+    {
+      "id": "rome",
+      "route": "blue",
+      "name": "Rome Explorer Duck",
+      "port": "Rome",
+      "img": "public/shop/blue/ducks/award-rome.webp"
+    },
+    {
+      "id": "naples",
+      "route": "blue",
+      "name": "Naples Amalfi Duck",
+      "port": "Naples",
+      "img": "public/shop/blue/ducks/award-naples.webp"
+    },
+    {
+      "id": "fincantieri",
+      "route": "blue",
+      "name": "Fincantieri Shipwright Duck",
+      "port": "Fincantieri",
+      "img": "public/shop/blue/ducks/award-fincantieri.webp"
+    },
+    {
+      "id": "venice",
+      "route": "blue",
+      "name": "Venice Masquerade Duck",
+      "port": "Venice",
+      "img": "public/shop/blue/ducks/award-venice.webp"
+    },
+    {
+      "id": "olympia",
+      "route": "blue",
+      "name": "Olympia Laurel Duck",
+      "port": "Olympia",
+      "img": "public/shop/blue/ducks/award-olympia.webp"
+    },
+    {
+      "id": "mykonos",
+      "route": "blue",
+      "name": "Mykonos Aegean Sailor Duck",
+      "port": "Mykonos",
+      "img": "public/shop/blue/ducks/award-mykonos.webp"
+    },
+    {
+      "id": "athens",
+      "route": "blue",
+      "name": "Athens Constellation Duck",
+      "port": "Athens",
+      "img": "public/shop/blue/ducks/award-athens.webp"
+    },
+    {
+      "id": "nuuk",
+      "route": "pearl",
+      "name": "Nuuk Fjord Harbour Duck",
+      "port": "Nuuk",
+      "img": "public/shop/pearl/ducks/award-nuuk.webp"
+    },
+    {
+      "id": "ilulissat",
+      "route": "pearl",
+      "name": "Ilulissat Icefjord Captain Duck",
+      "port": "Ilulissat",
+      "img": "public/shop/pearl/ducks/award-ilulissat.webp"
+    },
+    {
+      "id": "qaanaaq_igloo",
+      "route": "pearl",
+      "name": "Qaanaaq Igloo Stargazer Duck",
+      "port": "Qaanaaq Igloo Camp",
+      "img": "public/shop/pearl/ducks/award-qaanaaq-igloo.webp"
+    },
+    {
+      "id": "pond_inlet",
+      "route": "pearl",
+      "name": "Pond Inlet Submersible Diver Duck",
+      "port": "Pond Inlet",
+      "img": "public/shop/pearl/ducks/award-pond-inlet.webp"
+    },
+    {
+      "id": "baffin_crossing",
+      "route": "pearl",
+      "name": "Baffin Bay Pack-Ice Navigator Duck",
+      "port": "Baffin Bay",
+      "img": "public/shop/pearl/ducks/award-baffin-crossing.webp"
+    },
+    {
+      "id": "reykjavik",
+      "route": "pearl",
+      "name": "Reykjav\u00edk Geyser Explorer Duck",
+      "port": "Reykjav\u00edk",
+      "img": "public/shop/pearl/ducks/award-reykjavik.webp"
+    },
+    {
+      "id": "akureyri",
+      "route": "pearl",
+      "name": "Akureyri Waterfall & Pastry Duck",
+      "port": "Akureyri",
+      "img": "public/shop/pearl/ducks/award-akureyri.webp"
+    },
+    {
+      "id": "jan_mayen",
+      "route": "pearl",
+      "name": "Jan Mayen Volcanic Island Duck",
+      "port": "Jan Mayen",
+      "img": "public/shop/pearl/ducks/award-jan-mayen.webp"
+    },
+    {
+      "id": "honningsvag",
+      "route": "pearl",
+      "name": "Honningsv\u00e5g Pearl Cultivator Duck",
+      "port": "Honningsv\u00e5g",
+      "img": "public/shop/pearl/ducks/award-honningsvag.webp"
+    },
+    {
+      "id": "longyearbyen",
+      "route": "pearl",
+      "name": "Longyearbyen Seed Vault Archivist Duck",
+      "port": "Longyearbyen",
+      "img": "public/shop/pearl/ducks/award-longyearbyen.webp"
+    },
+    {
+      "id": "svalbard",
+      "route": "pearl",
+      "name": "Svalbard Polar Explorer Duck",
+      "port": "Svalbard",
+      "img": "public/shop/pearl/ducks/award-svalbard.webp"
+    },
+    {
+      "id": "amsterdam",
+      "route": "emerald",
+      "port": "Amsterdam",
+      "name": "Amsterdam Tulip & Canal Duck",
+      "img": "public/shop/emerald/ducks/award-amsterdam.webp"
+    },
+    {
+      "id": "bruges_paris",
+      "route": "emerald",
+      "port": "Bruges & Paris",
+      "name": "Stained-Glass Belfry Duck",
+      "img": "public/shop/emerald/ducks/award-bruges-paris.webp"
+    },
+    {
+      "id": "dublin_moher",
+      "route": "emerald",
+      "port": "Dublin & Cliffs of Moher",
+      "name": "Cliffs of Moher Puffin Duck",
+      "img": "public/shop/emerald/ducks/award-dublin-moher.webp"
+    },
+    {
+      "id": "north_channel_sea",
+      "route": "emerald",
+      "port": "North Channel Sea Day",
+      "name": "Promenade Shuffleboard Duck",
+      "img": "public/shop/emerald/ducks/award-north-channel-sea.webp"
+    },
+    {
+      "id": "skye_hebrides",
+      "route": "emerald",
+      "port": "Isle of Skye",
+      "name": "Neist Point Lighthouse Duck",
+      "img": "public/shop/emerald/ducks/award-skye-hebrides.webp"
+    },
+    {
+      "id": "ness_orkney",
+      "route": "emerald",
+      "port": "Loch Ness & Orkney",
+      "name": "Ring of Brodgar Explorer Duck",
+      "img": "public/shop/emerald/ducks/award-ness-orkney.webp"
+    },
+    {
+      "id": "edinburgh",
+      "route": "emerald",
+      "port": "Edinburgh",
+      "name": "Calton Hill Astronomer Duck",
+      "img": "public/shop/emerald/ducks/award-edinburgh.webp"
+    },
+    {
+      "id": "picton",
+      "route": "cobalt",
+      "port": "Picton & Queen Charlotte Sound",
+      "name": "Marlborough Sounds Kiwi Duck",
+      "img": "public/shop/cobalt/ducks/award-picton.webp"
+    },
+    {
+      "id": "milford",
+      "route": "cobalt",
+      "port": "Milford & Doubtful Sound",
+      "name": "Mitre Peak Waterfall Duck",
+      "img": "public/shop/cobalt/ducks/award-milford.webp"
+    },
+    {
+      "id": "ocean",
+      "route": "cobalt",
+      "port": "Polar Sea Passage",
+      "name": "Wandering Albatross Navigator Duck",
+      "img": "public/shop/cobalt/ducks/award-ocean.webp"
+    },
+    {
+      "id": "scott_base",
+      "route": "cobalt",
+      "port": "Scott Base, Antarctica",
+      "name": "Ross Island Glaciologist Duck",
+      "img": "public/shop/cobalt/ducks/award-scott-base.webp"
+    },
+    {
+      "id": "lemaire",
+      "route": "cobalt",
+      "port": "Lemaire Channel & Port Lockroy",
+      "name": "Port Lockroy Postmaster Duck",
+      "img": "public/shop/cobalt/ducks/award-lemaire.webp"
+    },
+    {
+      "id": "deception",
+      "route": "cobalt",
+      "port": "Deception Island & Paradise Harbour",
+      "name": "Gentoo Glacier Explorer Duck",
+      "img": "public/shop/cobalt/ducks/award-deception.webp"
+    },
+    {
+      "id": "georgia",
+      "route": "cobalt",
+      "port": "South Georgia Island",
+      "name": "South Georgia King Penguin Duck",
+      "img": "public/shop/cobalt/ducks/award-georgia.webp"
+    },
+    {
+      "id": "sydney",
+      "route": "coral",
+      "port": "Sydney Harbour",
+      "name": "Sydney Harbour Bridge Duck",
+      "img": "public/shop/coral/ducks/award-sydney.webp"
+    },
+    {
+      "id": "sea",
+      "route": "coral",
+      "port": "Coral Sea Crossing",
+      "name": "Coral Sea Navigator Duck",
+      "img": "public/shop/coral/ducks/award-sea.webp"
+    },
+    {
+      "id": "pines",
+      "route": "coral",
+      "port": "Isle of Pines",
+      "name": "Araucaria Lagoon Duck",
+      "img": "public/shop/coral/ducks/award-pines.webp"
+    },
+    {
+      "id": "mystery",
+      "route": "coral",
+      "port": "Mystery Island",
+      "name": "Castaway Coral Cay Duck",
+      "img": "public/shop/coral/ducks/award-mystery.webp"
+    },
+    {
+      "id": "dravuni",
+      "route": "coral",
+      "port": "Dravuni Island",
+      "name": "Astrolabe Reef Lookout Duck",
+      "img": "public/shop/coral/ducks/award-dravuni.webp"
+    },
+    {
+      "id": "tahiti",
+      "route": "coral",
+      "port": "Moorea & Tahiti",
+      "name": "Moorea Pearl Astrolabe Duck",
+      "img": "public/shop/coral/ducks/award-tahiti.webp"
+    },
+    {
+      "id": "stavanger",
+      "route": "amber",
+      "port": "Stavanger & Lysefjord",
+      "name": "Pulpit Rock Fjord Duck",
+      "img": "public/shop/amber/ducks/award-stavanger.webp"
+    },
+    {
+      "id": "sognefjord",
+      "route": "amber",
+      "port": "Olden & Sognefjord",
+      "name": "Briksdal Glacier & Railway Duck",
+      "img": "public/shop/amber/ducks/award-sognefjord.webp"
+    },
+    {
+      "id": "skagen",
+      "route": "amber",
+      "port": "Skagen & Grenen",
+      "name": "Skagen Two-Seas Beacon Duck",
+      "img": "public/shop/amber/ducks/award-skagen.webp"
+    },
+    {
+      "id": "copenhagen",
+      "route": "amber",
+      "port": "Copenhagen",
+      "name": "Nyhavn Sailor & Crown Duck",
+      "img": "public/shop/amber/ducks/award-copenhagen.webp"
+    },
+    {
+      "id": "stockholm",
+      "route": "amber",
+      "port": "Stockholm Archipelago",
+      "name": "Vasa Galleon & Archipelago Duck",
+      "img": "public/shop/amber/ducks/award-stockholm.webp"
+    },
+    {
+      "id": "lofoten",
+      "route": "amber",
+      "port": "Lofoten Islands",
+      "name": "Reine Rorbu & Sea Eagle Duck",
+      "img": "public/shop/amber/ducks/award-lofoten.webp"
+    },
+    {
+      "id": "tallinn",
+      "route": "amber",
+      "port": "Tallinn & Helsinki",
+      "name": "Hanseatic Amber Astronomer Duck",
+      "img": "public/shop/amber/ducks/award-tallinn.webp"
+    },
+    {
+      "id": "jamaica",
+      "route": "solis",
+      "name": "Kingston Solar Observatory Duck",
+      "port": "Jamaica",
+      "img": "public/shop/solis/ducks/award-jamaica.webp"
+    },
+    {
+      "id": "aruba",
+      "route": "solis",
+      "name": "Aruba Lighthouse Keeper Duck",
+      "port": "Aruba",
+      "img": "public/shop/solis/ducks/award-aruba.webp"
+    },
+    {
+      "id": "curacao",
+      "route": "solis",
+      "name": "Cura\u00e7ao Pastel Harbour Duck",
+      "port": "Cura\u00e7ao",
+      "img": "public/shop/solis/ducks/award-curacao.webp"
+    },
+    {
+      "id": "bonaire",
+      "route": "solis",
+      "name": "Bonaire Flamingo & Reef Duck",
+      "port": "Bonaire",
+      "img": "public/shop/solis/ducks/award-bonaire.webp"
+    },
+    {
+      "id": "santarem",
+      "route": "solis",
+      "name": "Santar\u00e9m River Pilot Duck",
+      "port": "Santar\u00e9m",
+      "img": "public/shop/solis/ducks/award-santarem.webp"
+    },
+    {
+      "id": "alter_chao",
+      "route": "solis",
+      "name": "Alter do Ch\u00e3o Lagoon Canoe Duck",
+      "port": "Alter do Ch\u00e3o",
+      "img": "public/shop/solis/ducks/award-alter-chao.webp"
+    },
+    {
+      "id": "manaus",
+      "route": "solis",
+      "name": "Manaus Canopy & Opera Duck",
+      "port": "Manaus",
+      "img": "public/shop/solis/ducks/award-manaus.webp"
+    },
+    {
+      "id": "machu_picchu",
+      "route": "solis",
+      "name": "Machu Picchu Sun-Stone Duck",
+      "port": "Machu Picchu",
+      "img": "public/shop/solis/ducks/award-machu-picchu.webp"
+    },
+    {
+      "id": "alexandria",
+      "route": "gold",
+      "name": "Alexandria Archive Scholar Duck",
+      "port": "Alexandria",
+      "img": "public/shop/gold/ducks/award-alexandria.webp"
+    },
+    {
+      "id": "suez_canal",
+      "route": "gold",
+      "name": "Suez Canal Pilot Duck",
+      "port": "Suez Canal",
+      "img": "public/shop/gold/ducks/award-suez-canal.webp"
+    },
+    {
+      "id": "coral_coast",
+      "route": "gold",
+      "name": "Coral Coast Reef Diver Duck",
+      "port": "Coral Coast",
+      "img": "public/shop/gold/ducks/award-coral-coast.webp"
+    },
+    {
+      "id": "petra",
+      "route": "gold",
+      "name": "Petra Caravan Explorer Duck",
+      "port": "Petra",
+      "img": "public/shop/gold/ducks/award-petra.webp"
+    },
+    {
+      "id": "luxor",
+      "route": "gold",
+      "name": "Luxor Sunrise Balloon Duck",
+      "port": "Luxor",
+      "img": "public/shop/gold/ducks/award-luxor.webp"
+    },
+    {
+      "id": "aswan",
+      "route": "gold",
+      "name": "Old Cataract High Tea Duck",
+      "port": "Aswan",
+      "img": "public/shop/gold/ducks/award-aswan.webp"
+    },
+    {
+      "id": "abu_simbel",
+      "route": "gold",
+      "name": "Abu Simbel Alabaster Duck",
+      "port": "Abu Simbel",
+      "img": "public/shop/gold/ducks/award-abu-simbel.webp"
+    },
+    {
+      "id": "giza",
+      "route": "gold",
+      "name": "Giza Great Pyramid Duck",
+      "port": "Giza",
+      "img": "public/shop/gold/ducks/award-giza.webp"
+    }
+  ],
+  "minigameDucks": [
+    {
+      "id": "mini_hightea",
+      "name": "High Tea Champion Duck",
+      "port": "Win High Tea Tic-Tac-Toe",
+      "img": "public/mini-games/tictactoe/duck-hightea.webp"
+    },
+    {
+      "id": "mini_memory",
+      "name": "Palm Court Memory Champion Duck",
+      "port": "Win Palm Court Memory",
+      "img": "public/mini-games/memory/duck-memory.webp"
+    },
+    {
+      "id": "mini_trivia",
+      "name": "Poolside Trivia Champion Duck",
+      "port": "Win Poolside Trivia",
+      "img": "public/mini-games/trivia/duck-trivia.webp"
+    }
+  ],
+  "routeTrophies": [
+    {
+      "id": "trophy_blue",
+      "route": "blue",
+      "name": "The Sapphire Chronicle",
+      "awardTitle": "The Sapphire Chronicle Grand Trophy",
+      "unlockHint": "Complete The Sapphire Chronicle",
+      "img": "public/shop/trophies/trophy-blue.webp"
+    },
+    {
+      "id": "trophy_pearl",
+      "route": "pearl",
+      "name": "The Borealis Chronicle",
+      "awardTitle": "The Borealis Chronicle Grand Trophy",
+      "unlockHint": "Complete The Borealis Chronicle",
+      "img": "public/shop/trophies/trophy-pearl.webp"
+    },
+    {
+      "id": "trophy_coral",
+      "route": "coral",
+      "name": "The Coral Sea Chronicle Grand Trophy",
+      "awardTitle": "Coral Sea Grand Duck",
+      "unlockHint": "Complete The Coral Sea Chronicle",
+      "img": "public/shop/trophies/trophy-coral.webp"
+    },
+    {
+      "id": "trophy_emerald",
+      "route": "emerald",
+      "name": "The Emerald Chronicle Grand Trophy",
+      "awardTitle": "Emerald Meridian Grand Duck",
+      "unlockHint": "Complete The Emerald Chronicle",
+      "img": "public/shop/trophies/trophy-emerald.webp"
+    },
+    {
+      "id": "trophy_cobalt",
+      "route": "cobalt",
+      "name": "The Cobalt Chronicle Grand Trophy",
+      "awardTitle": "Polar Star Grand Duck",
+      "unlockHint": "Complete The Cobalt Chronicle",
+      "img": "public/shop/trophies/trophy-cobalt.webp"
+    },
+    {
+      "id": "trophy_amber",
+      "route": "amber",
+      "name": "The North Sea & Amber Grand Trophy",
+      "awardTitle": "Baltic Amber Grand Duck",
+      "unlockHint": "Complete The North Sea & Amber Chronicle",
+      "img": "public/shop/trophies/trophy-amber.webp"
+    },
+    {
+      "id": "trophy_gold",
+      "route": "gold",
+      "name": "The Gold Chronicle Grand Trophy",
+      "awardTitle": "The Gold Chronicle Grand Trophy",
+      "unlockHint": "Complete The Gold Chronicle",
+      "img": "public/shop/trophies/trophy-gold.webp"
+    },
+    {
+      "id": "trophy_solis",
+      "route": "solis",
+      "name": "The Solis Chronicle Grand Trophy",
+      "awardTitle": "The Solis Chronicle Grand Trophy",
+      "unlockHint": "Complete The Solis Chronicle",
+      "img": "public/shop/trophies/trophy-solis.webp"
+    }
+  ],
+  "clubRanks": [
+    {
+      "id": "society_blue",
+      "route": "blue",
+      "name": "Sapphire Astoria",
+      "awardTitle": "Sapphire Astoria Badge",
+      "unlockHint": "Complete The Sapphire Chronicle",
+      "img": "public/shop/circles/circle-blue.webp",
+      "dossierId": "memory_claire"
+    },
+    {
+      "id": "society_emerald",
+      "route": "emerald",
+      "name": "Emerald Astoria",
+      "awardTitle": "Emerald Astoria Badge",
+      "unlockHint": "Complete The Emerald Chronicle",
+      "img": "public/shop/circles/circle-emerald.webp",
+      "dossierId": "memory_meera"
+    },
+    {
+      "id": "society_coral",
+      "route": "coral",
+      "name": "Coral Astoria",
+      "awardTitle": "Coral Astoria Badge",
+      "unlockHint": "Complete The Coral Sea Chronicle",
+      "img": "public/shop/circles/circle-coral.webp",
+      "dossierId": "memory_herbert"
+    },
+    {
+      "id": "society_pearl",
+      "route": "pearl",
+      "name": "Pearl Astoria",
+      "awardTitle": "Pearl Astoria Badge",
+      "unlockHint": "Complete The Borealis Chronicle",
+      "img": "public/shop/circles/circle-pearl.webp",
+      "memoryIds": ["memory_henry_edward", "memory_parkers"]
+    },
+    {
+      "id": "circle_promenade",
+      "exclusive": true,
+      "name": "Promenade Astoria",
+      "unlockHint": "By Invitation Only",
+      "img": "public/shop/circles/circle-promenade.webp"
+    },
+    {
+      "id": "circle_astoria",
+      "exclusive": true,
+      "name": "Estantería Astoria",
+      "unlockHint": "By Invitation Only",
+      "img": "public/shop/circles/circle-astoria.webp"
+    },
+    {
+      "id": "circle_cobalt",
+      "route": "cobalt",
+      "name": "Cobalt Astoria",
+      "awardTitle": "Cobalt Astoria Badge",
+      "unlockHint": "Complete The Cobalt Chronicle",
+      "img": "public/shop/circles/circle-cobalt.webp"
+    },
+    {
+      "id": "circle_amber",
+      "route": "amber",
+      "name": "Amber Astoria",
+      "awardTitle": "Amber Astoria Badge",
+      "unlockHint": "Complete The North Sea & Amber Chronicle",
+      "img": "public/shop/circles/circle-amber.webp"
+    },
+    {
+      "id": "society_gold",
+      "route": "gold",
+      "name": "Gold Astoria",
+      "awardTitle": "Gold Astoria Badge",
+      "unlockHint": "Complete The Gold Chronicle",
+      "img": "public/shop/circles/circle-gold.webp"
+    },
+    {
+      "id": "society_solis",
+      "route": "solis",
+      "name": "Solis Astoria",
+      "awardTitle": "Solis Astoria Badge",
+      "unlockHint": "Complete The Solis Chronicle",
+      "img": "public/shop/circles/circle-solis.webp"
+    }
+  ]
+}

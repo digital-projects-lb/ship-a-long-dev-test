@@ -1,0 +1,1466 @@
+{
+  "stavanger": [
+    {
+      "bg": "public/hog/amber/backgrounds/stavanger-a.webp",
+      "objects": [
+        {
+          "id": "stav_s1_0",
+          "name": "Stavanger Map",
+          "img": "public/hog/amber/ho/stavanger-000.webp",
+          "x": 120,
+          "y": 122,
+          "w": 82,
+          "h": 68
+        },
+        {
+          "id": "stav_s1_1",
+          "name": "1648 Hanseatic Chart",
+          "img": "public/hog/amber/ho/stavanger-001.webp",
+          "x": 883,
+          "y": 148,
+          "w": 82,
+          "h": 68
+        },
+        {
+          "id": "stav_s1_2",
+          "name": "Amber Compass Pin",
+          "img": "public/hog/amber/ho/stavanger-002.webp",
+          "x": 516,
+          "y": 244,
+          "w": 86,
+          "h": 70
+        },
+        {
+          "id": "stav_s1_3",
+          "name": "Wooden Cottage Key",
+          "img": "public/hog/amber/ho/stavanger-003.webp",
+          "x": 209,
+          "y": 415,
+          "w": 88,
+          "h": 72
+        },
+        {
+          "id": "stav_s1_4",
+          "name": "Spyglass",
+          "img": "public/hog/amber/ho/stavanger-004.webp",
+          "x": 887,
+          "y": 385,
+          "w": 88,
+          "h": 72
+        }
+      ]
+    },
+    {
+      "bg": "public/hog/amber/backgrounds/stavanger-b.webp",
+      "objects": [
+        {
+          "id": "stav_s2_0",
+          "name": "Pulpit Rock Postcard",
+          "img": "public/hog/amber/ho/stavanger-005.webp",
+          "x": 887,
+          "y": 160,
+          "w": 82,
+          "h": 68
+        },
+        {
+          "id": "stav_s2_1",
+          "name": "Cloudberry Waffle Plate",
+          "img": "public/hog/amber/ho/stavanger-006.webp",
+          "x": 520,
+          "y": 256,
+          "w": 86,
+          "h": 70
+        },
+        {
+          "id": "stav_s2_2",
+          "name": "Binoculars",
+          "img": "public/hog/amber/ho/stavanger-007.webp",
+          "x": 213,
+          "y": 391,
+          "w": 88,
+          "h": 72
+        },
+        {
+          "id": "stav_s2_3",
+          "name": "Compass Rose",
+          "img": "public/hog/amber/ho/stavanger-008.webp",
+          "x": 836,
+          "y": 397,
+          "w": 88,
+          "h": 72
+        },
+        {
+          "id": "stav_s2_4",
+          "name": "Sketchbook",
+          "img": "public/hog/amber/ho/stavanger-009.webp",
+          "x": 134,
+          "y": 153,
+          "w": 82,
+          "h": 68
+        }
+      ]
+    },
+    {
+      "bg": "public/hog/amber/backgrounds/stavanger-c.webp",
+      "objects": [
+        {
+          "id": "stav_s3_0",
+          "name": "Carved Viking Ship Model",
+          "img": "public/hog/amber/ho/stavanger-010.webp",
+          "x": 524,
+          "y": 232,
+          "w": 86,
+          "h": 70
+        },
+        {
+          "id": "stav_s3_1",
+          "name": "Velvet Astrolabe Drawer",
+          "img": "public/hog/amber/ho/stavanger-011.webp",
+          "x": 217,
+          "y": 403,
+          "w": 88,
+          "h": 72
+        },
+        {
+          "id": "stav_s3_2",
+          "name": "Brass Ruler",
+          "img": "public/hog/amber/ho/stavanger-012.webp",
+          "x": 840,
+          "y": 409,
+          "w": 88,
+          "h": 72
+        },
+        {
+          "id": "stav_s3_3",
+          "name": "Guildhall Seal",
+          "img": "public/hog/amber/ho/stavanger-013.webp",
+          "x": 138,
+          "y": 129,
+          "w": 82,
+          "h": 68
+        },
+        {
+          "id": "stav_s3_4",
+          "name": "Loupe",
+          "img": "public/hog/amber/ho/stavanger-014.webp",
+          "x": 901,
+          "y": 155,
+          "w": 82,
+          "h": 68
+        }
+      ]
+    },
+    {
+      "bg": "public/hog/amber/backgrounds/stavanger-d.webp",
+      "objects": [
+        {
+          "id": "stav_s4_0",
+          "name": "Cloudberry Waffle",
+          "img": "public/hog/amber/ho/stavanger-015.webp",
+          "x": 221,
+          "y": 415,
+          "w": 88,
+          "h": 72
+        },
+        {
+          "id": "stav_s4_1",
+          "name": "Porcelain Teacup",
+          "img": "public/hog/amber/ho/stavanger-016.webp",
+          "x": 844,
+          "y": 385,
+          "w": 88,
+          "h": 72
+        },
+        {
+          "id": "stav_s4_2",
+          "name": "Amber Lens Case",
+          "img": "public/hog/amber/ho/stavanger-017.webp",
+          "x": 142,
+          "y": 141,
+          "w": 82,
+          "h": 68
+        },
+        {
+          "id": "stav_s4_3",
+          "name": "Deck Lantern",
+          "img": "public/hog/amber/ho/stavanger-018.webp",
+          "x": 905,
+          "y": 167,
+          "w": 82,
+          "h": 68
+        },
+        {
+          "id": "stav_s4_4",
+          "name": "Norway Chart",
+          "img": "public/hog/amber/ho/stavanger-019.webp",
+          "x": 538,
+          "y": 227,
+          "w": 86,
+          "h": 70
+        }
+      ]
+    }
+  ],
+  "sognefjord": [
+    {
+      "bg": "public/hog/amber/backgrounds/sognefjord-a.webp",
+      "objects": [
+        {
+          "id": "sogn_s1_0",
+          "name": "Olden Fjord Map",
+          "img": "public/hog/amber/ho/sognefjord-000.webp",
+          "x": 899,
+          "y": 156,
+          "w": 82,
+          "h": 68
+        },
+        {
+          "id": "sogn_s1_1",
+          "name": "Waterfall Sketch",
+          "img": "public/hog/amber/ho/sognefjord-001.webp",
+          "x": 532,
+          "y": 252,
+          "w": 86,
+          "h": 70
+        },
+        {
+          "id": "sogn_s1_2",
+          "name": "Brass Compass",
+          "img": "public/hog/amber/ho/sognefjord-002.webp",
+          "x": 170,
+          "y": 387,
+          "w": 88,
+          "h": 72
+        },
+        {
+          "id": "sogn_s1_3",
+          "name": "Hiking Pin",
+          "img": "public/hog/amber/ho/sognefjord-003.webp",
+          "x": 848,
+          "y": 393,
+          "w": 88,
+          "h": 72
+        },
+        {
+          "id": "sogn_s1_4",
+          "name": "Journal",
+          "img": "public/hog/amber/ho/sognefjord-004.webp",
+          "x": 146,
+          "y": 149,
+          "w": 82,
+          "h": 68
+        }
+      ]
+    },
+    {
+      "bg": "public/hog/amber/backgrounds/sognefjord-b.webp",
+      "objects": [
+        {
+          "id": "sogn_s2_0",
+          "name": "Glacier Ice Crystal",
+          "img": "public/hog/amber/ho/sognefjord-005.webp",
+          "x": 536,
+          "y": 228,
+          "w": 86,
+          "h": 70
+        },
+        {
+          "id": "sogn_s2_1",
+          "name": "Woven Silk Bookmark",
+          "img": "public/hog/amber/ho/sognefjord-006.webp",
+          "x": 174,
+          "y": 399,
+          "w": 88,
+          "h": 72
+        },
+        {
+          "id": "sogn_s2_2",
+          "name": "Brass Dividers",
+          "img": "public/hog/amber/ho/sognefjord-007.webp",
+          "x": 852,
+          "y": 405,
+          "w": 88,
+          "h": 72
+        },
+        {
+          "id": "sogn_s2_3",
+          "name": "Tide Table",
+          "img": "public/hog/amber/ho/sognefjord-008.webp",
+          "x": 150,
+          "y": 125,
+          "w": 82,
+          "h": 68
+        },
+        {
+          "id": "sogn_s2_4",
+          "name": "Magnifier",
+          "img": "public/hog/amber/ho/sognefjord-009.webp",
+          "x": 913,
+          "y": 151,
+          "w": 82,
+          "h": 68
+        }
+      ]
+    },
+    {
+      "bg": "public/hog/amber/backgrounds/sognefjord-c.webp",
+      "objects": [
+        {
+          "id": "sogn_s3_0",
+          "name": "Flåm Railway Locomotive",
+          "img": "public/hog/amber/ho/sognefjord-010.webp",
+          "x": 178,
+          "y": 411,
+          "w": 88,
+          "h": 72
+        },
+        {
+          "id": "sogn_s3_1",
+          "name": "Flåm Railway Ticket",
+          "img": "public/hog/amber/ho/sognefjord-011.webp",
+          "x": 856,
+          "y": 381,
+          "w": 88,
+          "h": 72
+        },
+        {
+          "id": "sogn_s3_2",
+          "name": "Hanseatic Survey Box",
+          "img": "public/hog/amber/ho/sognefjord-012.webp",
+          "x": 154,
+          "y": 137,
+          "w": 82,
+          "h": 68
+        },
+        {
+          "id": "sogn_s3_3",
+          "name": "Brass Key",
+          "img": "public/hog/amber/ho/sognefjord-013.webp",
+          "x": 917,
+          "y": 163,
+          "w": 82,
+          "h": 68
+        },
+        {
+          "id": "sogn_s3_4",
+          "name": "Pencil",
+          "img": "public/hog/amber/ho/sognefjord-014.webp",
+          "x": 495,
+          "y": 223,
+          "w": 86,
+          "h": 70
+        }
+      ]
+    },
+    {
+      "bg": "public/hog/amber/backgrounds/sognefjord-d.webp",
+      "objects": [
+        {
+          "id": "sogn_s4_0",
+          "name": "Two Amber Lenses",
+          "img": "public/hog/amber/ho/sognefjord-015.webp",
+          "x": 860,
+          "y": 393,
+          "w": 88,
+          "h": 72
+        },
+        {
+          "id": "sogn_s4_1",
+          "name": "Sognefjord Chart",
+          "img": "public/hog/amber/ho/sognefjord-016.webp",
+          "x": 158,
+          "y": 149,
+          "w": 82,
+          "h": 68
+        },
+        {
+          "id": "sogn_s4_2",
+          "name": "Cobalt & Gold Thermos",
+          "img": "public/hog/amber/ho/sognefjord-017.webp",
+          "x": 921,
+          "y": 139,
+          "w": 82,
+          "h": 68
+        },
+        {
+          "id": "sogn_s4_3",
+          "name": "Tea Caddy",
+          "img": "public/hog/amber/ho/sognefjord-018.webp",
+          "x": 499,
+          "y": 235,
+          "w": 86,
+          "h": 70
+        },
+        {
+          "id": "sogn_s4_4",
+          "name": "Pocket Watch",
+          "img": "public/hog/amber/ho/sognefjord-019.webp",
+          "x": 192,
+          "y": 406,
+          "w": 88,
+          "h": 72
+        }
+      ]
+    }
+  ],
+  "skagen": [
+    {
+      "bg": "public/hog/amber/backgrounds/skagen-a.webp",
+      "objects": [
+        {
+          "id": "skag_s1_0",
+          "name": "Skagen Yellow Cottage Postcard",
+          "img": "public/hog/amber/ho/skagen-000.webp",
+          "x": 493,
+          "y": 224,
+          "w": 86,
+          "h": 70
+        },
+        {
+          "id": "skag_s1_1",
+          "name": "Harbour Map",
+          "img": "public/hog/amber/ho/skagen-001.webp",
+          "x": 186,
+          "y": 395,
+          "w": 88,
+          "h": 72
+        },
+        {
+          "id": "skag_s1_2",
+          "name": "Brass Spyglass",
+          "img": "public/hog/amber/ho/skagen-002.webp",
+          "x": 864,
+          "y": 401,
+          "w": 88,
+          "h": 72
+        },
+        {
+          "id": "skag_s1_3",
+          "name": "Anchor Pin",
+          "img": "public/hog/amber/ho/skagen-003.webp",
+          "x": 162,
+          "y": 157,
+          "w": 82,
+          "h": 68
+        },
+        {
+          "id": "skag_s1_4",
+          "name": "Sketchbook",
+          "img": "public/hog/amber/ho/skagen-004.webp",
+          "x": 870,
+          "y": 147,
+          "w": 82,
+          "h": 68
+        }
+      ]
+    },
+    {
+      "bg": "public/hog/amber/backgrounds/skagen-b.webp",
+      "objects": [
+        {
+          "id": "skag_s2_0",
+          "name": "Grenen Two-Seas Vial",
+          "img": "public/hog/amber/ho/skagen-005.webp",
+          "x": 190,
+          "y": 407,
+          "w": 88,
+          "h": 72
+        },
+        {
+          "id": "skag_s2_1",
+          "name": "Coastal Artist Palette",
+          "img": "public/hog/amber/ho/skagen-006.webp",
+          "x": 868,
+          "y": 377,
+          "w": 88,
+          "h": 72
+        },
+        {
+          "id": "skag_s2_2",
+          "name": "Sea Shell",
+          "img": "public/hog/amber/ho/skagen-007.webp",
+          "x": 166,
+          "y": 133,
+          "w": 82,
+          "h": 68
+        },
+        {
+          "id": "skag_s2_3",
+          "name": "Binoculars",
+          "img": "public/hog/amber/ho/skagen-008.webp",
+          "x": 874,
+          "y": 159,
+          "w": 82,
+          "h": 68
+        },
+        {
+          "id": "skag_s2_4",
+          "name": "Field Note",
+          "img": "public/hog/amber/ho/skagen-009.webp",
+          "x": 507,
+          "y": 255,
+          "w": 86,
+          "h": 70
+        }
+      ]
+    },
+    {
+      "bg": "public/hog/amber/backgrounds/skagen-c.webp",
+      "objects": [
+        {
+          "id": "skag_s3_0",
+          "name": "Skagen Tipping Beacon",
+          "img": "public/hog/amber/ho/skagen-010.webp",
+          "x": 872,
+          "y": 389,
+          "w": 88,
+          "h": 72
+        },
+        {
+          "id": "skag_s3_1",
+          "name": "Artist Palette Pin",
+          "img": "public/hog/amber/ho/skagen-011.webp",
+          "x": 170,
+          "y": 145,
+          "w": 82,
+          "h": 68
+        },
+        {
+          "id": "skag_s3_2",
+          "name": "1648 Chart",
+          "img": "public/hog/amber/ho/skagen-012.webp",
+          "x": 878,
+          "y": 171,
+          "w": 82,
+          "h": 68
+        },
+        {
+          "id": "skag_s3_3",
+          "name": "Brass Ruler",
+          "img": "public/hog/amber/ho/skagen-013.webp",
+          "x": 511,
+          "y": 231,
+          "w": 86,
+          "h": 70
+        },
+        {
+          "id": "skag_s3_4",
+          "name": "Coffee Cup",
+          "img": "public/hog/amber/ho/skagen-014.webp",
+          "x": 204,
+          "y": 402,
+          "w": 88,
+          "h": 72
+        }
+      ]
+    },
+    {
+      "bg": "public/hog/amber/backgrounds/skagen-d.webp",
+      "objects": [
+        {
+          "id": "skag_s4_0",
+          "name": "Vippefyr Beacon Key",
+          "img": "public/hog/amber/ho/skagen-015.webp",
+          "x": 174,
+          "y": 157,
+          "w": 82,
+          "h": 68
+        },
+        {
+          "id": "skag_s4_1",
+          "name": "Danish Cardamom Pastries",
+          "img": "public/hog/amber/ho/skagen-016.webp",
+          "x": 882,
+          "y": 147,
+          "w": 82,
+          "h": 68
+        },
+        {
+          "id": "skag_s4_2",
+          "name": "Skaw Nautical Chart",
+          "img": "public/hog/amber/ho/skagen-017.webp",
+          "x": 515,
+          "y": 243,
+          "w": 86,
+          "h": 70
+        },
+        {
+          "id": "skag_s4_3",
+          "name": "Pocket Watch",
+          "img": "public/hog/amber/ho/skagen-018.webp",
+          "x": 208,
+          "y": 414,
+          "w": 88,
+          "h": 72
+        },
+        {
+          "id": "skag_s4_4",
+          "name": "Loupe",
+          "img": "public/hog/amber/ho/skagen-019.webp",
+          "x": 886,
+          "y": 384,
+          "w": 88,
+          "h": 72
+        }
+      ]
+    }
+  ],
+  "copenhagen": [
+    {
+      "bg": "public/hog/amber/backgrounds/copenhagen-a.webp",
+      "objects": [
+        {
+          "id": "cope_s1_0",
+          "name": "Nyhavn Postcard",
+          "img": "public/hog/amber/ho/copenhagen-000.webp",
+          "x": 202,
+          "y": 403,
+          "w": 88,
+          "h": 72
+        },
+        {
+          "id": "cope_s1_1",
+          "name": "Harbour Map",
+          "img": "public/hog/amber/ho/copenhagen-001.webp",
+          "x": 880,
+          "y": 409,
+          "w": 88,
+          "h": 72
+        },
+        {
+          "id": "cope_s1_2",
+          "name": "Brass Spyglass",
+          "img": "public/hog/amber/ho/copenhagen-002.webp",
+          "x": 123,
+          "y": 129,
+          "w": 82,
+          "h": 68
+        },
+        {
+          "id": "cope_s1_3",
+          "name": "Anchor Pin",
+          "img": "public/hog/amber/ho/copenhagen-003.webp",
+          "x": 886,
+          "y": 155,
+          "w": 82,
+          "h": 68
+        },
+        {
+          "id": "cope_s1_4",
+          "name": "Coffee Cup",
+          "img": "public/hog/amber/ho/copenhagen-004.webp",
+          "x": 519,
+          "y": 251,
+          "w": 86,
+          "h": 70
+        }
+      ]
+    },
+    {
+      "bg": "public/hog/amber/backgrounds/copenhagen-b.webp",
+      "objects": [
+        {
+          "id": "cope_s2_0",
+          "name": "Little Mermaid Figurine",
+          "img": "public/hog/amber/ho/copenhagen-005.webp",
+          "x": 884,
+          "y": 385,
+          "w": 88,
+          "h": 72
+        },
+        {
+          "id": "cope_s2_1",
+          "name": "Royal Floral Teacup",
+          "img": "public/hog/amber/ho/copenhagen-006.webp",
+          "x": 127,
+          "y": 141,
+          "w": 82,
+          "h": 68
+        },
+        {
+          "id": "cope_s2_2",
+          "name": "Crown Jewel Pin",
+          "img": "public/hog/amber/ho/copenhagen-007.webp",
+          "x": 890,
+          "y": 167,
+          "w": 82,
+          "h": 68
+        },
+        {
+          "id": "cope_s2_3",
+          "name": "Brass Loupe",
+          "img": "public/hog/amber/ho/copenhagen-008.webp",
+          "x": 523,
+          "y": 227,
+          "w": 86,
+          "h": 70
+        },
+        {
+          "id": "cope_s2_4",
+          "name": "Folio",
+          "img": "public/hog/amber/ho/copenhagen-009.webp",
+          "x": 216,
+          "y": 398,
+          "w": 88,
+          "h": 72
+        }
+      ]
+    },
+    {
+      "bg": "public/hog/amber/backgrounds/copenhagen-c.webp",
+      "objects": [
+        {
+          "id": "cope_s3_0",
+          "name": "Danish Pastry Plate",
+          "img": "public/hog/amber/ho/copenhagen-010.webp",
+          "x": 131,
+          "y": 153,
+          "w": 82,
+          "h": 68
+        },
+        {
+          "id": "cope_s3_1",
+          "name": "Canal Boat Ticket",
+          "img": "public/hog/amber/ho/copenhagen-011.webp",
+          "x": 894,
+          "y": 143,
+          "w": 82,
+          "h": 68
+        },
+        {
+          "id": "cope_s3_2",
+          "name": "Mermaid Postcard",
+          "img": "public/hog/amber/ho/copenhagen-012.webp",
+          "x": 527,
+          "y": 239,
+          "w": 86,
+          "h": 70
+        },
+        {
+          "id": "cope_s3_3",
+          "name": "Compass",
+          "img": "public/hog/amber/ho/copenhagen-013.webp",
+          "x": 220,
+          "y": 410,
+          "w": 88,
+          "h": 72
+        },
+        {
+          "id": "cope_s3_4",
+          "name": "Sketchbook",
+          "img": "public/hog/amber/ho/copenhagen-014.webp",
+          "x": 843,
+          "y": 380,
+          "w": 88,
+          "h": 72
+        }
+      ]
+    },
+    {
+      "bg": "public/hog/amber/backgrounds/copenhagen-d.webp",
+      "objects": [
+        {
+          "id": "cope_s4_0",
+          "name": "Brass Bistro Lantern",
+          "img": "public/hog/amber/ho/copenhagen-015.webp",
+          "x": 898,
+          "y": 155,
+          "w": 82,
+          "h": 68
+        },
+        {
+          "id": "cope_s4_1",
+          "name": "Baltic Chart",
+          "img": "public/hog/amber/ho/copenhagen-016.webp",
+          "x": 531,
+          "y": 251,
+          "w": 86,
+          "h": 70
+        },
+        {
+          "id": "cope_s4_2",
+          "name": "Velvet Pouch",
+          "img": "public/hog/amber/ho/copenhagen-017.webp",
+          "x": 224,
+          "y": 386,
+          "w": 88,
+          "h": 72
+        },
+        {
+          "id": "cope_s4_3",
+          "name": "Teapot",
+          "img": "public/hog/amber/ho/copenhagen-018.webp",
+          "x": 847,
+          "y": 392,
+          "w": 88,
+          "h": 72
+        },
+        {
+          "id": "cope_s4_4",
+          "name": "Notebook",
+          "img": "public/hog/amber/ho/copenhagen-019.webp",
+          "x": 145,
+          "y": 148,
+          "w": 82,
+          "h": 68
+        }
+      ]
+    }
+  ],
+  "stockholm": [
+    {
+      "bg": "public/hog/amber/backgrounds/stockholm-a.webp",
+      "objects": [
+        {
+          "id": "stoc_s1_0",
+          "name": "Gamla Stan Map",
+          "img": "public/hog/amber/ho/stockholm-000.webp",
+          "x": 155,
+          "y": 145,
+          "w": 82,
+          "h": 68
+        },
+        {
+          "id": "stoc_s1_1",
+          "name": "Ochre Gable Postcard",
+          "img": "public/hog/amber/ho/stockholm-001.webp",
+          "x": 918,
+          "y": 171,
+          "w": 82,
+          "h": 68
+        },
+        {
+          "id": "stoc_s1_2",
+          "name": "Brass Compass",
+          "img": "public/hog/amber/ho/stockholm-002.webp",
+          "x": 496,
+          "y": 231,
+          "w": 86,
+          "h": 70
+        },
+        {
+          "id": "stoc_s1_3",
+          "name": "Pocket Watch",
+          "img": "public/hog/amber/ho/stockholm-003.webp",
+          "x": 189,
+          "y": 402,
+          "w": 88,
+          "h": 72
+        },
+        {
+          "id": "stoc_s1_4",
+          "name": "Pin",
+          "img": "public/hog/amber/ho/stockholm-004.webp",
+          "x": 867,
+          "y": 408,
+          "w": 88,
+          "h": 72
+        }
+      ]
+    },
+    {
+      "bg": "public/hog/amber/backgrounds/stockholm-b.webp",
+      "objects": [
+        {
+          "id": "stoc_s2_0",
+          "name": "Vasa Ship Model",
+          "img": "public/hog/amber/ho/stockholm-005.webp",
+          "x": 922,
+          "y": 147,
+          "w": 82,
+          "h": 68
+        },
+        {
+          "id": "stoc_s2_1",
+          "name": "Painted Swedish Dala Horse",
+          "img": "public/hog/amber/ho/stockholm-006.webp",
+          "x": 500,
+          "y": 243,
+          "w": 86,
+          "h": 70
+        },
+        {
+          "id": "stoc_s2_2",
+          "name": "Brass Astrolabe",
+          "img": "public/hog/amber/ho/stockholm-007.webp",
+          "x": 193,
+          "y": 414,
+          "w": 88,
+          "h": 72
+        },
+        {
+          "id": "stoc_s2_3",
+          "name": "Magnifier",
+          "img": "public/hog/amber/ho/stockholm-008.webp",
+          "x": 871,
+          "y": 384,
+          "w": 88,
+          "h": 72
+        },
+        {
+          "id": "stoc_s2_4",
+          "name": "Ledger",
+          "img": "public/hog/amber/ho/stockholm-009.webp",
+          "x": 169,
+          "y": 140,
+          "w": 82,
+          "h": 68
+        }
+      ]
+    },
+    {
+      "bg": "public/hog/amber/backgrounds/stockholm-c.webp",
+      "objects": [
+        {
+          "id": "stoc_s3_0",
+          "name": "Cinnamon Bun Plate",
+          "img": "public/hog/amber/ho/stockholm-010.webp",
+          "x": 504,
+          "y": 255,
+          "w": 86,
+          "h": 70
+        },
+        {
+          "id": "stoc_s3_1",
+          "name": "Archipelago Ferry Pass",
+          "img": "public/hog/amber/ho/stockholm-011.webp",
+          "x": 197,
+          "y": 390,
+          "w": 88,
+          "h": 72
+        },
+        {
+          "id": "stoc_s3_2",
+          "name": "Island Chart",
+          "img": "public/hog/amber/ho/stockholm-012.webp",
+          "x": 875,
+          "y": 396,
+          "w": 88,
+          "h": 72
+        },
+        {
+          "id": "stoc_s3_3",
+          "name": "Binoculars",
+          "img": "public/hog/amber/ho/stockholm-013.webp",
+          "x": 173,
+          "y": 152,
+          "w": 82,
+          "h": 68
+        },
+        {
+          "id": "stoc_s3_4",
+          "name": "Coffee Mug",
+          "img": "public/hog/amber/ho/stockholm-014.webp",
+          "x": 881,
+          "y": 142,
+          "w": 82,
+          "h": 68
+        }
+      ]
+    },
+    {
+      "bg": "public/hog/amber/backgrounds/stockholm-d.webp",
+      "objects": [
+        {
+          "id": "stoc_s4_0",
+          "name": "Twilight Lantern",
+          "img": "public/hog/amber/ho/stockholm-015.webp",
+          "x": 201,
+          "y": 402,
+          "w": 88,
+          "h": 72
+        },
+        {
+          "id": "stoc_s4_1",
+          "name": "Baltic Crossing Map",
+          "img": "public/hog/amber/ho/stockholm-016.webp",
+          "x": 879,
+          "y": 408,
+          "w": 88,
+          "h": 72
+        },
+        {
+          "id": "stoc_s4_2",
+          "name": "Velvet Lens Case",
+          "img": "public/hog/amber/ho/stockholm-017.webp",
+          "x": 122,
+          "y": 128,
+          "w": 82,
+          "h": 68
+        },
+        {
+          "id": "stoc_s4_3",
+          "name": "Teacup",
+          "img": "public/hog/amber/ho/stockholm-018.webp",
+          "x": 885,
+          "y": 154,
+          "w": 82,
+          "h": 68
+        },
+        {
+          "id": "stoc_s4_4",
+          "name": "Pencil",
+          "img": "public/hog/amber/ho/stockholm-019.webp",
+          "x": 518,
+          "y": 250,
+          "w": 86,
+          "h": 70
+        }
+      ]
+    }
+  ],
+  "tallinn": [
+    {
+      "bg": "public/hog/amber/backgrounds/tallinn-a.webp",
+      "objects": [
+        {
+          "id": "tall_s1_0",
+          "name": "Toompea Turret Postcard",
+          "img": "public/hog/amber/ho/tallinn-000.webp",
+          "x": 879,
+          "y": 143,
+          "w": 82,
+          "h": 68
+        },
+        {
+          "id": "tall_s1_1",
+          "name": "Tallinn Old Town Map",
+          "img": "public/hog/amber/ho/tallinn-001.webp",
+          "x": 512,
+          "y": 239,
+          "w": 86,
+          "h": 70
+        },
+        {
+          "id": "tall_s1_2",
+          "name": "Brass Key",
+          "img": "public/hog/amber/ho/tallinn-002.webp",
+          "x": 205,
+          "y": 410,
+          "w": 88,
+          "h": 72
+        },
+        {
+          "id": "tall_s1_3",
+          "name": "Amber Brooch",
+          "img": "public/hog/amber/ho/tallinn-003.webp",
+          "x": 883,
+          "y": 380,
+          "w": 88,
+          "h": 72
+        },
+        {
+          "id": "tall_s1_4",
+          "name": "Journal",
+          "img": "public/hog/amber/ho/tallinn-004.webp",
+          "x": 126,
+          "y": 136,
+          "w": 82,
+          "h": 68
+        }
+      ]
+    },
+    {
+      "bg": "public/hog/amber/backgrounds/tallinn-b.webp",
+      "objects": [
+        {
+          "id": "tall_s2_0",
+          "name": "Helsinki Ferry Ticket",
+          "img": "public/hog/amber/ho/tallinn-005.webp",
+          "x": 516,
+          "y": 251,
+          "w": 86,
+          "h": 70
+        },
+        {
+          "id": "tall_s2_1",
+          "name": "1648 Brass Transit",
+          "img": "public/hog/amber/ho/tallinn-006.webp",
+          "x": 209,
+          "y": 386,
+          "w": 88,
+          "h": 72
+        },
+        {
+          "id": "tall_s2_2",
+          "name": "Star Almanac",
+          "img": "public/hog/amber/ho/tallinn-007.webp",
+          "x": 887,
+          "y": 392,
+          "w": 88,
+          "h": 72
+        },
+        {
+          "id": "tall_s2_3",
+          "name": "Velvet Cloth",
+          "img": "public/hog/amber/ho/tallinn-008.webp",
+          "x": 130,
+          "y": 148,
+          "w": 82,
+          "h": 68
+        },
+        {
+          "id": "tall_s2_4",
+          "name": "Loupe",
+          "img": "public/hog/amber/ho/tallinn-009.webp",
+          "x": 893,
+          "y": 138,
+          "w": 82,
+          "h": 68
+        }
+      ]
+    },
+    {
+      "bg": "public/hog/amber/backgrounds/tallinn-c.webp",
+      "objects": [
+        {
+          "id": "tall_s3_0",
+          "name": "Amber Compass Beam",
+          "img": "public/hog/amber/ho/tallinn-010.webp",
+          "x": 213,
+          "y": 398,
+          "w": 88,
+          "h": 72
+        },
+        {
+          "id": "tall_s3_1",
+          "name": "Baltic Sanctuary Chart",
+          "img": "public/hog/amber/ho/tallinn-011.webp",
+          "x": 836,
+          "y": 404,
+          "w": 88,
+          "h": 72
+        },
+        {
+          "id": "tall_s3_2",
+          "name": "Brass Vernier",
+          "img": "public/hog/amber/ho/tallinn-012.webp",
+          "x": 134,
+          "y": 124,
+          "w": 82,
+          "h": 68
+        },
+        {
+          "id": "tall_s3_3",
+          "name": "Amber Seal",
+          "img": "public/hog/amber/ho/tallinn-013.webp",
+          "x": 897,
+          "y": 150,
+          "w": 82,
+          "h": 68
+        },
+        {
+          "id": "tall_s3_4",
+          "name": "Ruler",
+          "img": "public/hog/amber/ho/tallinn-014.webp",
+          "x": 530,
+          "y": 246,
+          "w": 86,
+          "h": 70
+        }
+      ]
+    },
+    {
+      "bg": "public/hog/amber/backgrounds/tallinn-d.webp",
+      "objects": [
+        {
+          "id": "tall_s4_0",
+          "name": "Golden Silk Trade Chart",
+          "img": "public/hog/amber/ho/tallinn-015.webp",
+          "x": 840,
+          "y": 380,
+          "w": 88,
+          "h": 72
+        },
+        {
+          "id": "tall_s4_1",
+          "name": "Gala Menu",
+          "img": "public/hog/amber/ho/tallinn-016.webp",
+          "x": 138,
+          "y": 136,
+          "w": 82,
+          "h": 68
+        },
+        {
+          "id": "tall_s4_2",
+          "name": "Spiced Apple Cordial",
+          "img": "public/hog/amber/ho/tallinn-017.webp",
+          "x": 901,
+          "y": 162,
+          "w": 82,
+          "h": 68
+        },
+        {
+          "id": "tall_s4_3",
+          "name": "Crown Pin",
+          "img": "public/hog/amber/ho/tallinn-018.webp",
+          "x": 534,
+          "y": 222,
+          "w": 86,
+          "h": 70
+        },
+        {
+          "id": "tall_s4_4",
+          "name": "Antique Brass Guildhall Key",
+          "img": "public/hog/amber/ho/tallinn-019.webp",
+          "x": 172,
+          "y": 393,
+          "w": 88,
+          "h": 72
+        }
+      ]
+    },
+    {
+      "bg": "public/hog/amber/backgrounds/tallinn-e.webp",
+      "objects": [
+        {
+          "id": "tall_s5_0",
+          "name": "Six Voyage Charts",
+          "img": "public/hog/amber/ho/tallinn-020.webp",
+          "x": 142,
+          "y": 148,
+          "w": 82,
+          "h": 68
+        },
+        {
+          "id": "tall_s5_1",
+          "name": "Golden Astrolabe",
+          "img": "public/hog/amber/ho/tallinn-021.webp",
+          "x": 905,
+          "y": 138,
+          "w": 82,
+          "h": 68
+        },
+        {
+          "id": "tall_s5_2",
+          "name": "Velvet Transit Case",
+          "img": "public/hog/amber/ho/tallinn-022.webp",
+          "x": 538,
+          "y": 234,
+          "w": 86,
+          "h": 70
+        },
+        {
+          "id": "tall_s5_3",
+          "name": "Captain's Log",
+          "img": "public/hog/amber/ho/tallinn-023.webp",
+          "x": 176,
+          "y": 405,
+          "w": 88,
+          "h": 72
+        },
+        {
+          "id": "tall_s5_4",
+          "name": "Teacup",
+          "img": "public/hog/amber/ho/tallinn-024.webp",
+          "x": 854,
+          "y": 411,
+          "w": 88,
+          "h": 72
+        }
+      ]
+    }
+  ],
+  "lofoten": [
+    {
+      "bg": "public/hog/amber/backgrounds/lofoten-a.webp",
+      "objects": [
+        {
+          "id": "lofo_s1_0",
+          "name": "Reine Postcard",
+          "img": "public/hog/amber/ho/lofoten-000.webp",
+          "x": 160,
+          "y": 150,
+          "w": 84,
+          "h": 70
+        },
+        {
+          "id": "lofo_s1_1",
+          "name": "Rorbu Cabin Key",
+          "img": "public/hog/amber/ho/lofoten-001.webp",
+          "x": 340,
+          "y": 150,
+          "w": 84,
+          "h": 70
+        },
+        {
+          "id": "lofo_s1_2",
+          "name": "Lofoten Map",
+          "img": "public/hog/amber/ho/lofoten-002.webp",
+          "x": 520,
+          "y": 150,
+          "w": 84,
+          "h": 70
+        },
+        {
+          "id": "lofo_s1_3",
+          "name": "Brass Spyglass",
+          "img": "public/hog/amber/ho/lofoten-003.webp",
+          "x": 700,
+          "y": 150,
+          "w": 84,
+          "h": 70
+        },
+        {
+          "id": "lofo_s1_4",
+          "name": "Compass Pin",
+          "img": "public/hog/amber/ho/lofoten-004.webp",
+          "x": 880,
+          "y": 150,
+          "w": 84,
+          "h": 70
+        }
+      ]
+    },
+    {
+      "bg": "public/hog/amber/backgrounds/lofoten-b.webp",
+      "objects": [
+        {
+          "id": "lofo_s2_0",
+          "name": "Red Lofoten Fishing Cabin",
+          "img": "public/hog/amber/ho/lofoten-005.webp",
+          "x": 160,
+          "y": 220,
+          "w": 84,
+          "h": 70
+        },
+        {
+          "id": "lofo_s2_1",
+          "name": "Knitted Nordic Mittens",
+          "img": "public/hog/amber/ho/lofoten-006.webp",
+          "x": 340,
+          "y": 220,
+          "w": 84,
+          "h": 70
+        },
+        {
+          "id": "lofo_s2_2",
+          "name": "Binoculars",
+          "img": "public/hog/amber/ho/lofoten-007.webp",
+          "x": 520,
+          "y": 220,
+          "w": 84,
+          "h": 70
+        },
+        {
+          "id": "lofo_s2_3",
+          "name": "Life-Vest Clasp",
+          "img": "public/hog/amber/ho/lofoten-008.webp",
+          "x": 700,
+          "y": 220,
+          "w": 84,
+          "h": 70
+        },
+        {
+          "id": "lofo_s2_4",
+          "name": "Fjord Sketch",
+          "img": "public/hog/amber/ho/lofoten-009.webp",
+          "x": 880,
+          "y": 220,
+          "w": 84,
+          "h": 70
+        }
+      ]
+    },
+    {
+      "bg": "public/hog/amber/backgrounds/lofoten-c.webp",
+      "objects": [
+        {
+          "id": "lofo_s3_0",
+          "name": "Cinnamon Bun Plate",
+          "img": "public/hog/amber/ho/lofoten-010.webp",
+          "x": 160,
+          "y": 290,
+          "w": 84,
+          "h": 70
+        },
+        {
+          "id": "lofo_s3_1",
+          "name": "Henningsvær Chart",
+          "img": "public/hog/amber/ho/lofoten-011.webp",
+          "x": 340,
+          "y": 290,
+          "w": 84,
+          "h": 70
+        },
+        {
+          "id": "lofo_s3_2",
+          "name": "Amber Loupe",
+          "img": "public/hog/amber/ho/lofoten-012.webp",
+          "x": 520,
+          "y": 290,
+          "w": 84,
+          "h": 70
+        },
+        {
+          "id": "lofo_s3_3",
+          "name": "Coffee Mug",
+          "img": "public/hog/amber/ho/lofoten-013.webp",
+          "x": 700,
+          "y": 290,
+          "w": 84,
+          "h": 70
+        },
+        {
+          "id": "lofo_s3_4",
+          "name": "Pocket Watch",
+          "img": "public/hog/amber/ho/lofoten-014.webp",
+          "x": 880,
+          "y": 290,
+          "w": 84,
+          "h": 70
+        }
+      ]
+    },
+    {
+      "bg": "public/hog/amber/backgrounds/lofoten-d.webp",
+      "objects": [
+        {
+          "id": "lofo_s4_0",
+          "name": "Midnight Sun Lantern",
+          "img": "public/hog/amber/ho/lofoten-015.webp",
+          "x": 160,
+          "y": 360,
+          "w": 84,
+          "h": 70
+        },
+        {
+          "id": "lofo_s4_1",
+          "name": "Lofoten Wall Chart",
+          "img": "public/hog/amber/ho/lofoten-016.webp",
+          "x": 340,
+          "y": 360,
+          "w": 84,
+          "h": 70
+        },
+        {
+          "id": "lofo_s4_2",
+          "name": "Velvet Case",
+          "img": "public/hog/amber/ho/lofoten-017.webp",
+          "x": 520,
+          "y": 360,
+          "w": 84,
+          "h": 70
+        },
+        {
+          "id": "lofo_s4_3",
+          "name": "Teacup",
+          "img": "public/hog/amber/ho/lofoten-018.webp",
+          "x": 700,
+          "y": 360,
+          "w": 84,
+          "h": 70
+        },
+        {
+          "id": "lofo_s4_4",
+          "name": "Brass Dividers",
+          "img": "public/hog/amber/ho/lofoten-019.webp",
+          "x": 880,
+          "y": 360,
+          "w": 84,
+          "h": 70
+        }
+      ]
+    }
+  ]
+}

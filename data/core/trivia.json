@@ -1,0 +1,154 @@
+{
+  "triviaPool": [
+    {
+      "q": "Which strait separates Europe from Africa?",
+      "c": [
+        "Strait of Gibraltar",
+        "Suez Canal",
+        "Bosporus Strait",
+        "Dardanelles"
+      ],
+      "a": "Strait of Gibraltar"
+    },
+    {
+      "q": "Which sea surrounds Palma de Mallorca?",
+      "c": ["Mediterranean Sea", "Adriatic Sea", "Baltic Sea", "North Sea"],
+      "a": "Mediterranean Sea"
+    },
+    {
+      "q": "Which port is the coastal gateway to Rome?",
+      "c": ["Civitavecchia", "Livorno", "Naples", "Venice"],
+      "a": "Civitavecchia"
+    },
+    {
+      "q": "Which Venetian island is famous for glassblowing?",
+      "c": ["Murano", "Burano", "Lido", "Capri"],
+      "a": "Murano"
+    },
+    {
+      "q": "What is Claire's Barcelona bookshop called?",
+      "c": [
+        "Estantería de Mar",
+        "Casa de Mapas",
+        "Librería del Sol",
+        "El Faro"
+      ],
+      "a": "Estantería de Mar"
+    },
+    {
+      "q": "Which Greek sanctuary hosted the first Olympic Games?",
+      "c": ["Olympia", "Delphi", "Mykonos", "Corinth"],
+      "a": "Olympia"
+    },
+    {
+      "q": "Which historic seaport serves Athens?",
+      "c": ["Piraeus", "Katakolo", "Patras", "Rhodes"],
+      "a": "Piraeus"
+    },
+    {
+      "q": "Which Arctic archipelago houses the Global Seed Vault?",
+      "c": ["Svalbard", "Jan Mayen", "Faroe Islands", "Orkney"],
+      "a": "Svalbard"
+    },
+    {
+      "q": "Which geyser erupts every few minutes in Iceland?",
+      "c": ["Strokkur", "Gullfoss", "Hekla", "Askja"],
+      "a": "Strokkur"
+    },
+    {
+      "q": "What is the capital city of Greenland?",
+      "c": ["Nuuk", "Ilulissat", "Qaanaaq", "Reykjavík"],
+      "a": "Nuuk"
+    },
+    {
+      "q": "Which Arctic whale has a long spiral tusk?",
+      "c": ["Narwhal", "Beluga", "Orca", "Minke"],
+      "a": "Narwhal"
+    },
+    {
+      "q": "What causes colorful curtains of light in Arctic skies?",
+      "c": ["Aurora Borealis", "Midnight Sun", "Trade Winds", "Sea Mist"],
+      "a": "Aurora Borealis"
+    },
+    {
+      "q": "Which Scottish loch is famous for its lighthouse and legend?",
+      "c": ["Loch Ness", "Loch Lomond", "Firth of Forth", "Scapa Flow"],
+      "a": "Loch Ness"
+    },
+    {
+      "q": "Which cliffs tower above Ireland's Atlantic coast?",
+      "c": [
+        "Cliffs of Moher",
+        "White Cliffs",
+        "Giant's Causeway",
+        "Neist Point"
+      ],
+      "a": "Cliffs of Moher"
+    },
+    {
+      "q": "Which iconic harbour landmark defines Sydney?",
+      "c": ["Sydney Opera House", "Pulpit Rock", "Rialto Bridge", "Parthenon"],
+      "a": "Sydney Opera House"
+    },
+    {
+      "q": "Which French Polynesian island sits beside Tahiti?",
+      "c": ["Moorea", "Fiji", "Vanuatu", "New Caledonia"],
+      "a": "Moorea"
+    },
+    {
+      "q": "Which New Zealand fjord is famed for Mitre Peak?",
+      "c": ["Milford Sound", "Picton", "Baffin Bay", "Sognefjord"],
+      "a": "Milford Sound"
+    },
+    {
+      "q": "Which Antarctic channel is lined with sheer glacier walls?",
+      "c": [
+        "Lemaire Channel",
+        "Cook Strait",
+        "North Channel",
+        "English Channel"
+      ],
+      "a": "Lemaire Channel"
+    },
+    {
+      "q": "Which penguins breed in large colonies on South Georgia?",
+      "c": [
+        "King Penguins",
+        "Emperor Penguins",
+        "Galápagos Penguins",
+        "Fairy Penguins"
+      ],
+      "a": "King Penguins"
+    },
+    {
+      "q": "Which cliff overlooks Norway's Lysefjord near Stavanger?",
+      "c": ["Pulpit Rock", "Beerenberg", "Calton Hill", "Mount Etna"],
+      "a": "Pulpit Rock"
+    },
+    {
+      "q": "Which colorful waterfront canal is in Copenhagen?",
+      "c": ["Nyhavn", "Grand Canal", "Firth of Forth", "Disko Bay"],
+      "a": "Nyhavn"
+    },
+    {
+      "q": "What fossilized tree resin is treasured along the Baltic Sea?",
+      "c": ["Amber", "Sapphire", "Pearl", "Coral"],
+      "a": "Amber"
+    },
+    {
+      "q": "What is the name of our grand ocean liner?",
+      "c": ["The Astoria", "Astoria Selene", "Queen Mary", "Britannia"],
+      "a": "The Astoria"
+    },
+    {
+      "q": "Who are Claire's two travelling companions?",
+      "c": [
+        "Meera and Herbert",
+        "Evelyn and Arthur",
+        "Edward and Margaret",
+        "Leonard and Henry"
+      ],
+      "a": "Meera and Herbert"
+    }
+  ]
+}

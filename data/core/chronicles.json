@@ -1,0 +1,145 @@
+{
+  "voyages": {
+    "blue": {
+      "title": "The Sapphire Gazette",
+      "vessel": "The Astoria",
+      "attire": "Mediterranean Linen & Smart Casual",
+      "lantern_hour": "Sunset Wake-Pool Cabana & Canapé Evening (18:00) — Reserved teak loungers overlooking the Mediterranean wake with marinated olives, crisp flatbreads, and chilled citrus spritzers.",
+      "tasting_notes": "In every Mediterranean harbour, look for local thyme honey and toasted almond pastries—they pair wonderfully with afternoon bergamot tea.",
+      "promenade": "Margaret and I are keeping a running tally of the best coastal gelato and pastry stops—suggestions welcome at afternoon tea!",
+      "navigators_observations": "Arthur compared modern chart tables with nineteenth-century pilot books; Leonard found the exact harbour anchorage in half the time.",
+      "weather": "Warm Mediterranean sunshine, 25°C, gentle sea breeze, and golden twilight skies."
+    },
+    "pearl": {
+      "title": "The Borealis Gazette",
+      "vessel": "Astoria Borealis",
+      "attire": "Cozy Cashmere & Nordic Evening Wear",
+      "lantern_hour": "Panoramic Nordic Thermal Suite Night (21:00) — Unwind in warm cedar-lined hydrotherapy pools behind floor-to-ceiling glass windows framing glowing blue icebergs and the Aurora Borealis.",
+      "tasting_notes": "Do not miss the warm braided cardamom buns and wild cloudberry jam tarts served in the observation lounge after our fjord excursions!",
+      "promenade": "Evelyn and Margaret have claimed the front-row deck telescopes for tonight's Midnight Aurora Watch—hot chocolate with whipped cream is on us!",
+      "navigators_observations": "Arthur thoroughly briefed the lounge on ice-strengthened hull engineering; Leonard spotted a pod of narwhals off the bow before Arthur finished his first sentence.",
+      "weather": "Crisp polar air, 4°C, mirror-calm fjord waters, and high geomagnetic activity for Northern Lights."
+    },
+    "coral": {
+      "title": "The Coral Sea Gazette: Tides of the Conservatory",
+      "vessel": "The Astoria",
+      "attire": "Tropical Linen & Resort Wear",
+      "lantern_hour": "Lagoon Conservatory & Star-Deck (21:30) — Guided stargazing and botanical pressing showcase with chilled hibiscus-ginger punch.",
+      "tasting_notes": "Taste the chocolate-and-coconut Lamingtons from our Congwong Beach picnic in Sydney, fresh coconut macaroons at sea, and vanilla bean custard in Tahiti!",
+      "promenade": "Evelyn and Margaret are comparing clues from today's Astoria Gazette Mystery Column in the Palm Court at 15:00!",
+      "navigators_observations": "Henry explained how traditional Pacific navigators read ocean swells and island clouds; Leonard spotted flying fish off the bow first.",
+      "weather": "Warm Pacific trade winds, 27°C, turquoise lagoons, and clear starlit nights."
+    },
+    "emerald": {
+      "title": "The Emerald Gazette: Knots of the North",
+      "vessel": "The Astoria",
+      "attire": "Highland Tartan & Smart Casual",
+      "lantern_hour": "Observatory & Ceilidh Tea (21:00) — Warm heather-honey scones, fiddle melodies, and telescope viewing from the upper teak deck.",
+      "tasting_notes": "Do not miss the warm Dutch stroopwafels in Amsterdam, crisp Belgian waffles in Bruges, Irish soda bread, and freshly baked Highland shortbread!",
+      "promenade": "Arthur and Leonard are hosting a North Channel Deck Shuffleboard tournament at 11:00—beginners very welcome!",
+      "navigators_observations": "Henry demonstrated how 19th-century mariners encoded coastal bearings into rope knots; Leonard spotted three puffins off the bow first.",
+      "weather": "Crisp northern sunshine, 16°C, refreshing sea breeze, and clear starry skies over the Hebrides."
+    },
+    "cobalt": {
+      "title": "The Cobalt Gazette: Polar Tidal Moves",
+      "vessel": "Astoria Borealis",
+      "attire": "Expedition Fleece & Smart Casual",
+      "lantern_hour": "Glass Observatory Chess & Glacier Lounge (20:30) — Panoramic polar viewing beside the open-board chess match with warm spiced mulled cider.",
+      "tasting_notes": "Taste our winter-over spiced poached pears, citrus-marinated fruits, and honey-herb roasts inspired by Scott Base and South Georgia!",
+      "promenade": "Arthur and Leonard are tracking the mystery chess match in the lounge while Evelyn and Margaret keep watch for wandering albatrosses!",
+      "navigators_observations": "Henry explained how ocean drifter buoys map deep polar currents; Leonard spotted a Gentoo penguin colony first.",
+      "weather": "Crisp polar sunshine, 1°C, calm glassy fjords, and dramatic alpenglow over snowy peaks."
+    },
+    "amber": {
+      "title": "The Amber Gazette: The Golden Silk Trade Chart",
+      "vessel": "The Astoria",
+      "attire": "Nordic Knitwear & Smart Casual",
+      "lantern_hour": "Midnight Sun & Archipelago Lantern Tea (21:00) — Warm cloudberry waffles and spiced cider overlooking the pine-clad skerries.",
+      "tasting_notes": "Enjoy warm Norwegian waffles with cloudberry jam in Stavanger, Danish cardamom pastries in Copenhagen, and Swedish saffron buns in Stockholm!",
+      "promenade": "Arthur and Leonard are hosting a Baltic Deck Shuffleboard match at 15:00 as we sail toward the Swedish Archipelago!",
+      "navigators_observations": "Henry pointed out where the North Sea and Baltic Sea currents collide at Skagen; Leonard spotted a white-tailed sea eagle first.",
+      "weather": "Crisp Nordic sunshine, 17°C, mirror-calm fjords, and long golden Baltic evenings."
+    },
+    "gold": {
+      "title": "The Gold Gazette",
+      "vessel": "The Astoria & Astoria Gold",
+      "attire": "Desert Linen & Evening Gold",
+      "lantern_hour": "Invitation-Only Terrace High Tea at the Old Cataract overlooking Elephantine Island.",
+      "tasting_notes": "Warm cardamom-and-fig mille-feuille paired with rosewater pistachio tarts.",
+      "promenade": "Evelyn and Margaret are hosting Nile felucca watercolour sketching on the sun deck.",
+      "navigators_observations": "Arthur and Leonard are comparing 1898 Admiralty soundings with Nile nilometer readings.",
+      "weather": "Clear desert skies, 26°C, gentle northerly Nile trade breeze."
+    },
+    "solis": {
+      "title": "The Solis Gazette: Stars Over the Confluence",
+      "vessel": "The Astoria & Astoria Amazonia",
+      "attire": "Tropical Resort Linen",
+      "lantern_hour": "Equatorial Constellation Stargazing with brass deck telescopes on the upper sun deck.",
+      "tasting_notes": "Freshly baked pão de queijo with chilled passionfruit-ginger punch and Andean muña mint tea.",
+      "promenade": "Margaret and Evelyn are sharing tropical star myths in the Palm Court Lounge.",
+      "navigators_observations": "Arthur and Leonard are plotting equatorial noon shadow angles from the Caribbean islands up to Machu Picchu.",
+      "weather": "Warm tropical sunshine, 29°C, light Caribbean and river trade winds."
+    }
+  },
+  "menus": {
+    "dining": {
+      "title": "The Grand Saloon — Dining & High Tea Menu",
+      "subtitle": "Served on Brushed Gold-Ware & Fine Limoges Porcelain • Curated with Guest Advisor Edward",
+      "sections": [
+        {
+          "heading": "Morning & Veranda Breakfast",
+          "items": [
+            "Warm Cardamom & Orange-Blossom Brioche with Cultured Butter & Wildflower Honey",
+            "Poached Eggs Astoria over Herbed Potato Rösti & Smoked Coastal Trout",
+            "Freshly Pressed Ruby Grapefruit, Hibiscus-Mint Infusion & Single-Origin Espresso"
+          ]
+        },
+        {
+          "heading": "Afternoon Palm Court High Tea (15:30 – 17:00)",
+          "items": [
+            "Tiered Brushed Gold Stand of Warm Clotted-Cream Scones & Wild Cloudberry Preserve",
+            "Miniature Pistachio-Rosewater Tarts, Saffron Macarons & Gold-Leaf Honey Mille-Feuille",
+            "Smoked Salmon & Cucumber Ribbon Sandwiches with Loose-Leaf Darjeeling or Moroccan Mint Tea"
+          ]
+        },
+        {
+          "heading": "Evening Candlelit Supper",
+          "items": [
+            "Pan-Seared Mediterranean Sea Bass with Lemon-Thyme Emulsion & Roasted Fennel",
+            "Slow-Braised Herb Rack of Lamb with Saffron Jus & Charred Aubergine",
+            "Dark Single-Origin Cacao Tart with Gold Leaf & Candied Seville Orange"
+          ]
+        }
+      ]
+    },
+    "spa": {
+      "title": "The Astoria Thermal Spa — Wellness & Sanctuary Menu",
+      "subtitle": "Panoramic Floor-to-Ceiling Ocean & Aurora Views • Decks 9 & 10 Forward",
+      "sections": [
+        {
+          "heading": "Thermal Suite & Hydrotherapy Experiences",
+          "items": [
+            "Panoramic Aurora & Ocean Hydrotherapy Pool (38°C) with Cedarwood Loungers",
+            "Eucalyptus & Sea-Salt Steam Grotto followed by Arctic Mist Rainfall Shower",
+            "Sunset Private Vitality Cabana with Chilled Cucumber-Mint Water & Warm Herbal Compresses"
+          ]
+        },
+        {
+          "heading": "Signature Botanical & Marine Treatments",
+          "items": [
+            "Mediterranean Olive-Stone & Sea-Salt Exfoliation Ritual (60 Mins)",
+            "Warm Alabaster & Neroli Blossom Aromatherapy Massage (75 Mins)",
+            "Nordic Cloudberry & Marine Collagen Radiance Facial (60 Mins)"
+          ]
+        },
+        {
+          "heading": "Anytime Suite Room Service",
+          "items": [
+            "Private Balcony High Tea — Complimentary 24-hour steward delivery to your stateroom veranda",
+            "Evening Lavender Pillow Mist & Chamomile-Honey Tea Service"
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,287 @@
+{
+  "memory_claire": {
+    "id": "memory_claire",
+    "title": "Claire Alvarez \u2014 Opening Day at Estanter\u00eda de Mar",
+    "pages": [
+      "Long before she ever leaned over the mahogany bow rail of The Astoria, Claire Alvarez learned to read the world through cedar shavings, linen thread, and nineteenth-century sea charts in her grandfather Mateo's tiny bookbindery in Madrid. On rainy Sunday afternoons, Mateo would unroll fragile Mediterranean coastal maps across his workbench and hand twelve-year-old Claire a pair of brass dividers\u2014insisting that every coastline was really a collection of human friendships waiting to happen.",
+      "In the autumn of 2006, at thirty-two years old, Claire pooled every peseta she had saved\u2014alongside three wooden crates of her grandfather's favourite travelogues\u2014to lease a sun-dappled corner shop just off Barcelona's Pla\u00e7a Reial. Halfway through varnishing the cedar bookshelves, she accidentally glued her favourite wool cardigan cuff to the counter, laughed until her sides ached, and decided right then that a proper bookshop needed a teapot before it needed a cash register.",
+      "When the gilded lettering\u2014Estanter\u00eda de Mar\u2014finally gleamed across the front window and late-afternoon Mediterranean light spilled over rows of atlases and histories, Claire stepped back with a cup of warm caf\u00e9 con leche and a quiet, proud smile. For twenty years she would safeguard the world's stories from behind that counter, never guessing that one sunny morning a whirlwind archaeologist named Meera would burst through the door and sweep her straight out onto the open sea."
+    ],
+    "bg": "public/library/memories/claire/memory-claire-bg.webp",
+    "objects": [
+      {
+        "id": "mem_clr_0",
+        "name": "Grandfather's Dividers",
+        "img": "public/library/memories/claire/memory-claire-000.webp",
+        "x": 455,
+        "y": 395,
+        "w": 48,
+        "h": 44
+      },
+      {
+        "id": "mem_clr_1",
+        "name": "Madrid Bookbindery Stamp",
+        "img": "public/library/memories/claire/memory-claire-001.webp",
+        "x": 625,
+        "y": 410,
+        "w": 44,
+        "h": 48
+      },
+      {
+        "id": "mem_clr_2",
+        "name": "Rolled Sea Chart",
+        "img": "public/library/memories/claire/memory-claire-002.webp",
+        "x": 335,
+        "y": 385,
+        "w": 68,
+        "h": 44
+      },
+      {
+        "id": "mem_clr_3",
+        "name": "Caf\u00e9 con Leche Cup",
+        "img": "public/library/memories/claire/memory-claire-003.webp",
+        "x": 545,
+        "y": 405,
+        "w": 42,
+        "h": 46
+      },
+      {
+        "id": "mem_clr_4",
+        "name": "Brass Shop Bell",
+        "img": "public/library/memories/claire/memory-claire-004.webp",
+        "x": 765,
+        "y": 295,
+        "w": 42,
+        "h": 48
+      }
+    ]
+  },
+  "memory_meera": {
+    "id": "memory_meera",
+    "title": "Meera Fernandez \u2014 Chai & Pottery Shards in Old Goa",
+    "pages": [
+      "Growing up along the palm-lined riverbanks of Goa, Meera Fernandez was the child who routinely returned from family walks with her pockets bulging with sea-smoothed pottery shards, driftwood, and enough unanswered questions to exhaust three schoolteachers before lunch. While her university classmates dreamed of excavating royal tombs, twenty-seven-year-old Meera volunteered for a modest harbour survey along the Mandovi River in Old Goa\u2014convinced that old spice warehouses held the liveliest stories.",
+      "During a warm monsoon morning in 2001, sitting on an upturned crate beneath a sprawling banyan tree in her earth-dusted denim overalls, Meera brushed red laterite soil from a blue-and-white Ming porcelain shard resting right beside a sixteenth-century Portuguese spice-ship tally. Holding both fragments up to the green canopy light, she burst out laughing: an Asian potter, a Goan dockworker, and an Iberian navigator had all shared the exact same harbour.",
+      "Over a steaming brass tumbler of masala chai and warm bebinca cake, Meera opened a fresh brown notebook and wrote on page one: 'Look for the everyday things travellers carried\u2014they always tell the truth.' Twenty-five years later, with that same boundless energy and an overstuffed notebook tucked into her overalls, she would chase living history across every ocean aboard The Astoria."
+    ],
+    "bg": "public/library/memories/meera/memory-meera-bg.webp",
+    "objects": [
+      {
+        "id": "mem_mer_0",
+        "name": "Porcelain Trade Shard",
+        "img": "public/library/memories/meera/memory-meera-000.webp",
+        "x": 510,
+        "y": 405,
+        "w": 52,
+        "h": 44
+      },
+      {
+        "id": "mem_mer_1",
+        "name": "First Field Notebook",
+        "img": "public/library/memories/meera/memory-meera-001.webp",
+        "x": 415,
+        "y": 410,
+        "w": 56,
+        "h": 42
+      },
+      {
+        "id": "mem_mer_2",
+        "name": "Archaeology Trowel",
+        "img": "public/library/memories/meera/memory-meera-002.webp",
+        "x": 635,
+        "y": 395,
+        "w": 58,
+        "h": 36
+      },
+      {
+        "id": "mem_mer_3",
+        "name": "Brass Magnifying Lens",
+        "img": "public/library/memories/meera/memory-meera-003.webp",
+        "x": 745,
+        "y": 385,
+        "w": 48,
+        "h": 40
+      },
+      {
+        "id": "mem_mer_4",
+        "name": "Masala Chai Tumbler",
+        "img": "public/library/memories/meera/memory-meera-004.webp",
+        "x": 315,
+        "y": 400,
+        "w": 40,
+        "h": 48
+      }
+    ]
+  },
+  "memory_herbert": {
+    "id": "memory_herbert",
+    "title": "Herbert Ashcombe \u2014 The Aegean Charter in the Cyclades",
+    "pages": [
+      "In the bright summer of 1988, a thirty-eight-year-old Herbert Ashcombe was already affectionately known among his Oxford colleagues for two things: an encyclopaedic recall of obscure maritime treaties and an inability to leave a crooked compass binnacle or a misdated sea chart uncorrected. That July, he chartered a classic wooden sailing sloop through the sun-drenched Greek Cyclades to trace nineteenth-century Admiralty soundings across the Aegean.",
+      "Anchored off a glittering whitewashed island bay under a crisp canvas sun-awning, Herbert was comparing two 1840s Admiralty logbooks over a pot of afternoon Earl Grey when he noticed a suspiciously plump marbled endpaper inside an uncatalogued hydrographic folio. Sliding a gold letter-opener gently beneath the binding, he drew out a folded cream letter sealed with a compass-and-star crest\u2014reading: 'For the observant soul who noticed the missing anchorage. Welcome to the Astoria Club; may your curiosity always earn you the best table on deck.'",
+      "Herbert simply adjusted his spectacles, poured another warm cup of tea as the Aegean breeze filled the sails, and smiled as though he had been expecting the invitation all along. Decades later, watching Claire and Meera piece together clues on the sun-drenched decks of The Astoria, Herbert knew the Club's spirit of friendship and wonder was in the finest possible hands."
+    ],
+    "bg": "public/library/memories/herbert/memory-herbert-bg.webp",
+    "objects": [
+      {
+        "id": "mem_hbt_0",
+        "name": "Society Club Letter",
+        "img": "public/library/memories/herbert/memory-herbert-000.webp",
+        "x": 510,
+        "y": 395,
+        "w": 62,
+        "h": 44
+      },
+      {
+        "id": "mem_hbt_1",
+        "name": "Brass Deck Lantern",
+        "img": "public/library/memories/herbert/memory-herbert-001.webp",
+        "x": 645,
+        "y": 325,
+        "w": 46,
+        "h": 56
+      },
+      {
+        "id": "mem_hbt_2",
+        "name": "Admiralty Logbook",
+        "img": "public/library/memories/herbert/memory-herbert-002.webp",
+        "x": 415,
+        "y": 405,
+        "w": 58,
+        "h": 44
+      },
+      {
+        "id": "mem_hbt_3",
+        "name": "Gold Pocket Watch",
+        "img": "public/library/memories/herbert/memory-herbert-003.webp",
+        "x": 585,
+        "y": 415,
+        "w": 42,
+        "h": 46
+      },
+      {
+        "id": "mem_hbt_4",
+        "name": "Earl Grey Teacup",
+        "img": "public/library/memories/herbert/memory-herbert-004.webp",
+        "x": 745,
+        "y": 400,
+        "w": 46,
+        "h": 40
+      }
+    ]
+  },
+  "memory_parkers": {
+    "id": "memory_parkers",
+    "title": "The Parker Quartet \u2014 The Maiden Voyage Pact",
+    "pages": [
+      "On their very first ocean voyage together, sisters Evelyn and Margaret Parker\u2014accompanied by their devoted husbands, Arthur and Leonard\u2014made a solemn pact on the promenade deck: they would try every shipboard activity at least once, sample every regional pastry twice, and treat every sea day like a grand celebration.",
+      "By day three, Evelyn's theatrical flair and Margaret's encyclopaedic memory (paired with a suspiciously roomy resort tote bag capable of smuggling extra lemon scones back to their deck loungers) had made them the undisputed stars of the Palm Court Lounge. Meanwhile, retired engineer Arthur delighted in explaining the physics of ocean swells and ship stabilizers in exhaustive detail\u2014while Leonard listened with a warm, patient smile before quietly finding the quickest shortcut to the sun deck.",
+      "When fate placed Evelyn, Margaret, Arthur, and Leonard at the neighbouring table to Claire, Meera, and Herbert aboard The Astoria, they became the heart and laughter of every voyage\u2014proving that the finest luxury on any ship is travelling with friends who turn every mile into a story."
+    ],
+    "bg": "public/library/memories/parkers/memory-parkers-bg.webp",
+    "objects": [
+      {
+        "id": "mem_prk_0",
+        "name": "Championship Ribbon",
+        "img": "public/library/memories/parkers/memory-parkers-000.webp",
+        "x": 510,
+        "y": 395,
+        "w": 48,
+        "h": 54
+      },
+      {
+        "id": "mem_prk_1",
+        "name": "Margaret's Resort Tote",
+        "img": "public/library/memories/parkers/memory-parkers-001.webp",
+        "x": 385,
+        "y": 395,
+        "w": 60,
+        "h": 52
+      },
+      {
+        "id": "mem_prk_2",
+        "name": "Arthur's Deck Compass",
+        "img": "public/library/memories/parkers/memory-parkers-002.webp",
+        "x": 625,
+        "y": 405,
+        "w": 48,
+        "h": 48
+      },
+      {
+        "id": "mem_prk_3",
+        "name": "Leonard's Sun Hat",
+        "img": "public/library/memories/parkers/memory-parkers-003.webp",
+        "x": 745,
+        "y": 390,
+        "w": 64,
+        "h": 42
+      },
+      {
+        "id": "mem_prk_4",
+        "name": "Signed Gala Menu",
+        "img": "public/library/memories/parkers/memory-parkers-004.webp",
+        "x": 445,
+        "y": 415,
+        "w": 54,
+        "h": 40
+      }
+    ]
+  },
+  "memory_henry_edward": {
+    "id": "memory_henry_edward",
+    "title": "Dr Henry Bakker & Edward Gallagher \u2014 Astrolabes & Almond Tarts",
+    "pages": [
+      "Henry Bakker and Edward Gallagher met at a sunlit maritime exhibition in Amsterdam where an eighteenth-century brass astrolabe had been mounted upside down on its velvet pedestal. Retired Dutch hydrographer Dr Henry Bakker stood quietly tilting his head at a forty-five-degree angle until Scottish museum curator Edward Gallagher walked over with two cups of coffee, a brass screwdriver, and a knowing grin: 'I was waiting to see who would notice first.'",
+      "Within ten minutes they had righted the astrolabe and discovered a shared passion for the finer pleasures of travel: Henry could pinpoint any historic anchorage on a coastline from memory, while Edward collected regional recipes, historic pastry traditions, and coastal watercolour sketches in every port they visited\u2014insisting that a civilisation's true history is best understood through its charts and its bakeries.",
+      "Whenever Henry and Edward boarded The Astoria, they brought effortless generosity and warm good humour\u2014whether hosting private terrace high teas overlooking the Nile or sharing Edward's hand-painted coastal postcards over afternoon pastries with Claire, Meera, and Herbert."
+    ],
+    "bg": "public/library/memories/henry-edward/memory-henry-edward-bg.webp",
+    "objects": [
+      {
+        "id": "mem_cld_0",
+        "name": "Antique Astrolabe",
+        "img": "public/library/memories/henry-edward/memory-henry-edward-000.webp",
+        "x": 385,
+        "y": 385,
+        "w": 54,
+        "h": 56
+      },
+      {
+        "id": "mem_cld_1",
+        "name": "Edward's Recipe Book",
+        "img": "public/library/memories/henry-edward/memory-henry-edward-001.webp",
+        "x": 510,
+        "y": 400,
+        "w": 60,
+        "h": 44
+      },
+      {
+        "id": "mem_cld_2",
+        "name": "Coastal Watercolour",
+        "img": "public/library/memories/henry-edward/memory-henry-edward-002.webp",
+        "x": 635,
+        "y": 395,
+        "w": 62,
+        "h": 46
+      },
+      {
+        "id": "mem_cld_3",
+        "name": "Gold Tea Service",
+        "img": "public/library/memories/henry-edward/memory-henry-edward-003.webp",
+        "x": 745,
+        "y": 395,
+        "w": 62,
+        "h": 48
+      },
+      {
+        "id": "mem_cld_4",
+        "name": "Almond Pastry Plate",
+        "img": "public/library/memories/henry-edward/memory-henry-edward-004.webp",
+        "x": 445,
+        "y": 415,
+        "w": 54,
+        "h": 38
+      }
+    ]
+  }
+}

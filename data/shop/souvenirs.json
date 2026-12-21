@@ -1,0 +1,3272 @@
+{
+  "astoria": [
+    {
+      "id": "ast_duck_00",
+      "name": "Astoria Bellhop Duck",
+      "price": 450,
+      "type": "points",
+      "image": "public/shop/general/astoria/astoria-duck-000.webp"
+    },
+    {
+      "id": "ast_sou_00",
+      "name": "Astoria Liner Model",
+      "price": 450,
+      "type": "points",
+      "image": "public/shop/general/astoria/astoria-souvenir-000.webp"
+    },
+    {
+      "id": "ast_sou_21",
+      "name": "Marzipan Fruits",
+      "price": 320,
+      "type": "points",
+      "image": "public/shop/general/astoria/astoria-souvenir-021.webp"
+    },
+    {
+      "id": "ast_sou_03",
+      "name": "Boutique Signet Ring",
+      "price": 300,
+      "type": "points",
+      "image": "public/shop/general/astoria/astoria-souvenir-003.webp"
+    },
+    {
+      "id": "ast_sou_18",
+      "name": "Astoria Box of Chocolates",
+      "price": 380,
+      "type": "points",
+      "image": "public/shop/general/astoria/astoria-souvenir-018.webp"
+    },
+    {
+      "id": "ast_duck_01",
+      "name": "Starlight Lounge Duck",
+      "price": 550,
+      "type": "points",
+      "image": "public/shop/general/astoria/astoria-duck-001.webp"
+    },
+    {
+      "id": "ast_sou_07",
+      "name": "Luxury Passport Case",
+      "price": 420,
+      "type": "points",
+      "image": "public/shop/general/astoria/astoria-souvenir-007.webp"
+    },
+    {
+      "id": "ast_sou_02",
+      "name": "Astoria Cap Badge",
+      "price": 200,
+      "type": "points",
+      "image": "public/shop/general/astoria/astoria-souvenir-002.webp"
+    },
+    {
+      "id": "ast_sou_20",
+      "name": "French Pastries",
+      "price": 280,
+      "type": "points",
+      "image": "public/shop/general/astoria/astoria-souvenir-020.webp"
+    },
+    {
+      "id": "ast_sou_09",
+      "name": "Boutique Silk Scarf",
+      "price": 520,
+      "type": "points",
+      "image": "public/shop/general/astoria/astoria-souvenir-009.webp"
+    },
+    {
+      "id": "ast_duck_02",
+      "name": "Astoria Library Duck",
+      "price": 500,
+      "type": "points",
+      "image": "public/shop/general/astoria/astoria-duck-002.webp"
+    },
+    {
+      "id": "ast_sou_06",
+      "name": "Liner Crest Emblem",
+      "price": 300,
+      "type": "points",
+      "image": "public/shop/general/astoria/astoria-souvenir-006.webp"
+    },
+    {
+      "id": "ast_sou_19",
+      "name": "Nougat",
+      "price": 260,
+      "type": "points",
+      "image": "public/shop/general/astoria/astoria-souvenir-019.webp"
+    },
+    {
+      "id": "ast_sou_01",
+      "name": "Boutique Ticket Voucher",
+      "price": 340,
+      "type": "points",
+      "image": "public/shop/general/astoria/astoria-souvenir-001.webp"
+    },
+    {
+      "id": "ast_sou_12",
+      "name": "Golden Sextant Coin",
+      "price": 350,
+      "type": "points",
+      "image": "public/shop/general/astoria/astoria-souvenir-012.webp"
+    },
+    {
+      "id": "ast_sou_15",
+      "name": "Astoria Pocket Watch",
+      "price": 650,
+      "type": "points",
+      "image": "public/shop/general/astoria/astoria-souvenir-015.webp"
+    },
+    {
+      "id": "ast_sou_04",
+      "name": "Vintage Anchor Pin",
+      "price": 180,
+      "type": "points",
+      "image": "public/shop/general/astoria/astoria-souvenir-004.webp"
+    },
+    {
+      "id": "ast_sou_11",
+      "name": "Liner Playing Cards",
+      "price": 220,
+      "type": "points",
+      "image": "public/shop/general/astoria/astoria-souvenir-011.webp"
+    },
+    {
+      "id": "ast_sou_08",
+      "name": "Astoria Brass Key",
+      "price": 250,
+      "type": "points",
+      "image": "public/shop/general/astoria/astoria-souvenir-008.webp"
+    },
+    {
+      "id": "ast_sou_13",
+      "name": "Premium Lounge Pass",
+      "price": 480,
+      "type": "points",
+      "image": "public/shop/general/astoria/astoria-souvenir-013.webp"
+    },
+    {
+      "id": "ast_sou_10",
+      "name": "Anchor Desk Weight",
+      "price": 400,
+      "type": "points",
+      "image": "public/shop/general/astoria/astoria-souvenir-010.webp"
+    },
+    {
+      "id": "ast_sou_17",
+      "name": "Boutique Velvet Box",
+      "price": 360,
+      "type": "points",
+      "image": "public/shop/general/astoria/astoria-souvenir-017.webp"
+    },
+    {
+      "id": "ast_sou_14",
+      "name": "Silver Vessel Charm",
+      "price": 150,
+      "type": "points",
+      "image": "public/shop/general/astoria/astoria-souvenir-014.webp"
+    },
+    {
+      "id": "ast_sou_05",
+      "name": "Premium Deck Voucher",
+      "price": 440,
+      "type": "points",
+      "image": "public/shop/general/astoria/astoria-souvenir-005.webp"
+    },
+    {
+      "id": "ast_sou_16",
+      "name": "Navigator Star Medal",
+      "price": 500,
+      "type": "points",
+      "image": "public/shop/general/astoria/astoria-souvenir-016.webp"
+    }
+  ],
+  "estanteria": [
+    {
+      "id": "est_sou_02",
+      "name": "Brass Bookmark",
+      "price": 120,
+      "type": "points",
+      "image": "public/shop/general/estanteria/estanteria-souvenir-002.webp"
+    },
+    {
+      "id": "est_sou_01",
+      "name": "Rare Itinerary Scroll",
+      "price": 380,
+      "type": "points",
+      "image": "public/shop/general/estanteria/estanteria-souvenir-001.webp"
+    },
+    {
+      "id": "est_duck_01",
+      "name": "Manuscript Keeper Duck",
+      "price": 500,
+      "type": "points",
+      "image": "public/shop/general/estanteria/estanteria-duck-001.webp"
+    },
+    {
+      "id": "est_duck_00",
+      "name": "Rare Cartographer Duck",
+      "price": 450,
+      "type": "points",
+      "image": "public/shop/general/estanteria/estanteria-duck-000.webp"
+    },
+    {
+      "id": "est_sou_00",
+      "name": "Leather Ledger Log",
+      "price": 300,
+      "type": "points",
+      "image": "public/shop/general/estanteria/estanteria-souvenir-000.webp"
+    },
+    {
+      "id": "est_sou_03",
+      "name": "Premium Script Ink",
+      "price": 260,
+      "type": "points",
+      "image": "public/shop/general/estanteria/estanteria-souvenir-003.webp"
+    },
+    {
+      "id": "est_sou_04",
+      "name": "Antique Map Weight",
+      "price": 280,
+      "type": "points",
+      "image": "public/shop/general/estanteria/estanteria-souvenir-004.webp"
+    },
+    {
+      "id": "est_duck_02",
+      "name": "Celestial Globe Duck",
+      "price": 550,
+      "type": "points",
+      "image": "public/shop/general/estanteria/estanteria-duck-002.webp"
+    }
+  ],
+  "barcelona": [
+    {
+      "id": "bar_sou_01",
+      "name": "Ramblas Lace Fan",
+      "price": 260,
+      "type": "points",
+      "image": "public/shop/blue/souvenirs/barcelona-souvenir-001.webp"
+    },
+    {
+      "id": "bar_duck_02",
+      "name": "Barcelona Marina Duck",
+      "price": 500,
+      "type": "points",
+      "image": "public/shop/blue/souvenirs/barcelona-duck-002.webp"
+    },
+    {
+      "id": "bar_sou_00",
+      "name": "Catalan Ceramic Tile",
+      "price": 200,
+      "type": "points",
+      "image": "public/shop/blue/souvenirs/barcelona-souvenir-000.webp"
+    },
+    {
+      "id": "bar_sou_04",
+      "name": "Gaudi Inspired Glass",
+      "price": 340,
+      "type": "points",
+      "image": "public/shop/blue/souvenirs/barcelona-souvenir-004.webp"
+    },
+    {
+      "id": "bar_sou_07",
+      "name": "Barcelona Coast Pin",
+      "price": 220,
+      "type": "points",
+      "image": "public/shop/blue/souvenirs/barcelona-souvenir-007.webp"
+    },
+    {
+      "id": "bar_duck_00",
+      "name": "Gaudi Mosaic Duck",
+      "price": 450,
+      "type": "points",
+      "image": "public/shop/blue/souvenirs/barcelona-duck-000.webp"
+    },
+    {
+      "id": "bar_duck_01",
+      "name": "Gothic Quarter Duck",
+      "price": 400,
+      "type": "points",
+      "image": "public/shop/blue/souvenirs/barcelona-duck-001.webp"
+    },
+    {
+      "id": "bar_sou_02",
+      "name": "Gothic Quarter Coin",
+      "price": 150,
+      "type": "points",
+      "image": "public/shop/blue/souvenirs/barcelona-souvenir-002.webp"
+    },
+    {
+      "id": "bar_sou_05",
+      "name": "Docks Vintage Token",
+      "price": 190,
+      "type": "points",
+      "image": "public/shop/blue/souvenirs/barcelona-souvenir-005.webp"
+    },
+    {
+      "id": "bar_sou_06",
+      "name": "Maritime Trade Medal",
+      "price": 400,
+      "type": "points",
+      "image": "public/shop/blue/souvenirs/barcelona-souvenir-006.webp"
+    },
+    {
+      "id": "bar_sou_03",
+      "name": "Barcelona Port Stamp",
+      "price": 170,
+      "type": "points",
+      "image": "public/shop/blue/souvenirs/barcelona-souvenir-003.webp"
+    }
+  ],
+  "palma": [
+    {
+      "id": "pal_duck_01",
+      "name": "Mallorca Yacht Duck",
+      "price": 450,
+      "type": "points",
+      "image": "public/shop/blue/souvenirs/palma-duck-001.webp"
+    },
+    {
+      "id": "pal_sou_02",
+      "name": "Bay Maritime Signet",
+      "price": 300,
+      "type": "points",
+      "image": "public/shop/blue/souvenirs/palma-souvenir-002.webp"
+    },
+    {
+      "id": "pal_sou_01",
+      "name": "Mallorca Carved Wood",
+      "price": 360,
+      "type": "points",
+      "image": "public/shop/blue/souvenirs/palma-souvenir-001.webp"
+    },
+    {
+      "id": "pal_sou_04",
+      "name": "Reef Coral Figurine",
+      "price": 420,
+      "type": "points",
+      "image": "public/shop/blue/souvenirs/palma-souvenir-004.webp"
+    },
+    {
+      "id": "pal_sou_00",
+      "name": "Balearic Cultured Pearl",
+      "price": 550,
+      "type": "points",
+      "image": "public/shop/blue/souvenirs/palma-souvenir-000.webp"
+    },
+    {
+      "id": "pal_duck_00",
+      "name": "La Seu Rose-Window Duck",
+      "price": 500,
+      "type": "points",
+      "image": "public/shop/blue/souvenirs/palma-duck-000.webp"
+    },
+    {
+      "id": "pal_sou_03",
+      "name": "Isle Harbour Voucher",
+      "price": 260,
+      "type": "points",
+      "image": "public/shop/blue/souvenirs/palma-souvenir-003.webp"
+    },
+    {
+      "id": "pal_duck_02",
+      "name": "Almond Blossom Duck",
+      "price": 400,
+      "type": "points",
+      "image": "public/shop/blue/souvenirs/palma-duck-002.webp"
+    },
+    {
+      "id": "pal_sou_05",
+      "name": "Palma Horizon Medal",
+      "price": 320,
+      "type": "points",
+      "image": "public/shop/blue/souvenirs/palma-souvenir-005.webp"
+    }
+  ],
+  "ajaccio": [
+    {
+      "id": "aja_sou_04",
+      "name": "Harbour Pilot Crest",
+      "price": 310,
+      "type": "points",
+      "image": "public/shop/blue/souvenirs/ajaccio-souvenir-004.webp"
+    },
+    {
+      "id": "aja_sou_01",
+      "name": "Ajaccio Imperial Pin",
+      "price": 280,
+      "type": "points",
+      "image": "public/shop/blue/souvenirs/ajaccio-souvenir-001.webp"
+    },
+    {
+      "id": "aja_duck_02",
+      "name": "Riviera Promenade Duck",
+      "price": 500,
+      "type": "points",
+      "image": "public/shop/blue/souvenirs/ajaccio-duck-002.webp"
+    },
+    {
+      "id": "aja_duck_00",
+      "name": "Corsican Sailor Duck",
+      "price": 400,
+      "type": "points",
+      "image": "public/shop/blue/souvenirs/ajaccio-duck-000.webp"
+    },
+    {
+      "id": "aja_sou_06",
+      "name": "Limestone Vault Key",
+      "price": 400,
+      "type": "points",
+      "image": "public/shop/blue/souvenirs/ajaccio-souvenir-006.webp"
+    },
+    {
+      "id": "aja_sou_03",
+      "name": "Corsican Coast Scroll",
+      "price": 260,
+      "type": "points",
+      "image": "public/shop/blue/souvenirs/ajaccio-souvenir-003.webp"
+    },
+    {
+      "id": "aja_sou_00",
+      "name": "Corsican Stone Seal",
+      "price": 260,
+      "type": "points",
+      "image": "public/shop/blue/souvenirs/ajaccio-souvenir-000.webp"
+    },
+    {
+      "id": "aja_sou_09",
+      "name": "Maritime Trade Permit",
+      "price": 380,
+      "type": "points",
+      "image": "public/shop/blue/souvenirs/ajaccio-souvenir-009.webp"
+    },
+    {
+      "id": "aja_duck_01",
+      "name": "Maquis Botanical Duck",
+      "price": 450,
+      "type": "points",
+      "image": "public/shop/blue/souvenirs/ajaccio-duck-001.webp"
+    },
+    {
+      "id": "aja_sou_02",
+      "name": "Citadel Brass Token",
+      "price": 180,
+      "type": "points",
+      "image": "public/shop/blue/souvenirs/ajaccio-souvenir-002.webp"
+    },
+    {
+      "id": "aja_sou_07",
+      "name": "Vintage Anchor Stamp",
+      "price": 190,
+      "type": "points",
+      "image": "public/shop/blue/souvenirs/ajaccio-souvenir-007.webp"
+    },
+    {
+      "id": "aja_sou_10",
+      "name": "Baleen Carved Relic",
+      "price": 480,
+      "type": "points",
+      "image": "public/shop/blue/souvenirs/ajaccio-souvenir-010.webp"
+    },
+    {
+      "id": "aja_sou_05",
+      "name": "Ajaccio Bay Medallion",
+      "price": 340,
+      "type": "points",
+      "image": "public/shop/blue/souvenirs/ajaccio-souvenir-005.webp"
+    },
+    {
+      "id": "aja_sou_08",
+      "name": "Corsican Sailor Charm",
+      "price": 220,
+      "type": "points",
+      "image": "public/shop/blue/souvenirs/ajaccio-souvenir-008.webp"
+    },
+    {
+      "id": "aja_sou_11",
+      "name": "Ajaccio Port Ledger",
+      "price": 420,
+      "type": "points",
+      "image": "public/shop/blue/souvenirs/ajaccio-souvenir-011.webp"
+    }
+  ],
+  "pisa": [
+    {
+      "id": "pis_sou_02",
+      "name": "Leaning Tower Medal",
+      "price": 240,
+      "type": "points",
+      "image": "public/shop/blue/souvenirs/pisa-souvenir-002.webp"
+    },
+    {
+      "id": "pis_duck_02",
+      "name": "Galileo Astronomer Duck",
+      "price": 550,
+      "type": "points",
+      "image": "public/shop/blue/souvenirs/pisa-duck-002.webp"
+    },
+    {
+      "id": "pis_sou_01",
+      "name": "Tuscan Alabaster Box",
+      "price": 440,
+      "type": "points",
+      "image": "public/shop/blue/souvenirs/pisa-souvenir-001.webp"
+    },
+    {
+      "id": "pis_sou_06",
+      "name": "Vintage Brass Caliper",
+      "price": 450,
+      "type": "points",
+      "image": "public/shop/blue/souvenirs/pisa-souvenir-006.webp"
+    },
+    {
+      "id": "pis_sou_05",
+      "name": "Pisa Harbour Voucher",
+      "price": 240,
+      "type": "points",
+      "image": "public/shop/blue/souvenirs/pisa-souvenir-005.webp"
+    },
+    {
+      "id": "pis_duck_00",
+      "name": "Pisa Colonnade Duck",
+      "price": 450,
+      "type": "points",
+      "image": "public/shop/blue/souvenirs/pisa-duck-000.webp"
+    },
+    {
+      "id": "pis_duck_01",
+      "name": "Tuscan Sommelier Duck",
+      "price": 500,
+      "type": "points",
+      "image": "public/shop/blue/souvenirs/pisa-duck-001.webp"
+    },
+    {
+      "id": "pis_sou_00",
+      "name": "Livorno Dock Compass",
+      "price": 380,
+      "type": "points",
+      "image": "public/shop/blue/souvenirs/pisa-souvenir-000.webp"
+    },
+    {
+      "id": "pis_sou_03",
+      "name": "Arno River Charter",
+      "price": 320,
+      "type": "points",
+      "image": "public/shop/blue/souvenirs/pisa-souvenir-003.webp"
+    },
+    {
+      "id": "pis_sou_10",
+      "name": "Pisan Marble Weight",
+      "price": 520,
+      "type": "points",
+      "image": "public/shop/blue/souvenirs/pisa-souvenir-010.webp"
+    },
+    {
+      "id": "pis_sou_07",
+      "name": "Tuscan Sailing Journal",
+      "price": 360,
+      "type": "points",
+      "image": "public/shop/blue/souvenirs/pisa-souvenir-007.webp"
+    },
+    {
+      "id": "pis_sou_04",
+      "name": "Maritime Republic Pin",
+      "price": 190,
+      "type": "points",
+      "image": "public/shop/blue/souvenirs/pisa-souvenir-004.webp"
+    },
+    {
+      "id": "pis_sou_09",
+      "name": "Livorno Docks Token",
+      "price": 180,
+      "type": "points",
+      "image": "public/shop/blue/souvenirs/pisa-souvenir-009.webp"
+    },
+    {
+      "id": "pis_sou_08",
+      "name": "Port Clearance Seal",
+      "price": 310,
+      "type": "points",
+      "image": "public/shop/blue/souvenirs/pisa-souvenir-008.webp"
+    },
+    {
+      "id": "pis_sou_11",
+      "name": "Coast Navigator Charm",
+      "price": 390,
+      "type": "points",
+      "image": "public/shop/blue/souvenirs/pisa-souvenir-011.webp"
+    },
+    {
+      "id": "pis_sou_12",
+      "name": "Leaning Tower Stamp",
+      "price": 150,
+      "type": "points",
+      "image": "public/shop/blue/souvenirs/pisa-souvenir-012.webp"
+    }
+  ],
+  "rome": [
+    {
+      "id": "rom_duck_01",
+      "name": "Trevi Fountain Duck",
+      "price": 550,
+      "type": "points",
+      "image": "public/shop/blue/souvenirs/rome-duck-001.webp"
+    },
+    {
+      "id": "rom_sou_02",
+      "name": "Civitavecchia Anchor",
+      "price": 350,
+      "type": "points",
+      "image": "public/shop/blue/souvenirs/rome-souvenir-002.webp"
+    },
+    {
+      "id": "rom_sou_01",
+      "name": "Imperial Laurel Pin",
+      "price": 460,
+      "type": "points",
+      "image": "public/shop/blue/souvenirs/rome-souvenir-001.webp"
+    },
+    {
+      "id": "rom_sou_06",
+      "name": "Tiber Navigation Scroll",
+      "price": 420,
+      "type": "points",
+      "image": "public/shop/blue/souvenirs/rome-souvenir-006.webp"
+    },
+    {
+      "id": "rom_sou_05",
+      "name": "Colosseum Relief Stamp",
+      "price": 320,
+      "type": "points",
+      "image": "public/shop/blue/souvenirs/rome-souvenir-005.webp"
+    },
+    {
+      "id": "rom_duck_00",
+      "name": "Colosseum Centurion Duck",
+      "price": 500,
+      "type": "points",
+      "image": "public/shop/blue/souvenirs/rome-duck-000.webp"
+    },
+    {
+      "id": "rom_duck_02",
+      "name": "Piazza Espresso Duck",
+      "price": 450,
+      "type": "points",
+      "image": "public/shop/blue/souvenirs/rome-duck-002.webp"
+    },
+    {
+      "id": "rom_sou_00",
+      "name": "Vatican Library Seal",
+      "price": 500,
+      "type": "points",
+      "image": "public/shop/blue/souvenirs/rome-souvenir-000.webp"
+    },
+    {
+      "id": "rom_sou_03",
+      "name": "Roman Port Pass Token",
+      "price": 280,
+      "type": "points",
+      "image": "public/shop/blue/souvenirs/rome-souvenir-003.webp"
+    },
+    {
+      "id": "rom_sou_10",
+      "name": "Aged Trajan Medallion",
+      "price": 600,
+      "type": "points",
+      "image": "public/shop/blue/souvenirs/rome-souvenir-010.webp"
+    },
+    {
+      "id": "rom_sou_09",
+      "name": "Premium Roman Voucher",
+      "price": 520,
+      "type": "points",
+      "image": "public/shop/blue/souvenirs/rome-souvenir-009.webp"
+    },
+    {
+      "id": "rom_sou_04",
+      "name": "Brass Aqueduct Ruler",
+      "price": 280,
+      "type": "points",
+      "image": "public/shop/blue/souvenirs/rome-souvenir-004.webp"
+    },
+    {
+      "id": "rom_sou_07",
+      "name": "Centurion Crest Charm",
+      "price": 250,
+      "type": "points",
+      "image": "public/shop/blue/souvenirs/rome-souvenir-007.webp"
+    },
+    {
+      "id": "rom_sou_08",
+      "name": "Civitavecchia Key",
+      "price": 460,
+      "type": "points",
+      "image": "public/shop/blue/souvenirs/rome-souvenir-008.webp"
+    },
+    {
+      "id": "rom_sou_11",
+      "name": "Port Authority Ledger",
+      "price": 440,
+      "type": "points",
+      "image": "public/shop/blue/souvenirs/rome-souvenir-011.webp"
+    },
+    {
+      "id": "rom_sou_12",
+      "name": "Roman Imperial Coin",
+      "price": 700,
+      "type": "points",
+      "image": "public/shop/blue/souvenirs/rome-souvenir-012.webp"
+    }
+  ],
+  "naples": [
+    {
+      "id": "nap_sou_02",
+      "name": "Bay Navigation Coin",
+      "price": 190,
+      "type": "points",
+      "image": "public/shop/blue/souvenirs/naples-souvenir-002.webp"
+    },
+    {
+      "id": "nap_sou_01",
+      "name": "Neapolitan Music Score",
+      "price": 280,
+      "type": "points",
+      "image": "public/shop/blue/souvenirs/naples-souvenir-001.webp"
+    },
+    {
+      "id": "nap_duck_01",
+      "name": "Vesuvius Explorer Duck",
+      "price": 500,
+      "type": "points",
+      "image": "public/shop/blue/souvenirs/naples-duck-001.webp"
+    },
+    {
+      "id": "nap_duck_00",
+      "name": "Sorrento Majolica Duck",
+      "price": 450,
+      "type": "points",
+      "image": "public/shop/blue/souvenirs/naples-duck-000.webp"
+    },
+    {
+      "id": "nap_sou_03",
+      "name": "Sorrento Inlaid Box",
+      "price": 420,
+      "type": "points",
+      "image": "public/shop/blue/souvenirs/naples-souvenir-003.webp"
+    },
+    {
+      "id": "nap_sou_00",
+      "name": "Vesuvius Lava Charm",
+      "price": 280,
+      "type": "points",
+      "image": "public/shop/blue/souvenirs/naples-souvenir-000.webp"
+    },
+    {
+      "id": "nap_sou_06",
+      "name": "Coral Trident Medal",
+      "price": 340,
+      "type": "points",
+      "image": "public/shop/blue/souvenirs/naples-souvenir-006.webp"
+    },
+    {
+      "id": "nap_sou_05",
+      "name": "Naples Harbour Voucher",
+      "price": 260,
+      "type": "points",
+      "image": "public/shop/blue/souvenirs/naples-souvenir-005.webp"
+    },
+    {
+      "id": "nap_duck_02",
+      "name": "Amalfi Coral Duck",
+      "price": 450,
+      "type": "points",
+      "image": "public/shop/blue/souvenirs/naples-duck-002.webp"
+    },
+    {
+      "id": "nap_sou_04",
+      "name": "Phlegraean Pumice Rock",
+      "price": 150,
+      "type": "points",
+      "image": "public/shop/blue/souvenirs/naples-souvenir-004.webp"
+    },
+    {
+      "id": "nap_sou_07",
+      "name": "Castel dell'Ovo Pin",
+      "price": 180,
+      "type": "points",
+      "image": "public/shop/blue/souvenirs/naples-souvenir-007.webp"
+    }
+  ],
+  "fincantieri": [
+    {
+      "id": "fin_sou_02",
+      "name": "Riveter Brass Token",
+      "price": 200,
+      "type": "points",
+      "image": "public/shop/blue/souvenirs/fincantieri-souvenir-002.webp"
+    },
+    {
+      "id": "fin_duck_02",
+      "name": "Master Shipbuilder Duck",
+      "price": 550,
+      "type": "points",
+      "image": "public/shop/blue/souvenirs/fincantieri-duck-002.webp"
+    },
+    {
+      "id": "fin_sou_01",
+      "name": "Basin Blueprints Blueprint",
+      "price": 520,
+      "type": "points",
+      "image": "public/shop/blue/souvenirs/fincantieri-souvenir-001.webp"
+    },
+    {
+      "id": "fin_sou_04",
+      "name": "Hull Steel Fragment Piece",
+      "price": 300,
+      "type": "points",
+      "image": "public/shop/blue/souvenirs/fincantieri-souvenir-004.webp"
+    },
+    {
+      "id": "fin_sou_05",
+      "name": "Basin Inspector Badge",
+      "price": 320,
+      "type": "points",
+      "image": "public/shop/blue/souvenirs/fincantieri-souvenir-005.webp"
+    },
+    {
+      "id": "fin_duck_00",
+      "name": "Naval Architect Duck",
+      "price": 500,
+      "type": "points",
+      "image": "public/shop/blue/souvenirs/fincantieri-duck-000.webp"
+    },
+    {
+      "id": "fin_duck_01",
+      "name": "Copper Shipyard Duck",
+      "price": 450,
+      "type": "points",
+      "image": "public/shop/blue/souvenirs/fincantieri-duck-001.webp"
+    },
+    {
+      "id": "fin_sou_00",
+      "name": "Shipyard Launch Coin",
+      "price": 450,
+      "type": "points",
+      "image": "public/shop/blue/souvenirs/fincantieri-souvenir-000.webp"
+    },
+    {
+      "id": "fin_sou_03",
+      "name": "Drydock Passing Stamp",
+      "price": 250,
+      "type": "points",
+      "image": "public/shop/blue/souvenirs/fincantieri-souvenir-003.webp"
+    },
+    {
+      "id": "fin_sou_06",
+      "name": "Premium Draft Compass",
+      "price": 380,
+      "type": "points",
+      "image": "public/shop/blue/souvenirs/fincantieri-souvenir-006.webp"
+    },
+    {
+      "id": "fin_sou_07",
+      "name": "Liner Architect Scale",
+      "price": 390,
+      "type": "points",
+      "image": "public/shop/blue/souvenirs/fincantieri-souvenir-007.webp"
+    }
+  ],
+  "venice": [
+    {
+      "id": "ven_duck_01",
+      "name": "Murano Glass Duck",
+      "price": 600,
+      "type": "points",
+      "image": "public/shop/blue/souvenirs/venice-duck-001.webp"
+    },
+    {
+      "id": "ven_sou_02",
+      "name": "Doge Palace Token",
+      "price": 350,
+      "type": "points",
+      "image": "public/shop/blue/souvenirs/venice-souvenir-002.webp"
+    },
+    {
+      "id": "ven_sou_01",
+      "name": "Venetian Velvet Mask",
+      "price": 520,
+      "type": "points",
+      "image": "public/shop/blue/souvenirs/venice-souvenir-001.webp"
+    },
+    {
+      "id": "ven_sou_06",
+      "name": "St Mark Lion Emblem",
+      "price": 480,
+      "type": "points",
+      "image": "public/shop/blue/souvenirs/venice-souvenir-006.webp"
+    },
+    {
+      "id": "ven_sou_05",
+      "name": "Gondolier Straw Ribbon",
+      "price": 260,
+      "type": "points",
+      "image": "public/shop/blue/souvenirs/venice-souvenir-005.webp"
+    },
+    {
+      "id": "ven_duck_00",
+      "name": "Venetian Gondolier Duck",
+      "price": 500,
+      "type": "points",
+      "image": "public/shop/blue/souvenirs/venice-duck-000.webp"
+    },
+    {
+      "id": "ven_duck_02",
+      "name": "Rialto Merchant Duck",
+      "price": 550,
+      "type": "points",
+      "image": "public/shop/blue/souvenirs/venice-duck-002.webp"
+    },
+    {
+      "id": "ven_sou_00",
+      "name": "Murano Glass Gondola",
+      "price": 600,
+      "type": "points",
+      "image": "public/shop/blue/souvenirs/venice-souvenir-000.webp"
+    },
+    {
+      "id": "ven_sou_03",
+      "name": "Canal Pilot Pass Permit",
+      "price": 360,
+      "type": "points",
+      "image": "public/shop/blue/souvenirs/venice-souvenir-003.webp"
+    },
+    {
+      "id": "ven_sou_08",
+      "name": "Historic Adriatic Chart",
+      "price": 550,
+      "type": "points",
+      "image": "public/shop/blue/souvenirs/venice-souvenir-008.webp"
+    },
+    {
+      "id": "ven_sou_07",
+      "name": "Rialto Bridge Postcard",
+      "price": 160,
+      "type": "points",
+      "image": "public/shop/blue/souvenirs/venice-souvenir-007.webp"
+    },
+    {
+      "id": "ven_sou_04",
+      "name": "Lagoon Brass Lantern Pin",
+      "price": 210,
+      "type": "points",
+      "image": "public/shop/blue/souvenirs/venice-souvenir-004.webp"
+    },
+    {
+      "id": "ven_sou_09",
+      "name": "Venetian Lace Border",
+      "price": 440,
+      "type": "points",
+      "image": "public/shop/blue/souvenirs/venice-souvenir-009.webp"
+    }
+  ],
+  "olympia": [
+    {
+      "id": "oly_sou_02",
+      "name": "Katakolo Harbour Stamp",
+      "price": 120,
+      "type": "points",
+      "image": "public/shop/blue/souvenirs/olympia-souvenir-002.webp"
+    },
+    {
+      "id": "oly_sou_01",
+      "name": "Classic Terracotta Jar",
+      "price": 420,
+      "type": "points",
+      "image": "public/shop/blue/souvenirs/olympia-souvenir-001.webp"
+    },
+    {
+      "id": "oly_duck_00",
+      "name": "Olympic Champion Duck",
+      "price": 500,
+      "type": "points",
+      "image": "public/shop/blue/souvenirs/olympia-duck-000.webp"
+    },
+    {
+      "id": "oly_duck_01",
+      "name": "Greek Amphora Duck",
+      "price": 450,
+      "type": "points",
+      "image": "public/shop/blue/souvenirs/olympia-duck-001.webp"
+    },
+    {
+      "id": "oly_sou_06",
+      "name": "Ancient Altis Coin",
+      "price": 320,
+      "type": "points",
+      "image": "public/shop/blue/souvenirs/olympia-souvenir-006.webp"
+    },
+    {
+      "id": "oly_sou_03",
+      "name": "Olympic Stadium Entry",
+      "price": 220,
+      "type": "points",
+      "image": "public/shop/blue/souvenirs/olympia-souvenir-003.webp"
+    },
+    {
+      "id": "oly_sou_00",
+      "name": "Olive Wreath Trophy",
+      "price": 400,
+      "type": "points",
+      "image": "public/shop/blue/souvenirs/olympia-souvenir-000.webp"
+    },
+    {
+      "id": "oly_sou_09",
+      "name": "Katakolo Brass Sextant",
+      "price": 380,
+      "type": "points",
+      "image": "public/shop/blue/souvenirs/olympia-souvenir-009.webp"
+    },
+    {
+      "id": "oly_duck_02",
+      "name": "Oracle Storyteller Duck",
+      "price": 500,
+      "type": "points",
+      "image": "public/shop/blue/souvenirs/olympia-duck-002.webp"
+    },
+    {
+      "id": "oly_sou_04",
+      "name": "Bronze Discus Figurine",
+      "price": 460,
+      "type": "points",
+      "image": "public/shop/blue/souvenirs/olympia-souvenir-004.webp"
+    },
+    {
+      "id": "oly_sou_05",
+      "name": "Greek Column Scale Model",
+      "price": 340,
+      "type": "points",
+      "image": "public/shop/blue/souvenirs/olympia-souvenir-005.webp"
+    },
+    {
+      "id": "oly_sou_12",
+      "name": "Laurel Leaf Signet",
+      "price": 350,
+      "type": "points",
+      "image": "public/shop/blue/souvenirs/olympia-souvenir-012.webp"
+    },
+    {
+      "id": "oly_sou_07",
+      "name": "Peloponnese Map Scroll",
+      "price": 300,
+      "type": "points",
+      "image": "public/shop/blue/souvenirs/olympia-souvenir-007.webp"
+    },
+    {
+      "id": "oly_sou_08",
+      "name": "Zeus Sanctuary Key",
+      "price": 500,
+      "type": "points",
+      "image": "public/shop/blue/souvenirs/olympia-souvenir-008.webp"
+    },
+    {
+      "id": "oly_sou_11",
+      "name": "Sacred Flame Torch",
+      "price": 540,
+      "type": "points",
+      "image": "public/shop/blue/souvenirs/olympia-souvenir-011.webp"
+    },
+    {
+      "id": "oly_sou_10",
+      "name": "Hellenic Shield Badge",
+      "price": 280,
+      "type": "points",
+      "image": "public/shop/blue/souvenirs/olympia-souvenir-010.webp"
+    },
+    {
+      "id": "oly_sou_13",
+      "name": "Ionian Sea Navigator",
+      "price": 260,
+      "type": "points",
+      "image": "public/shop/blue/souvenirs/olympia-souvenir-013.webp"
+    },
+    {
+      "id": "oly_sou_14",
+      "name": "Marble Stadium Block",
+      "price": 580,
+      "type": "points",
+      "image": "public/shop/blue/souvenirs/olympia-souvenir-014.webp"
+    },
+    {
+      "id": "oly_sou_15",
+      "name": "Vintage Anchor Seal",
+      "price": 190,
+      "type": "points",
+      "image": "public/shop/blue/souvenirs/olympia-souvenir-015.webp"
+    },
+    {
+      "id": "oly_sou_16",
+      "name": "Chronicles Lead Token",
+      "price": 210,
+      "type": "points",
+      "image": "public/shop/blue/souvenirs/olympia-souvenir-016.webp"
+    },
+    {
+      "id": "oly_sou_17",
+      "name": "Olympia Port Registry",
+      "price": 360,
+      "type": "points",
+      "image": "public/shop/blue/souvenirs/olympia-souvenir-017.webp"
+    },
+    {
+      "id": "oly_sou_18",
+      "name": "Golden Chariot Charm",
+      "price": 700,
+      "type": "points",
+      "image": "public/shop/blue/souvenirs/olympia-souvenir-018.webp"
+    }
+  ],
+  "mykonos": [
+    {
+      "id": "myk_sou_04",
+      "name": "Pelican Silver Charm",
+      "price": 180,
+      "type": "points",
+      "image": "public/shop/blue/souvenirs/mykonos-souvenir-004.webp"
+    },
+    {
+      "id": "myk_duck_02",
+      "name": "Cyclades Sunset Duck",
+      "price": 500,
+      "type": "points",
+      "image": "public/shop/blue/souvenirs/mykonos-duck-002.webp"
+    },
+    {
+      "id": "myk_sou_01",
+      "name": "Aegean Blue Mati Charm",
+      "price": 280,
+      "type": "points",
+      "image": "public/shop/blue/souvenirs/mykonos-souvenir-001.webp"
+    },
+    {
+      "id": "myk_sou_02",
+      "name": "Cycladic Marble Head",
+      "price": 510,
+      "type": "points",
+      "image": "public/shop/blue/souvenirs/mykonos-souvenir-002.webp"
+    },
+    {
+      "id": "myk_sou_05",
+      "name": "Mykonos Anchorage Pass",
+      "price": 240,
+      "type": "points",
+      "image": "public/shop/blue/souvenirs/mykonos-souvenir-005.webp"
+    },
+    {
+      "id": "myk_duck_00",
+      "name": "Mykonos Windmill Duck",
+      "price": 500,
+      "type": "points",
+      "image": "public/shop/blue/souvenirs/mykonos-duck-000.webp"
+    },
+    {
+      "id": "myk_duck_01",
+      "name": "Aegean Harbour Duck",
+      "price": 450,
+      "type": "points",
+      "image": "public/shop/blue/souvenirs/mykonos-duck-001.webp"
+    },
+    {
+      "id": "myk_sou_00",
+      "name": "Windmill Ceramic Model",
+      "price": 340,
+      "type": "points",
+      "image": "public/shop/blue/souvenirs/mykonos-souvenir-000.webp"
+    },
+    {
+      "id": "myk_sou_03",
+      "name": "Chora Alley Canvas Sketch",
+      "price": 460,
+      "type": "points",
+      "image": "public/shop/blue/souvenirs/mykonos-souvenir-003.webp"
+    },
+    {
+      "id": "myk_sou_06",
+      "name": "Delos Ancient Coin",
+      "price": 420,
+      "type": "points",
+      "image": "public/shop/blue/souvenirs/mykonos-souvenir-006.webp"
+    },
+    {
+      "id": "myk_sou_07",
+      "name": "Little Venice Ornament",
+      "price": 320,
+      "type": "points",
+      "image": "public/shop/blue/souvenirs/mykonos-souvenir-007.webp"
+    }
+  ],
+  "athens": [
+    {
+      "id": "ath_duck_01",
+      "name": "Golden Owl of Athena Duck",
+      "price": 650,
+      "type": "points",
+      "image": "public/shop/blue/souvenirs/athens-duck-001.webp"
+    },
+    {
+      "id": "ath_sou_02",
+      "name": "Piraeus Harbour Plaque",
+      "price": 300,
+      "type": "points",
+      "image": "public/shop/blue/souvenirs/athens-souvenir-002.webp"
+    },
+    {
+      "id": "ath_sou_01",
+      "name": "Attic Owl Silver Coin",
+      "price": 540,
+      "type": "points",
+      "image": "public/shop/blue/souvenirs/athens-souvenir-001.webp"
+    },
+    {
+      "id": "ath_sou_04",
+      "name": "Athena Bronze Helmet",
+      "price": 520,
+      "type": "points",
+      "image": "public/shop/blue/souvenirs/athens-souvenir-004.webp"
+    },
+    {
+      "id": "ath_sou_03",
+      "name": "Acropolis Guide Folio",
+      "price": 360,
+      "type": "points",
+      "image": "public/shop/blue/souvenirs/athens-souvenir-003.webp"
+    },
+    {
+      "id": "ath_duck_00",
+      "name": "Parthenon Marble Duck",
+      "price": 600,
+      "type": "points",
+      "image": "public/shop/blue/souvenirs/athens-duck-000.webp"
+    },
+    {
+      "id": "ath_duck_02",
+      "name": "Piraeus Fleet Admiral Duck",
+      "price": 600,
+      "type": "points",
+      "image": "public/shop/blue/souvenirs/athens-duck-002.webp"
+    },
+    {
+      "id": "ath_sou_00",
+      "name": "Parthenon Marble Replica",
+      "price": 650,
+      "type": "points",
+      "image": "public/shop/blue/souvenirs/athens-souvenir-000.webp"
+    },
+    {
+      "id": "ath_sou_05",
+      "name": "Terminal Clearance Stamp",
+      "price": 280,
+      "type": "points",
+      "image": "public/shop/blue/souvenirs/athens-souvenir-005.webp"
+    },
+    {
+      "id": "ath_sou_06",
+      "name": "Grand Itinerary Ledger",
+      "price": 800,
+      "type": "points",
+      "image": "public/shop/blue/souvenirs/athens-souvenir-006.webp"
+    }
+  ],
+  "nuuk": [
+    {
+      "id": "nuk_duck",
+      "name": "Nuuk Fjord Sailor Duck",
+      "price": 600,
+      "type": "points",
+      "image": "public/shop/pearl/souvenirs/nuk-duck.webp"
+    },
+    {
+      "id": "nuk_item_1",
+      "name": "Carved Soapstone Seal",
+      "price": 520,
+      "type": "points",
+      "image": "public/shop/pearl/souvenirs/nuk-seal.webp"
+    },
+    {
+      "id": "nuk_item_2",
+      "name": "Cloudberry Tea Caddy",
+      "price": 420,
+      "type": "points",
+      "image": "public/shop/pearl/souvenirs/nuk-tea.webp"
+    },
+    {
+      "id": "nuk_item_3",
+      "name": "Greenland Kayak Model",
+      "price": 640,
+      "type": "points",
+      "image": "public/shop/pearl/souvenirs/nuk-kayak.webp"
+    },
+    {
+      "id": "nuk_item_4",
+      "name": "Nuuk Harbour Postcards",
+      "price": 300,
+      "type": "points",
+      "image": "public/shop/pearl/souvenirs/nuk-postcards.webp"
+    }
+  ],
+  "ilulissat": [
+    {
+      "id": "ilu_item_1",
+      "name": "Glacier Crystal Globe",
+      "price": 580,
+      "type": "points",
+      "image": "public/shop/pearl/souvenirs/ilu-globe.webp"
+    },
+    {
+      "id": "ilu_item_2",
+      "name": "Humpback Whale Carving",
+      "price": 540,
+      "type": "points",
+      "image": "public/shop/pearl/souvenirs/ilu-whale.webp"
+    },
+    {
+      "id": "ilu_duck",
+      "name": "Icefjord Captain Duck",
+      "price": 600,
+      "type": "points",
+      "image": "public/shop/pearl/souvenirs/ilu-duck.webp"
+    },
+    {
+      "id": "ilu_item_3",
+      "name": "Astoria Borealis Model",
+      "price": 750,
+      "type": "points",
+      "image": "public/shop/pearl/souvenirs/ilu-ship.webp"
+    },
+    {
+      "id": "ilu_item_4",
+      "name": "Nordic Sauna Cedar Set",
+      "price": 460,
+      "type": "points",
+      "image": "public/shop/pearl/souvenirs/ilu-sauna.webp"
+    }
+  ],
+  "qaanaaq_igloo": [
+    {
+      "id": "qan_item_1",
+      "name": "Glass-Dome Igloo Lantern",
+      "price": 620,
+      "type": "points",
+      "image": "public/shop/pearl/souvenirs/qan-igloo.webp"
+    },
+    {
+      "id": "qan_item_2",
+      "name": "Inuit Star-Chart Compass",
+      "price": 560,
+      "type": "points",
+      "image": "public/shop/pearl/souvenirs/qan-compass.webp"
+    },
+    {
+      "id": "qan_item_3",
+      "name": "Beaded Collar Pin",
+      "price": 480,
+      "type": "points",
+      "image": "public/shop/pearl/souvenirs/qan-pin.webp"
+    },
+    {
+      "id": "qan_duck",
+      "name": "Aurora Stargazer Duck",
+      "price": 600,
+      "type": "points",
+      "image": "public/shop/pearl/souvenirs/qan-duck.webp"
+    },
+    {
+      "id": "qan_item_4",
+      "name": "Knit Patterned Mittens",
+      "price": 440,
+      "type": "points",
+      "image": "public/shop/pearl/souvenirs/qan-mittens.webp"
+    }
+  ],
+  "pond_inlet": [
+    {
+      "id": "pnd_duck",
+      "name": "Arctic Submersible Duck",
+      "price": 600,
+      "type": "points",
+      "image": "public/shop/pearl/souvenirs/pnd-duck.webp"
+    },
+    {
+      "id": "pnd_item_1",
+      "name": "Mini Yellow Submersible",
+      "price": 690,
+      "type": "points",
+      "image": "public/shop/pearl/souvenirs/pnd-sub.webp"
+    },
+    {
+      "id": "pnd_item_2",
+      "name": "Snowy Owl Figurine",
+      "price": 520,
+      "type": "points",
+      "image": "public/shop/pearl/souvenirs/pnd-owl.webp"
+    },
+    {
+      "id": "pnd_item_3",
+      "name": "Iridescent Oyster Shell",
+      "price": 580,
+      "type": "points",
+      "image": "public/shop/pearl/souvenirs/pnd-shell.webp"
+    },
+    {
+      "id": "pnd_item_4",
+      "name": "Tundra Bearberry Jam",
+      "price": 380,
+      "type": "points",
+      "image": "public/shop/pearl/souvenirs/pnd-jam.webp"
+    }
+  ],
+  "baffin_crossing": [
+    {
+      "id": "baf_item_1",
+      "name": "Spiralled Narwhal Tusk",
+      "price": 640,
+      "type": "points",
+      "image": "public/shop/pearl/souvenirs/baf-narwhal.webp"
+    },
+    {
+      "id": "baf_item_2",
+      "name": "Polar Bear Paperweight",
+      "price": 560,
+      "type": "points",
+      "image": "public/shop/pearl/souvenirs/baf-bear.webp"
+    },
+    {
+      "id": "baf_duck",
+      "name": "Pack-Ice Navigator Duck",
+      "price": 600,
+      "type": "points",
+      "image": "public/shop/pearl/souvenirs/baf-duck.webp"
+    },
+    {
+      "id": "baf_item_3",
+      "name": "Labrador Tea Tin",
+      "price": 390,
+      "type": "points",
+      "image": "public/shop/pearl/souvenirs/baf-tea.webp"
+    },
+    {
+      "id": "baf_item_4",
+      "name": "Brass Ice-Chart Dividers",
+      "price": 470,
+      "type": "points",
+      "image": "public/shop/pearl/souvenirs/baf-dividers.webp"
+    }
+  ],
+  "reykjavik": [
+    {
+      "id": "rey_item_1",
+      "name": "Lopapeysa Wool Scarf",
+      "price": 550,
+      "type": "points",
+      "image": "public/shop/pearl/souvenirs/rey-scarf.webp"
+    },
+    {
+      "id": "rey_item_2",
+      "name": "Geyser Glass Ornament",
+      "price": 520,
+      "type": "points",
+      "image": "public/shop/pearl/souvenirs/rey-geyser.webp"
+    },
+    {
+      "id": "rey_item_3",
+      "name": "Atlantic Puffin Figurine",
+      "price": 490,
+      "type": "points",
+      "image": "public/shop/pearl/souvenirs/rey-puffin.webp"
+    },
+    {
+      "id": "rey_duck",
+      "name": "Reykjavík Geyser Duck",
+      "price": 600,
+      "type": "points",
+      "image": "public/shop/pearl/souvenirs/rey-duck.webp"
+    },
+    {
+      "id": "rey_item_4",
+      "name": "Cardamom Bun Bakery Tin",
+      "price": 410,
+      "type": "points",
+      "image": "public/shop/pearl/souvenirs/rey-tin.webp"
+    }
+  ],
+  "akureyri": [
+    {
+      "id": "aku_duck",
+      "name": "Goðafoss Explorer Duck",
+      "price": 600,
+      "type": "points",
+      "image": "public/shop/pearl/souvenirs/aku-duck.webp"
+    },
+    {
+      "id": "aku_item_1",
+      "name": "Basalt Lava Crystal",
+      "price": 510,
+      "type": "points",
+      "image": "public/shop/pearl/souvenirs/aku-basalt.webp"
+    },
+    {
+      "id": "aku_item_2",
+      "name": "Arctic Poppy Bookmark",
+      "price": 340,
+      "type": "points",
+      "image": "public/shop/pearl/souvenirs/aku-bookmark.webp"
+    },
+    {
+      "id": "aku_item_3",
+      "name": "Nordic Pastry Whisk Set",
+      "price": 450,
+      "type": "points",
+      "image": "public/shop/pearl/souvenirs/aku-whisk.webp"
+    },
+    {
+      "id": "aku_item_4",
+      "name": "Mývatn Mineral Salt Jar",
+      "price": 420,
+      "type": "points",
+      "image": "public/shop/pearl/souvenirs/aku-salt.webp"
+    }
+  ],
+  "jan_mayen": [
+    {
+      "id": "jan_item_1",
+      "name": "Beerenberg Volcano Globe",
+      "price": 590,
+      "type": "points",
+      "image": "public/shop/pearl/souvenirs/jan-globe.webp"
+    },
+    {
+      "id": "jan_item_2",
+      "name": "Driftwood Compass Box",
+      "price": 540,
+      "type": "points",
+      "image": "public/shop/pearl/souvenirs/jan-compass.webp"
+    },
+    {
+      "id": "jan_duck",
+      "name": "Volcanic Island Duck",
+      "price": 600,
+      "type": "points",
+      "image": "public/shop/pearl/souvenirs/jan-duck.webp"
+    },
+    {
+      "id": "jan_item_3",
+      "name": "Arctic Sea-Salt Pouch",
+      "price": 390,
+      "type": "points",
+      "image": "public/shop/pearl/souvenirs/jan-salt.webp"
+    },
+    {
+      "id": "jan_item_4",
+      "name": "Lingonberry Cordial Bottle",
+      "price": 460,
+      "type": "points",
+      "image": "public/shop/pearl/souvenirs/jan-cordial.webp"
+    }
+  ],
+  "honningsvag": [
+    {
+      "id": "hon_item_1",
+      "name": "North Cape Globe",
+      "price": 620,
+      "type": "points",
+      "image": "public/shop/pearl/souvenirs/hon-globe.webp"
+    },
+    {
+      "id": "hon_item_2",
+      "name": "Aurora Pearl Pendant",
+      "price": 740,
+      "type": "points",
+      "image": "public/shop/pearl/souvenirs/hon-pendant.webp"
+    },
+    {
+      "id": "hon_item_3",
+      "name": "Norwegian Selbu Mittens",
+      "price": 480,
+      "type": "points",
+      "image": "public/shop/pearl/souvenirs/hon-mittens.webp"
+    },
+    {
+      "id": "hon_duck",
+      "name": "Pearl Hatchery Duck",
+      "price": 600,
+      "type": "points",
+      "image": "public/shop/pearl/souvenirs/hon-duck.webp"
+    },
+    {
+      "id": "hon_item_4",
+      "name": "King Crab Brass Plate",
+      "price": 510,
+      "type": "points",
+      "image": "public/shop/pearl/souvenirs/hon-plate.webp"
+    }
+  ],
+  "longyearbyen": [
+    {
+      "id": "lyb_duck",
+      "name": "Seed Vault Archivist Duck",
+      "price": 600,
+      "type": "points",
+      "image": "public/shop/pearl/souvenirs/lyb-duck.webp"
+    },
+    {
+      "id": "lyb_item_1",
+      "name": "Seed Vault Miniature",
+      "price": 680,
+      "type": "points",
+      "image": "public/shop/pearl/souvenirs/lyb-vault.webp"
+    },
+    {
+      "id": "lyb_item_2",
+      "name": "Arctic Flora Seed Tin",
+      "price": 460,
+      "type": "points",
+      "image": "public/shop/pearl/souvenirs/lyb-seeds.webp"
+    },
+    {
+      "id": "lyb_item_3",
+      "name": "Borealis Pearl Tiara Pin",
+      "price": 650,
+      "type": "points",
+      "image": "public/shop/pearl/souvenirs/lyb-tiara.webp"
+    },
+    {
+      "id": "lyb_item_4",
+      "name": "Svalbard Polar Postcards",
+      "price": 320,
+      "type": "points",
+      "image": "public/shop/pearl/souvenirs/lyb-postcards.webp"
+    }
+  ],
+  "svalbard": [
+    {
+      "id": "svb_duck",
+      "name": "Svalbard Aurora Master Duck",
+      "price": 600,
+      "type": "points",
+      "image": "public/shop/pearl/souvenirs/svb-duck.webp"
+    },
+    {
+      "id": "svb_item_1",
+      "name": "Astoria Club Silver-Pearl Emblem",
+      "price": 720,
+      "type": "points",
+      "image": "public/shop/pearl/souvenirs/svb-emblem.webp"
+    },
+    {
+      "id": "svb_item_2",
+      "name": "1919 Solar-Eclipse Sighting Ring",
+      "price": 650,
+      "type": "points",
+      "image": "public/shop/pearl/souvenirs/svb-ring.webp"
+    },
+    {
+      "id": "svb_item_3",
+      "name": "Borealis Expedition Compendium",
+      "price": 480,
+      "type": "points",
+      "image": "public/shop/pearl/souvenirs/svb-compendium.webp"
+    },
+    {
+      "id": "svb_item_4",
+      "name": "Aurora Borealis Keepsake Scarf",
+      "price": 380,
+      "type": "points",
+      "image": "public/shop/pearl/souvenirs/svb-scarf.webp"
+    }
+  ],
+  "amsterdam": [
+    {
+      "id": "em_ams_1",
+      "name": "Delftware Canal House",
+      "price": 520,
+      "type": "points",
+      "image": "public/shop/emerald/souvenirs/amsterdam-01.webp"
+    },
+    {
+      "id": "em_ams_duck",
+      "name": "Amsterdam Tulip Canal Duck",
+      "price": 600,
+      "type": "points",
+      "image": "public/shop/emerald/souvenirs/amsterdam-duck.webp"
+    },
+    {
+      "id": "em_ams_2",
+      "name": "Brass Admiralty Divider",
+      "price": 580,
+      "type": "points",
+      "image": "public/shop/emerald/souvenirs/amsterdam-02.webp"
+    },
+    {
+      "id": "em_ams_3",
+      "name": "Stroopwafel Keepsake Tin",
+      "price": 440,
+      "type": "points",
+      "image": "public/shop/emerald/souvenirs/amsterdam-03.webp"
+    },
+    {
+      "id": "em_ams_4",
+      "name": "Zaanse Schans Windmill Music Box",
+      "price": 610,
+      "type": "points",
+      "image": "public/shop/emerald/souvenirs/amsterdam-04.webp"
+    }
+  ],
+  "bruges_paris": [
+    {
+      "id": "em_bp_1",
+      "name": "Flanders Bobbin-Lace Fan",
+      "price": 540,
+      "type": "points",
+      "image": "public/shop/emerald/souvenirs/bruges-paris-01.webp"
+    },
+    {
+      "id": "em_bp_2",
+      "name": "Emerald Stained-Glass Sun-Catcher",
+      "price": 620,
+      "type": "points",
+      "image": "public/shop/emerald/souvenirs/bruges-paris-02.webp"
+    },
+    {
+      "id": "em_bp_duck",
+      "name": "Left Bank Bouquiniste Duck",
+      "price": 600,
+      "type": "points",
+      "image": "public/shop/emerald/souvenirs/bruges-paris-duck.webp"
+    },
+    {
+      "id": "em_bp_3",
+      "name": "Seine Bookstall Ex-Libris Stamp",
+      "price": 490,
+      "type": "points",
+      "image": "public/shop/emerald/souvenirs/bruges-paris-03.webp"
+    },
+    {
+      "id": "em_bp_4",
+      "name": "Gilded Eiffel Tower Paperweight",
+      "price": 570,
+      "type": "points",
+      "image": "public/shop/emerald/souvenirs/bruges-paris-04.webp"
+    }
+  ],
+  "dublin_moher": [
+    {
+      "id": "em_dm_duck",
+      "name": "Cliffs of Moher Puffin Duck",
+      "price": 600,
+      "type": "points",
+      "image": "public/shop/emerald/souvenirs/dublin-moher-duck.webp"
+    },
+    {
+      "id": "em_dm_1",
+      "name": "Trinity Brass Bookmark",
+      "price": 480,
+      "type": "points",
+      "image": "public/shop/emerald/souvenirs/dublin-moher-01.webp"
+    },
+    {
+      "id": "em_dm_2",
+      "name": "Cliffs of Moher Spyglass",
+      "price": 610,
+      "type": "points",
+      "image": "public/shop/emerald/souvenirs/dublin-moher-02.webp"
+    },
+    {
+      "id": "em_dm_3",
+      "name": "Hand-Knit Aran Wool Throw",
+      "price": 670,
+      "type": "points",
+      "image": "public/shop/emerald/souvenirs/dublin-moher-03.webp"
+    },
+    {
+      "id": "em_dm_4",
+      "name": "Mariner's Knotted Rope Frame",
+      "price": 590,
+      "type": "points",
+      "image": "public/shop/emerald/souvenirs/dublin-moher-04.webp"
+    }
+  ],
+  "north_channel_sea": [
+    {
+      "id": "em_sea_1",
+      "name": "Miniature Brass Shuffleboard Set",
+      "price": 530,
+      "type": "points",
+      "image": "public/shop/emerald/souvenirs/north-channel-01.webp"
+    },
+    {
+      "id": "em_sea_2",
+      "name": "Tartan Highland Music-Box Keepsake",
+      "price": 690,
+      "type": "points",
+      "image": "public/shop/emerald/souvenirs/north-channel-02.webp"
+    },
+    {
+      "id": "em_sea_3",
+      "name": "Palm Court Scone & Jam Caddy",
+      "price": 470,
+      "type": "points",
+      "image": "public/shop/emerald/souvenirs/north-channel-03.webp"
+    },
+    {
+      "id": "em_sea_duck",
+      "name": "North Channel Fiddler Duck",
+      "price": 600,
+      "type": "points",
+      "image": "public/shop/emerald/souvenirs/north-channel-duck.webp"
+    },
+    {
+      "id": "em_sea_4",
+      "name": "Hebridean Star-Wheel Chart",
+      "price": 550,
+      "type": "points",
+      "image": "public/shop/emerald/souvenirs/north-channel-04.webp"
+    }
+  ],
+  "skye_hebrides": [
+    {
+      "id": "em_sky_1",
+      "name": "Neist Point Lighthouse Model",
+      "price": 640,
+      "type": "points",
+      "image": "public/shop/emerald/souvenirs/skye-hebrides-01.webp"
+    },
+    {
+      "id": "em_sky_duck",
+      "name": "Glenfinnan Express Duck",
+      "price": 600,
+      "type": "points",
+      "image": "public/shop/emerald/souvenirs/skye-hebrides-duck.webp"
+    },
+    {
+      "id": "em_sky_2",
+      "name": "Hebridean Sea-Glass Necklace",
+      "price": 590,
+      "type": "points",
+      "image": "public/shop/emerald/souvenirs/skye-hebrides-02.webp"
+    },
+    {
+      "id": "em_sky_3",
+      "name": "Highland Shortbread Tin",
+      "price": 450,
+      "type": "points",
+      "image": "public/shop/emerald/souvenirs/skye-hebrides-03.webp"
+    },
+    {
+      "id": "em_sky_4",
+      "name": "Portree Pastel Harbour Print",
+      "price": 510,
+      "type": "points",
+      "image": "public/shop/emerald/souvenirs/skye-hebrides-04.webp"
+    }
+  ],
+  "ness_orkney": [
+    {
+      "id": "em_no_1",
+      "name": "Ring of Brodgar Paperweight",
+      "price": 560,
+      "type": "points",
+      "image": "public/shop/emerald/souvenirs/ness-orkney-01.webp"
+    },
+    {
+      "id": "em_no_2",
+      "name": "Loch Ness Brass Spyglass",
+      "price": 600,
+      "type": "points",
+      "image": "public/shop/emerald/souvenirs/ness-orkney-02.webp"
+    },
+    {
+      "id": "em_no_3",
+      "name": "Orkney Tartan Travel Blanket",
+      "price": 650,
+      "type": "points",
+      "image": "public/shop/emerald/souvenirs/ness-orkney-03.webp"
+    },
+    {
+      "id": "em_no_4",
+      "name": "Highland Coo Porcelain Figurine",
+      "price": 530,
+      "type": "points",
+      "image": "public/shop/emerald/souvenirs/ness-orkney-04.webp"
+    },
+    {
+      "id": "em_no_duck",
+      "name": "Highland Coo & Tartan Duck",
+      "price": 600,
+      "type": "points",
+      "image": "public/shop/emerald/souvenirs/ness-orkney-duck.webp"
+    }
+  ],
+  "edinburgh": [
+    {
+      "id": "em_edi_1",
+      "name": "Calton Hill Brass Transit",
+      "price": 760,
+      "type": "points",
+      "image": "public/shop/emerald/souvenirs/edinburgh-01.webp"
+    },
+    {
+      "id": "em_edi_2",
+      "name": "Scottish Thistle Silver Brooch",
+      "price": 680,
+      "type": "points",
+      "image": "public/shop/emerald/souvenirs/edinburgh-02.webp"
+    },
+    {
+      "id": "em_edi_duck",
+      "name": "Edinburgh Piper & Castle Duck",
+      "price": 600,
+      "type": "points",
+      "image": "public/shop/emerald/souvenirs/edinburgh-duck.webp"
+    },
+    {
+      "id": "em_edi_3",
+      "name": "Royal Mile Leather Journal",
+      "price": 620,
+      "type": "points",
+      "image": "public/shop/emerald/souvenirs/edinburgh-03.webp"
+    },
+    {
+      "id": "em_edi_4",
+      "name": "Scottish Heather Enameled Egg",
+      "price": 640,
+      "type": "points",
+      "image": "public/shop/emerald/souvenirs/edinburgh-04.webp"
+    }
+  ],
+  "picton": [
+    {
+      "id": "cb_pic_1",
+      "name": "Iridescent Blue Pāua Shell",
+      "price": 520,
+      "type": "points",
+      "image": "public/shop/cobalt/souvenirs/picton-01.webp"
+    },
+    {
+      "id": "cb_pic_duck",
+      "name": "Queen Charlotte Sailor Duck",
+      "price": 600,
+      "type": "points",
+      "image": "public/shop/cobalt/souvenirs/picton-duck.webp"
+    },
+    {
+      "id": "cb_pic_2",
+      "name": "Hanmer Springs Mineral Bath Salts",
+      "price": 590,
+      "type": "points",
+      "image": "public/shop/cobalt/souvenirs/picton-02.webp"
+    },
+    {
+      "id": "cb_pic_3",
+      "name": "Cobalt Ocean Drifter Buoy Model",
+      "price": 450,
+      "type": "points",
+      "image": "public/shop/cobalt/souvenirs/picton-03.webp"
+    },
+    {
+      "id": "cb_pic_4",
+      "name": "Silver-Beech & Cobalt Chess Knight",
+      "price": 610,
+      "type": "points",
+      "image": "public/shop/cobalt/souvenirs/picton-04.webp"
+    }
+  ],
+  "milford": [
+    {
+      "id": "cb_mil_1",
+      "name": "Mitre Peak Glass Paperweight",
+      "price": 580,
+      "type": "points",
+      "image": "public/shop/cobalt/souvenirs/milford-01.webp"
+    },
+    {
+      "id": "cb_mil_2",
+      "name": "Fiordland Alpine Helicopter Model",
+      "price": 660,
+      "type": "points",
+      "image": "public/shop/cobalt/souvenirs/milford-02.webp"
+    },
+    {
+      "id": "cb_mil_duck",
+      "name": "Fiordland Raincoat Duck",
+      "price": 600,
+      "type": "points",
+      "image": "public/shop/cobalt/souvenirs/milford-duck.webp"
+    },
+    {
+      "id": "cb_mil_3",
+      "name": "Merino Wool Fjord Scarf",
+      "price": 540,
+      "type": "points",
+      "image": "public/shop/cobalt/souvenirs/milford-03.webp"
+    },
+    {
+      "id": "cb_mil_4",
+      "name": "Tandem Sea Kayak Keepsake",
+      "price": 490,
+      "type": "points",
+      "image": "public/shop/cobalt/souvenirs/milford-04.webp"
+    }
+  ],
+  "ocean": [
+    {
+      "id": "cb_sea_duck",
+      "name": "Polar Passage Mariner Duck",
+      "price": 600,
+      "type": "points",
+      "image": "public/shop/cobalt/souvenirs/ocean-duck.webp"
+    },
+    {
+      "id": "cb_sea_1",
+      "name": "Albatross Silver Lapel Pin",
+      "price": 490,
+      "type": "points",
+      "image": "public/shop/cobalt/souvenirs/ocean-01.webp"
+    },
+    {
+      "id": "cb_sea_2",
+      "name": "Tabular Iceberg Snow Globe",
+      "price": 710,
+      "type": "points",
+      "image": "public/shop/cobalt/souvenirs/ocean-02.webp"
+    },
+    {
+      "id": "cb_sea_3",
+      "name": "Spiced Cider Copper Mug",
+      "price": 470,
+      "type": "points",
+      "image": "public/shop/cobalt/souvenirs/ocean-03.webp"
+    },
+    {
+      "id": "cb_sea_4",
+      "name": "Ice-Navigation Route Chart",
+      "price": 550,
+      "type": "points",
+      "image": "public/shop/cobalt/souvenirs/ocean-04.webp"
+    }
+  ],
+  "scott_base": [
+    {
+      "id": "cb_sco_1",
+      "name": "Scott Base & Mount Erebus Snow Globe",
+      "price": 640,
+      "type": "points",
+      "image": "public/shop/cobalt/souvenirs/scott-base-01.webp"
+    },
+    {
+      "id": "cb_sco_2",
+      "name": "Antarctic Compass Enamel Pin",
+      "price": 590,
+      "type": "points",
+      "image": "public/shop/cobalt/souvenirs/scott-base-02.webp"
+    },
+    {
+      "id": "cb_sco_3",
+      "name": "Wooden Polar Sledge Keepsake",
+      "price": 520,
+      "type": "points",
+      "image": "public/shop/cobalt/souvenirs/scott-base-03.webp"
+    },
+    {
+      "id": "cb_sco_4",
+      "name": "Cobalt Glacier Ceramic Travel Mug",
+      "price": 680,
+      "type": "points",
+      "image": "public/shop/cobalt/souvenirs/scott-base-04.webp"
+    },
+    {
+      "id": "cb_sco_duck",
+      "name": "Winter-Over Chef Duck",
+      "price": 600,
+      "type": "points",
+      "image": "public/shop/cobalt/souvenirs/scott-base-duck.webp"
+    }
+  ],
+  "lemaire": [
+    {
+      "id": "cb_lem_1",
+      "name": "Port Lockroy Red Postbox",
+      "price": 620,
+      "type": "points",
+      "image": "public/shop/cobalt/souvenirs/lemaire-01.webp"
+    },
+    {
+      "id": "cb_lem_duck",
+      "name": "Antarctic Post-Bag Duck",
+      "price": 600,
+      "type": "points",
+      "image": "public/shop/cobalt/souvenirs/lemaire-duck.webp"
+    },
+    {
+      "id": "cb_lem_2",
+      "name": "Antarctic Expedition Stamp Set",
+      "price": 480,
+      "type": "points",
+      "image": "public/shop/cobalt/souvenirs/lemaire-02.webp"
+    },
+    {
+      "id": "cb_lem_3",
+      "name": "Lemaire Iceberg Watercolour",
+      "price": 570,
+      "type": "points",
+      "image": "public/shop/cobalt/souvenirs/lemaire-03.webp"
+    },
+    {
+      "id": "cb_lem_4",
+      "name": "Cobalt Chess Bishop Keepsake",
+      "price": 530,
+      "type": "points",
+      "image": "public/shop/cobalt/souvenirs/lemaire-04.webp"
+    }
+  ],
+  "deception": [
+    {
+      "id": "cb_dec_1",
+      "name": "Volcanic Obsidian Crystal",
+      "price": 690,
+      "type": "points",
+      "image": "public/shop/cobalt/souvenirs/deception-01.webp"
+    },
+    {
+      "id": "cb_dec_2",
+      "name": "Miniature Expedition Zodiac",
+      "price": 560,
+      "type": "points",
+      "image": "public/shop/cobalt/souvenirs/deception-02.webp"
+    },
+    {
+      "id": "cb_dec_3",
+      "name": "Gentoo Penguin Enamel Brooch",
+      "price": 510,
+      "type": "points",
+      "image": "public/shop/cobalt/souvenirs/deception-03.webp"
+    },
+    {
+      "id": "cb_dec_duck",
+      "name": "Caldera Ice-Diver Duck",
+      "price": 600,
+      "type": "points",
+      "image": "public/shop/cobalt/souvenirs/deception-duck.webp"
+    },
+    {
+      "id": "cb_dec_4",
+      "name": "Ice-Cavern Diving Mask & Fins",
+      "price": 630,
+      "type": "points",
+      "image": "public/shop/cobalt/souvenirs/deception-04.webp"
+    }
+  ],
+  "georgia": [
+    {
+      "id": "cb_sg_1",
+      "name": "Silver-Beech & Cobalt Chess Set",
+      "price": 780,
+      "type": "points",
+      "image": "public/shop/cobalt/souvenirs/georgia-01.webp"
+    },
+    {
+      "id": "cb_sg_2",
+      "name": "King Penguin Carved Figurine",
+      "price": 640,
+      "type": "points",
+      "image": "public/shop/cobalt/souvenirs/georgia-02.webp"
+    },
+    {
+      "id": "cb_sg_3",
+      "name": "Winter-Over Gourmet Recipe Book",
+      "price": 610,
+      "type": "points",
+      "image": "public/shop/cobalt/souvenirs/georgia-03.webp"
+    },
+    {
+      "id": "cb_sg_4",
+      "name": "Spiced Poached Pears Preserving Jar",
+      "price": 670,
+      "type": "points",
+      "image": "public/shop/cobalt/souvenirs/georgia-04.webp"
+    },
+    {
+      "id": "cb_sg_duck",
+      "name": "Grytviken Grandmaster Duck",
+      "price": 600,
+      "type": "points",
+      "image": "public/shop/cobalt/souvenirs/georgia-duck.webp"
+    }
+  ],
+  "sydney": [
+    {
+      "id": "cr_syd_1",
+      "name": "Opera House Porcelain Model",
+      "price": 580,
+      "type": "points",
+      "image": "public/shop/coral/souvenirs/sydney-01.webp"
+    },
+    {
+      "id": "cr_syd_duck",
+      "name": "Circular Quay Ferry Duck",
+      "price": 600,
+      "type": "points",
+      "image": "public/shop/coral/souvenirs/sydney-duck.webp"
+    },
+    {
+      "id": "cr_syd_2",
+      "name": "Observatory Brass Spyglass",
+      "price": 620,
+      "type": "points",
+      "image": "public/shop/coral/souvenirs/sydney-02.webp"
+    },
+    {
+      "id": "cr_syd_3",
+      "name": "Passionfruit Tart Recipe Tin",
+      "price": 450,
+      "type": "points",
+      "image": "public/shop/coral/souvenirs/sydney-03.webp"
+    },
+    {
+      "id": "cr_syd_4",
+      "name": "Harbour Bridge Silver Brooch",
+      "price": 540,
+      "type": "points",
+      "image": "public/shop/coral/souvenirs/sydney-04.webp"
+    }
+  ],
+  "sea": [
+    {
+      "id": "cr_sea_1",
+      "name": "Coral Sea Brass Sextant",
+      "price": 690,
+      "type": "points",
+      "image": "public/shop/coral/souvenirs/sea-01.webp"
+    },
+    {
+      "id": "cr_sea_2",
+      "name": "Flying Fish Enamel Pin",
+      "price": 460,
+      "type": "points",
+      "image": "public/shop/coral/souvenirs/sea-02.webp"
+    },
+    {
+      "id": "cr_sea_duck",
+      "name": "Coral Sea Deck Quoit Duck",
+      "price": 600,
+      "type": "points",
+      "image": "public/shop/coral/souvenirs/sea-duck.webp"
+    },
+    {
+      "id": "cr_sea_3",
+      "name": "Hibiscus Iced-Tea Pitcher",
+      "price": 510,
+      "type": "points",
+      "image": "public/shop/coral/souvenirs/sea-03.webp"
+    },
+    {
+      "id": "cr_sea_4",
+      "name": "Pacific Celestial Star-Wheel",
+      "price": 570,
+      "type": "points",
+      "image": "public/shop/coral/souvenirs/sea-04.webp"
+    }
+  ],
+  "pines": [
+    {
+      "id": "cr_pin_duck",
+      "name": "Kuto Bay Outrigger Duck",
+      "price": 600,
+      "type": "points",
+      "image": "public/shop/coral/souvenirs/pines-duck.webp"
+    },
+    {
+      "id": "cr_pin_1",
+      "name": "Hibiscus Lagoon Crystal Paperweight",
+      "price": 680,
+      "type": "points",
+      "image": "public/shop/coral/souvenirs/pines-01.webp"
+    },
+    {
+      "id": "cr_pin_2",
+      "name": "Carved Outrigger Pirogue",
+      "price": 560,
+      "type": "points",
+      "image": "public/shop/coral/souvenirs/pines-02.webp"
+    },
+    {
+      "id": "cr_pin_3",
+      "name": "Araucaria Pine Paperweight",
+      "price": 520,
+      "type": "points",
+      "image": "public/shop/coral/souvenirs/pines-03.webp"
+    },
+    {
+      "id": "cr_pin_4",
+      "name": "Oro Bay Turquoise Coral Pin",
+      "price": 490,
+      "type": "points",
+      "image": "public/shop/coral/souvenirs/pines-04.webp"
+    }
+  ],
+  "mystery": [
+    {
+      "id": "cr_mys_1",
+      "name": "Iridescent Cowrie Shell",
+      "price": 470,
+      "type": "points",
+      "image": "public/shop/coral/souvenirs/mystery-01.webp"
+    },
+    {
+      "id": "cr_mys_2",
+      "name": "1862 Brass Survey Plumb-Bob",
+      "price": 610,
+      "type": "points",
+      "image": "public/shop/coral/souvenirs/mystery-02.webp"
+    },
+    {
+      "id": "cr_mys_3",
+      "name": "Coral Cay Watercolour",
+      "price": 550,
+      "type": "points",
+      "image": "public/shop/coral/souvenirs/mystery-03.webp"
+    },
+    {
+      "id": "cr_mys_duck",
+      "name": "Reef Snorkeller Duck",
+      "price": 600,
+      "type": "points",
+      "image": "public/shop/coral/souvenirs/mystery-duck.webp"
+    },
+    {
+      "id": "cr_mys_4",
+      "name": "Sea Turtle Glass Figurine",
+      "price": 530,
+      "type": "points",
+      "image": "public/shop/coral/souvenirs/mystery-04.webp"
+    }
+  ],
+  "dravuni": [
+    {
+      "id": "cr_dra_1",
+      "name": "Astrolabe Reef Spyglass",
+      "price": 640,
+      "type": "points",
+      "image": "public/shop/coral/souvenirs/dravuni-01.webp"
+    },
+    {
+      "id": "cr_dra_duck",
+      "name": "Kadavu Ridge Hiker Duck",
+      "price": 600,
+      "type": "points",
+      "image": "public/shop/coral/souvenirs/dravuni-duck.webp"
+    },
+    {
+      "id": "cr_dra_2",
+      "name": "Hibiscus Blossom Brooch",
+      "price": 480,
+      "type": "points",
+      "image": "public/shop/coral/souvenirs/dravuni-02.webp"
+    },
+    {
+      "id": "cr_dra_3",
+      "name": "Coral & Turquoise Fijian Drum",
+      "price": 620,
+      "type": "points",
+      "image": "public/shop/coral/souvenirs/dravuni-03.webp"
+    },
+    {
+      "id": "cr_dra_4",
+      "name": "Fijian Shell Necklace",
+      "price": 510,
+      "type": "points",
+      "image": "public/shop/coral/souvenirs/dravuni-04.webp"
+    }
+  ],
+  "tahiti": [
+    {
+      "id": "cr_tah_1",
+      "name": "Emerald-Tooled Herbarium Folio",
+      "price": 780,
+      "type": "points",
+      "image": "public/shop/coral/souvenirs/tahiti-01.webp"
+    },
+    {
+      "id": "cr_tah_2",
+      "name": "Tahitian Black Pearl Pendant",
+      "price": 720,
+      "type": "points",
+      "image": "public/shop/coral/souvenirs/tahiti-02.webp"
+    },
+    {
+      "id": "cr_tah_3",
+      "name": "Moorea Spire Music Box",
+      "price": 660,
+      "type": "points",
+      "image": "public/shop/coral/souvenirs/tahiti-03.webp"
+    },
+    {
+      "id": "cr_tah_4",
+      "name": "Vanilla Bean & Tiare Caddy",
+      "price": 490,
+      "type": "points",
+      "image": "public/shop/coral/souvenirs/tahiti-04.webp"
+    },
+    {
+      "id": "cr_tah_duck",
+      "name": "Papeete Lagoon Duck",
+      "price": 600,
+      "type": "points",
+      "image": "public/shop/coral/souvenirs/tahiti-duck.webp"
+    }
+  ],
+  "stavanger": [
+    {
+      "id": "am_sta_1",
+      "name": "Pulpit Rock Crystal Paperweight",
+      "price": 580,
+      "type": "points",
+      "image": "public/shop/amber/souvenirs/stavanger-01.webp"
+    },
+    {
+      "id": "am_sta_duck",
+      "name": "Lysefjord Cloudberry Duck",
+      "price": 600,
+      "type": "points",
+      "image": "public/shop/amber/souvenirs/stavanger-duck.webp"
+    },
+    {
+      "id": "am_sta_2",
+      "name": "Gamle Stavanger Cottage Model",
+      "price": 520,
+      "type": "points",
+      "image": "public/shop/amber/souvenirs/stavanger-02.webp"
+    },
+    {
+      "id": "am_sta_3",
+      "name": "Cloudberry Jam & Waffle Tin",
+      "price": 450,
+      "type": "points",
+      "image": "public/shop/amber/souvenirs/stavanger-03.webp"
+    },
+    {
+      "id": "am_sta_4",
+      "name": "Hanseatic Brass Spyglass",
+      "price": 620,
+      "type": "points",
+      "image": "public/shop/amber/souvenirs/stavanger-04.webp"
+    }
+  ],
+  "sognefjord": [
+    {
+      "id": "am_sog_1",
+      "name": "Flåm Railway Brass Locomotive",
+      "price": 640,
+      "type": "points",
+      "image": "public/shop/amber/souvenirs/sognefjord-01.webp"
+    },
+    {
+      "id": "am_sog_2",
+      "name": "Enameled Fjord Longship Music Box",
+      "price": 670,
+      "type": "points",
+      "image": "public/shop/amber/souvenirs/sognefjord-02.webp"
+    },
+    {
+      "id": "am_sog_duck",
+      "name": "Flåm Mountain Conductor Duck",
+      "price": 600,
+      "type": "points",
+      "image": "public/shop/amber/souvenirs/sognefjord-duck.webp"
+    },
+    {
+      "id": "am_sog_3",
+      "name": "Nordic Knit Fjord Scarf",
+      "price": 540,
+      "type": "points",
+      "image": "public/shop/amber/souvenirs/sognefjord-03.webp"
+    },
+    {
+      "id": "am_sog_4",
+      "name": "Sognefjord Waterfall Print",
+      "price": 490,
+      "type": "points",
+      "image": "public/shop/amber/souvenirs/sognefjord-04.webp"
+    }
+  ],
+  "skagen": [
+    {
+      "id": "am_ska_duck",
+      "name": "Skagen Two-Seas Lighthouse Duck",
+      "price": 600,
+      "type": "points",
+      "image": "public/shop/amber/souvenirs/skagen-duck.webp"
+    },
+    {
+      "id": "am_ska_1",
+      "name": "Skagen Yellow Cottage Model",
+      "price": 530,
+      "type": "points",
+      "image": "public/shop/amber/souvenirs/skagen-01.webp"
+    },
+    {
+      "id": "am_ska_2",
+      "name": "Skagen Stained-Glass Suncatcher",
+      "price": 620,
+      "type": "points",
+      "image": "public/shop/amber/souvenirs/skagen-02.webp"
+    },
+    {
+      "id": "am_ska_3",
+      "name": "Vippefyr Beacon Brass Lantern",
+      "price": 570,
+      "type": "points",
+      "image": "public/shop/amber/souvenirs/skagen-03.webp"
+    },
+    {
+      "id": "am_ska_4",
+      "name": "Nordic Painter's Watercolour Box",
+      "price": 490,
+      "type": "points",
+      "image": "public/shop/amber/souvenirs/skagen-04.webp"
+    }
+  ],
+  "copenhagen": [
+    {
+      "id": "am_cop_1",
+      "name": "Nyhavn Pastel Canal House",
+      "price": 550,
+      "type": "points",
+      "image": "public/shop/amber/souvenirs/copenhagen-01.webp"
+    },
+    {
+      "id": "am_cop_2",
+      "name": "Rosenborg Royal Crown Brooch",
+      "price": 680,
+      "type": "points",
+      "image": "public/shop/amber/souvenirs/copenhagen-02.webp"
+    },
+    {
+      "id": "am_cop_duck",
+      "name": "Nyhavn Pastry Chef Duck",
+      "price": 600,
+      "type": "points",
+      "image": "public/shop/amber/souvenirs/copenhagen-duck.webp"
+    },
+    {
+      "id": "am_cop_3",
+      "name": "Royal Copenhagen Porcelain Cup",
+      "price": 590,
+      "type": "points",
+      "image": "public/shop/amber/souvenirs/copenhagen-03.webp"
+    },
+    {
+      "id": "am_cop_4",
+      "name": "Danish Butter Cookie Tin",
+      "price": 460,
+      "type": "points",
+      "image": "public/shop/amber/souvenirs/copenhagen-04.webp"
+    }
+  ],
+  "stockholm": [
+    {
+      "id": "am_sto_1",
+      "name": "1628 Vasa Galleon Brass Model",
+      "price": 690,
+      "type": "points",
+      "image": "public/shop/amber/souvenirs/stockholm-01.webp"
+    },
+    {
+      "id": "am_sto_2",
+      "name": "Polished Baltic Honey-Amber Lens",
+      "price": 710,
+      "type": "points",
+      "image": "public/shop/amber/souvenirs/stockholm-02.webp"
+    },
+    {
+      "id": "am_sto_3",
+      "name": "Painted Dala Horse Keepsake",
+      "price": 510,
+      "type": "points",
+      "image": "public/shop/amber/souvenirs/stockholm-03.webp"
+    },
+    {
+      "id": "am_sto_duck",
+      "name": "Archipelago Steamer Duck",
+      "price": 600,
+      "type": "points",
+      "image": "public/shop/amber/souvenirs/stockholm-duck.webp"
+    },
+    {
+      "id": "am_sto_4",
+      "name": "Swedish Fika Cinnamon Bun Tin",
+      "price": 470,
+      "type": "points",
+      "image": "public/shop/amber/souvenirs/stockholm-04.webp"
+    }
+  ],
+  "tallinn": [
+    {
+      "id": "am_tal_1",
+      "name": "Honey-Amber Guildhall Lantern",
+      "price": 780,
+      "type": "points",
+      "image": "public/shop/amber/souvenirs/tallinn-01.webp"
+    },
+    {
+      "id": "am_tal_2",
+      "name": "Baltic Amber & Gold Pendant",
+      "price": 720,
+      "type": "points",
+      "image": "public/shop/amber/souvenirs/tallinn-02.webp"
+    },
+    {
+      "id": "am_tal_3",
+      "name": "Tallinn Red-Turret Music Box",
+      "price": 640,
+      "type": "points",
+      "image": "public/shop/amber/souvenirs/tallinn-03.webp"
+    },
+    {
+      "id": "am_tal_4",
+      "name": "Helsinki Harbour Leather Logbook",
+      "price": 610,
+      "type": "points",
+      "image": "public/shop/amber/souvenirs/tallinn-04.webp"
+    },
+    {
+      "id": "am_tal_duck",
+      "name": "Baltic Amber Guildmaster Duck",
+      "price": 600,
+      "type": "points",
+      "image": "public/shop/amber/souvenirs/tallinn-duck.webp"
+    }
+  ],
+  "lofoten": [
+    {
+      "id": "am_lof_1",
+      "name": "Crimson Rorbu Cabin Model",
+      "price": 560,
+      "type": "points",
+      "image": "public/shop/amber/souvenirs/lofoten-01.webp"
+    },
+    {
+      "id": "am_lof_2",
+      "name": "Sea Eagle Silver Lapel Pin",
+      "price": 510,
+      "type": "points",
+      "image": "public/shop/amber/souvenirs/lofoten-02.webp"
+    },
+    {
+      "id": "am_lof_duck",
+      "name": "Trollfjord RIB Explorer Duck",
+      "price": 600,
+      "type": "points",
+      "image": "public/shop/amber/souvenirs/lofoten-duck.webp"
+    },
+    {
+      "id": "am_lof_3",
+      "name": "Lofoten Midnight-Sun Watercolour",
+      "price": 580,
+      "type": "points",
+      "image": "public/shop/amber/souvenirs/lofoten-03.webp"
+    },
+    {
+      "id": "am_lof_4",
+      "name": "Arctic Cod-Liver & Herb Tin",
+      "price": 450,
+      "type": "points",
+      "image": "public/shop/amber/souvenirs/lofoten-04.webp"
+    }
+  ],
+  "suez_canal": [
+    {
+      "id": "psd_duck",
+      "name": "Suez Sailor Duck",
+      "price": 600,
+      "type": "points",
+      "image": "public/shop/gold/souvenirs/psd-duck.webp"
+    },
+    {
+      "id": "psd_item_1",
+      "name": "Canal Brass Compass",
+      "price": 450,
+      "type": "points",
+      "image": "public/shop/gold/souvenirs/psd-compass.webp"
+    },
+    {
+      "id": "psd_item_2",
+      "name": "Lighthouse Lantern",
+      "price": 500,
+      "type": "points",
+      "image": "public/shop/gold/souvenirs/psd-lantern.webp"
+    },
+    {
+      "id": "psd_item_3",
+      "name": "Cardamom Dallah Pot",
+      "price": 550,
+      "type": "points",
+      "image": "public/shop/gold/souvenirs/psd-dallah.webp"
+    },
+    {
+      "id": "psd_item_4",
+      "name": "Port Said Postcard Set",
+      "price": 300,
+      "type": "points",
+      "image": "public/shop/gold/souvenirs/psd-postcards.webp"
+    }
+  ],
+  "giza": [
+    {
+      "id": "ask_item_1",
+      "name": "Alabaster Pyramid",
+      "price": 550,
+      "type": "points",
+      "image": "public/shop/gold/souvenirs/ask-pyramid.webp"
+    },
+    {
+      "id": "ask_item_2",
+      "name": "Turquoise Bead Necklace",
+      "price": 650,
+      "type": "points",
+      "image": "public/shop/gold/souvenirs/ask-beads.webp"
+    },
+    {
+      "id": "ask_duck",
+      "name": "Pyramid Explorer Duck",
+      "price": 600,
+      "type": "points",
+      "image": "public/shop/gold/souvenirs/ask-duck.webp"
+    },
+    {
+      "id": "ask_item_3",
+      "name": "Papyrus Bookmark",
+      "price": 320,
+      "type": "points",
+      "image": "public/shop/gold/souvenirs/ask-bookmark.webp"
+    },
+    {
+      "id": "ask_item_4",
+      "name": "Rosewater Biscuit Tin",
+      "price": 420,
+      "type": "points",
+      "image": "public/shop/gold/souvenirs/ask-tin.webp"
+    }
+  ],
+  "coral_coast": [
+    {
+      "id": "ssh_item_1",
+      "name": "Coral Reef Snow Globe",
+      "price": 580,
+      "type": "points",
+      "image": "public/shop/gold/souvenirs/ssh-globe.webp"
+    },
+    {
+      "id": "ssh_item_2",
+      "name": "Model Red Sea Dhow",
+      "price": 700,
+      "type": "points",
+      "image": "public/shop/gold/souvenirs/ssh-dhow.webp"
+    },
+    {
+      "id": "ssh_item_3",
+      "name": "Sinai Sea Salt Jar",
+      "price": 380,
+      "type": "points",
+      "image": "public/shop/gold/souvenirs/ssh-salt.webp"
+    },
+    {
+      "id": "ssh_duck",
+      "name": "Sinai Snorkel Duck",
+      "price": 600,
+      "type": "points",
+      "image": "public/shop/gold/souvenirs/ssh-duck.webp"
+    },
+    {
+      "id": "ssh_item_4",
+      "name": "Woven Beach Tote",
+      "price": 460,
+      "type": "points",
+      "image": "public/shop/gold/souvenirs/ssh-tote.webp"
+    }
+  ],
+  "petra": [
+    {
+      "id": "aqb_duck",
+      "name": "Petra Caravan Duck",
+      "price": 600,
+      "type": "points",
+      "image": "public/shop/gold/souvenirs/aqb-duck.webp"
+    },
+    {
+      "id": "aqb_item_1",
+      "name": "Sand-Art Bottle",
+      "price": 480,
+      "type": "points",
+      "image": "public/shop/gold/souvenirs/aqb-sandbottle.webp"
+    },
+    {
+      "id": "aqb_item_2",
+      "name": "Rose-Sandstone Camel",
+      "price": 520,
+      "type": "points",
+      "image": "public/shop/gold/souvenirs/aqb-camel.webp"
+    },
+    {
+      "id": "aqb_item_3",
+      "name": "Saffron & Sumac Box",
+      "price": 440,
+      "type": "points",
+      "image": "public/shop/gold/souvenirs/aqb-spices.webp"
+    },
+    {
+      "id": "aqb_item_4",
+      "name": "Bedouin Woven Scarf",
+      "price": 560,
+      "type": "points",
+      "image": "public/shop/gold/souvenirs/aqb-scarf.webp"
+    }
+  ],
+  "luxor": [
+    {
+      "id": "lux_item_1",
+      "name": "Hot-Air Balloon Ornament",
+      "price": 620,
+      "type": "points",
+      "image": "public/shop/gold/souvenirs/lux-balloon.webp"
+    },
+    {
+      "id": "lux_item_2",
+      "name": "Astoria Selene Model",
+      "price": 750,
+      "type": "points",
+      "image": "public/shop/gold/souvenirs/lux-ship.webp"
+    },
+    {
+      "id": "lux_item_3",
+      "name": "Cartouche Silver Pendant",
+      "price": 690,
+      "type": "points",
+      "image": "public/shop/gold/souvenirs/lux-cartouche.webp"
+    },
+    {
+      "id": "lux_duck",
+      "name": "Balloon Pilot Duck",
+      "price": 600,
+      "type": "points",
+      "image": "public/shop/gold/souvenirs/lux-duck.webp"
+    },
+    {
+      "id": "lux_item_4",
+      "name": "Painted Papyrus Scroll",
+      "price": 520,
+      "type": "points",
+      "image": "public/shop/gold/souvenirs/lux-papyrus.webp"
+    }
+  ],
+  "aswan": [
+    {
+      "id": "asw_duck",
+      "name": "Old Cataract High Tea Duck",
+      "price": 600,
+      "type": "points",
+      "image": "public/shop/gold/souvenirs/asw-duck.webp"
+    },
+    {
+      "id": "asw_item_1",
+      "name": "White-Sailed Felucca Model",
+      "price": 720,
+      "type": "points",
+      "image": "public/shop/gold/souvenirs/asw-felucca.webp"
+    },
+    {
+      "id": "asw_item_2",
+      "name": "Edwardian Rose Teacup",
+      "price": 520,
+      "type": "points",
+      "image": "public/shop/gold/souvenirs/asw-teacup.webp"
+    },
+    {
+      "id": "asw_item_3",
+      "name": "Pink Granite Scarab",
+      "price": 560,
+      "type": "points",
+      "image": "public/shop/gold/souvenirs/asw-scarab.webp"
+    },
+    {
+      "id": "asw_item_4",
+      "name": "Pistachio & Honey Tin",
+      "price": 410,
+      "type": "points",
+      "image": "public/shop/gold/souvenirs/asw-pistachio.webp"
+    }
+  ],
+  "abu_simbel": [
+    {
+      "id": "abs_item_1",
+      "name": "Cliffside Temple Relief",
+      "price": 640,
+      "type": "points",
+      "image": "public/shop/gold/souvenirs/abs-relief.webp"
+    },
+    {
+      "id": "abs_item_2",
+      "name": "Sun-Ray Brass Sundial",
+      "price": 690,
+      "type": "points",
+      "image": "public/shop/gold/souvenirs/abs-sundial.webp"
+    },
+    {
+      "id": "abs_duck",
+      "name": "Nubian Sun Duck",
+      "price": 600,
+      "type": "points",
+      "image": "public/shop/gold/souvenirs/abs-duck.webp"
+    },
+    {
+      "id": "abs_item_3",
+      "name": "Lapis & Gold Collar Pin",
+      "price": 530,
+      "type": "points",
+      "image": "public/shop/gold/souvenirs/abs-pin.webp"
+    },
+    {
+      "id": "abs_item_4",
+      "name": "Lake Nasser Postcards",
+      "price": 320,
+      "type": "points",
+      "image": "public/shop/gold/souvenirs/abs-postcards.webp"
+    }
+  ],
+  "alexandria": [
+    {
+      "id": "alx_item_1",
+      "name": "Qaitbay Citadel Globe",
+      "price": 620,
+      "type": "points",
+      "image": "public/shop/gold/souvenirs/alx-globe.webp"
+    },
+    {
+      "id": "alx_item_2",
+      "name": "Pharos Lighthouse Lamp",
+      "price": 660,
+      "type": "points",
+      "image": "public/shop/gold/souvenirs/alx-lamp.webp"
+    },
+    {
+      "id": "alx_item_3",
+      "name": "1899 Scarab Print",
+      "price": 580,
+      "type": "points",
+      "image": "public/shop/gold/souvenirs/alx-print.webp"
+    },
+    {
+      "id": "alx_duck",
+      "name": "Alexandria Scholar Duck",
+      "price": 600,
+      "type": "points",
+      "image": "public/shop/gold/souvenirs/alx-duck.webp"
+    },
+    {
+      "id": "alx_item_4",
+      "name": "Library Brass Bookmark",
+      "price": 360,
+      "type": "points",
+      "image": "public/shop/gold/souvenirs/alx-bookmark.webp"
+    }
+  ],
+  "jamaica": [
+    {
+      "id": "jam_duck",
+      "name": "Kingston Steel-Drum Duck",
+      "price": 600,
+      "type": "points",
+      "image": "public/shop/solis/souvenirs/jam-duck.webp"
+    },
+    {
+      "id": "jam_item_1",
+      "name": "Blue Mountain Coffee Tin",
+      "price": 450,
+      "type": "points",
+      "image": "public/shop/solis/souvenirs/jam-coffee.webp"
+    },
+    {
+      "id": "jam_item_2",
+      "name": "Mini Silver Steelpan",
+      "price": 580,
+      "type": "points",
+      "image": "public/shop/solis/souvenirs/jam-steelpan.webp"
+    },
+    {
+      "id": "jam_item_3",
+      "name": "Hummingbird Brooch Pin",
+      "price": 490,
+      "type": "points",
+      "image": "public/shop/solis/souvenirs/jam-pin.webp"
+    },
+    {
+      "id": "jam_item_4",
+      "name": "Kingston Harbour Postcards",
+      "price": 300,
+      "type": "points",
+      "image": "public/shop/solis/souvenirs/jam-postcards.webp"
+    }
+  ],
+  "aruba": [
+    {
+      "id": "aru_item_1",
+      "name": "California Lighthouse Model",
+      "price": 560,
+      "type": "points",
+      "image": "public/shop/solis/souvenirs/aru-lighthouse.webp"
+    },
+    {
+      "id": "aru_item_2",
+      "name": "Divi-Divi Tree Carving",
+      "price": 520,
+      "type": "points",
+      "image": "public/shop/solis/souvenirs/aru-tree.webp"
+    },
+    {
+      "id": "aru_duck",
+      "name": "Aruba Trade-Wind Duck",
+      "price": 600,
+      "type": "points",
+      "image": "public/shop/solis/souvenirs/aru-duck.webp"
+    },
+    {
+      "id": "aru_item_3",
+      "name": "Jade Sea-Glass Bottle",
+      "price": 440,
+      "type": "points",
+      "image": "public/shop/solis/souvenirs/aru-seaglass.webp"
+    },
+    {
+      "id": "aru_item_4",
+      "name": "Brass Horizon Sundial",
+      "price": 590,
+      "type": "points",
+      "image": "public/shop/solis/souvenirs/aru-sundial.webp"
+    }
+  ],
+  "curacao": [
+    {
+      "id": "cur_item_1",
+      "name": "Willemstad Canal House",
+      "price": 580,
+      "type": "points",
+      "image": "public/shop/solis/souvenirs/cur-house.webp"
+    },
+    {
+      "id": "cur_item_2",
+      "name": "Delft Blue Windmill Tile",
+      "price": 480,
+      "type": "points",
+      "image": "public/shop/solis/souvenirs/cur-tile.webp"
+    },
+    {
+      "id": "cur_item_3",
+      "name": "Stroopwafel Bakery Tin",
+      "price": 410,
+      "type": "points",
+      "image": "public/shop/solis/souvenirs/cur-tin.webp"
+    },
+    {
+      "id": "cur_duck",
+      "name": "Curaçao Harbour Duck",
+      "price": 600,
+      "type": "points",
+      "image": "public/shop/solis/souvenirs/cur-duck.webp"
+    },
+    {
+      "id": "cur_item_4",
+      "name": "Brass Armillary Globe",
+      "price": 660,
+      "type": "points",
+      "image": "public/shop/solis/souvenirs/cur-globe.webp"
+    }
+  ],
+  "bonaire": [
+    {
+      "id": "bon_duck",
+      "name": "Bonaire Flamingo Duck",
+      "price": 600,
+      "type": "points",
+      "image": "public/shop/solis/souvenirs/bon-duck.webp"
+    },
+    {
+      "id": "bon_item_1",
+      "name": "Pink Salt Crystal Jar",
+      "price": 390,
+      "type": "points",
+      "image": "public/shop/solis/souvenirs/bon-salt.webp"
+    },
+    {
+      "id": "bon_item_2",
+      "name": "Coral Reef Snow Globe",
+      "price": 570,
+      "type": "points",
+      "image": "public/shop/solis/souvenirs/bon-globe.webp"
+    },
+    {
+      "id": "bon_item_3",
+      "name": "Rose Flamingo Figurine",
+      "price": 510,
+      "type": "points",
+      "image": "public/shop/solis/souvenirs/bon-flamingo.webp"
+    },
+    {
+      "id": "bon_item_4",
+      "name": "Equatorial Constellations Star Map",
+      "price": 460,
+      "type": "points",
+      "image": "public/shop/solis/souvenirs/bon-starmap.webp"
+    }
+  ],
+  "santarem": [
+    {
+      "id": "san_item_1",
+      "name": "Meeting of Waters Flask",
+      "price": 540,
+      "type": "points",
+      "image": "public/shop/solis/souvenirs/san-flask.webp"
+    },
+    {
+      "id": "san_item_2",
+      "name": "Astoria Amazonia Model",
+      "price": 750,
+      "type": "points",
+      "image": "public/shop/solis/souvenirs/san-ship.webp"
+    },
+    {
+      "id": "san_duck",
+      "name": "Amazon River Pilot Duck",
+      "price": 600,
+      "type": "points",
+      "image": "public/shop/solis/souvenirs/san-duck.webp"
+    },
+    {
+      "id": "san_item_3",
+      "name": "Mini Choro Acoustic Guitar",
+      "price": 620,
+      "type": "points",
+      "image": "public/shop/solis/souvenirs/san-guitar.webp"
+    },
+    {
+      "id": "san_item_4",
+      "name": "Woven Mini Hammock",
+      "price": 470,
+      "type": "points",
+      "image": "public/shop/solis/souvenirs/san-hammock.webp"
+    }
+  ],
+  "alter_chao": [
+    {
+      "id": "alt_item_1",
+      "name": "Blue Morpho Glass Frame",
+      "price": 580,
+      "type": "points",
+      "image": "public/shop/solis/souvenirs/alt-butterfly.webp"
+    },
+    {
+      "id": "alt_item_2",
+      "name": "Carved River Canoe",
+      "price": 530,
+      "type": "points",
+      "image": "public/shop/solis/souvenirs/alt-canoe.webp"
+    },
+    {
+      "id": "alt_item_3",
+      "name": "Amazon Fruit Watercolour",
+      "price": 490,
+      "type": "points",
+      "image": "public/shop/solis/souvenirs/alt-painting.webp"
+    },
+    {
+      "id": "alt_duck",
+      "name": "Lago Verde Explorer Duck",
+      "price": 600,
+      "type": "points",
+      "image": "public/shop/solis/souvenirs/alt-duck.webp"
+    },
+    {
+      "id": "alt_item_4",
+      "name": "Woven Palm Basket",
+      "price": 420,
+      "type": "points",
+      "image": "public/shop/solis/souvenirs/alt-basket.webp"
+    }
+  ],
+  "manaus": [
+    {
+      "id": "man_duck",
+      "name": "Manaus Canopy Duck",
+      "price": 600,
+      "type": "points",
+      "image": "public/shop/solis/souvenirs/man-duck.webp"
+    },
+    {
+      "id": "man_item_1",
+      "name": "Teatro Amazonas Music Box",
+      "price": 720,
+      "type": "points",
+      "image": "public/shop/solis/souvenirs/man-musicbox.webp"
+    },
+    {
+      "id": "man_item_2",
+      "name": "Scarlet Macaw Carving",
+      "price": 560,
+      "type": "points",
+      "image": "public/shop/solis/souvenirs/man-macaw.webp"
+    },
+    {
+      "id": "man_item_3",
+      "name": "Amazonian Cacao Tin",
+      "price": 440,
+      "type": "points",
+      "image": "public/shop/solis/souvenirs/man-cacao.webp"
+    },
+    {
+      "id": "man_item_4",
+      "name": "Mother-of-Pearl Opera Glasses",
+      "price": 650,
+      "type": "points",
+      "image": "public/shop/solis/souvenirs/man-glasses.webp"
+    }
+  ],
+  "machu_picchu": [
+    {
+      "id": "mac_item_1",
+      "name": "Carved Intihuatana Stone",
+      "price": 680,
+      "type": "points",
+      "image": "public/shop/solis/souvenirs/mac-stone.webp"
+    },
+    {
+      "id": "mac_item_2",
+      "name": "Woven Alpaca Scarf",
+      "price": 550,
+      "type": "points",
+      "image": "public/shop/solis/souvenirs/mac-scarf.webp"
+    },
+    {
+      "id": "mac_duck",
+      "name": "Andean Sun-Stone Duck",
+      "price": 600,
+      "type": "points",
+      "image": "public/shop/solis/souvenirs/mac-duck.webp"
+    },
+    {
+      "id": "mac_item_3",
+      "name": "Lapis & Gold Inca Sun Medallion",
+      "price": 740,
+      "type": "points",
+      "image": "public/shop/solis/souvenirs/mac-dial.webp"
+    },
+    {
+      "id": "mac_item_4",
+      "name": "Andean Llama Figurine",
+      "price": 480,
+      "type": "points",
+      "image": "public/shop/solis/souvenirs/mac-llama.webp"
+    }
+  ]
+}
