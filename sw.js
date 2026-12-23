@@ -1,4 +1,4 @@
-const CACHE_NAME = "astoria-chronicles-b6b2ab2";
+const CACHE_NAME = "astoria-chronicles-e515d25";
 const CORE_SHELL = [
   "./",
   "./index.html",

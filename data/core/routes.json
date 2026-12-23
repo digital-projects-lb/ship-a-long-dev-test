@@ -23,6 +23,12 @@
         "lat": 39.57
       },
       {
+        "id": "balearic_curve",
+        "name": "Balearic Sea Curve",
+        "lon": 5.6,
+        "lat": 40.4
+      },
+      {
         "id": "ajaccio",
         "name": "Ajaccio, Corsica",
         "lon": 8.74,
@@ -69,6 +75,12 @@
         "name": "Venice, Italy",
         "lon": 12.25,
         "lat": 45.35
+      },
+      {
+        "id": "adriatic_curve",
+        "name": "Adriatic Sea Curve",
+        "lon": 15.8,
+        "lat": 42.2
       },
       {
         "id": "greece_entry_curve",
@@ -132,10 +144,22 @@
         "lat": -20.25
       },
       {
+        "id": "fiji_basin_curve",
+        "name": "Fiji Basin Curve",
+        "lon": 174.2,
+        "lat": -19.8
+      },
+      {
         "id": "dravuni",
         "name": "Dravuni Island, Fiji",
         "lon": 178.52,
         "lat": -18.75
+      },
+      {
+        "id": "polynesia_curve",
+        "name": "South Pacific Curve",
+        "lon": -164,
+        "lat": -18.5
       },
       {
         "id": "tahiti",
@@ -187,6 +211,12 @@
         "lat": 70.5
       },
       {
+        "id": "denmark_strait_curve",
+        "name": "Denmark Strait Curve",
+        "lon": -36,
+        "lat": 62.5
+      },
+      {
         "id": "reykjavik",
         "name": "Reykjavík & Golden Circle, Iceland",
         "lon": -21.94,
@@ -203,6 +233,12 @@
         "name": "Jan Mayen Volcanic Island",
         "lon": -8.2,
         "lat": 71.03
+      },
+      {
+        "id": "norwegian_sea_curve",
+        "name": "Norwegian Sea Curve",
+        "lon": 8.5,
+        "lat": 71.2
       },
       {
         "id": "honningsvag",
@@ -248,6 +284,18 @@
         "lat": 51.21
       },
       {
+        "id": "english_channel_curve",
+        "name": "English Channel Curve",
+        "lon": -1.8,
+        "lat": 49.9
+      },
+      {
+        "id": "celtic_sea_curve",
+        "name": "Celtic Sea Curve",
+        "lon": -6.8,
+        "lat": 51.2
+      },
+      {
         "id": "dublin_moher",
         "name": "Dublin & Cliffs of Moher, Ireland",
         "lon": -6.26,
@@ -270,6 +318,12 @@
         "name": "Loch Ness & Orkney Islands, Scotland",
         "lon": -2.96,
         "lat": 58.98
+      },
+      {
+        "id": "moray_firth_curve",
+        "name": "North Sea Curve",
+        "lon": -1.6,
+        "lat": 57.6
       },
       {
         "id": "edinburgh",
@@ -297,6 +351,12 @@
         "lat": -39.5
       },
       {
+        "id": "cook_strait_curve",
+        "name": "Tasman Approach Curve",
+        "lon": 171,
+        "lat": -41.5
+      },
+      {
         "id": "milford",
         "name": "Milford & Doubtful Sound, New Zealand",
         "lon": 165,
@@ -313,6 +373,12 @@
         "name": "Scott Base Antarctica",
         "lon": 166.76,
         "lat": -77.85
+      },
+      {
+        "id": "ross_sea_curve",
+        "name": "Southern Ocean Curve",
+        "lon": -135,
+        "lat": -72
       },
       {
         "id": "lemaire",
@@ -364,10 +430,28 @@
         "lat": 67.93
       },
       {
+        "id": "north_sea_return_curve",
+        "name": "Norwegian Trench Curve",
+        "lon": 4.8,
+        "lat": 61.5
+      },
+      {
+        "id": "skagerrak_curve",
+        "name": "Skagerrak Curve",
+        "lon": 8.2,
+        "lat": 58.1
+      },
+      {
         "id": "skagen",
         "name": "Skagen & Grenen, Denmark",
         "lon": 9.8,
         "lat": 57.8
+      },
+      {
+        "id": "kattegat_curve",
+        "name": "Kattegat Curve",
+        "lon": 11.4,
+        "lat": 56.6
       },
       {
         "id": "copenhagen",
@@ -411,6 +495,12 @@
         "name": "Suez Canal",
         "lon": 32.31,
         "lat": 31.26
+      },
+      {
+        "id": "gulf_suez_curve",
+        "name": "Gulf of Suez Curve",
+        "lon": 33.4,
+        "lat": 28.8
       },
       {
         "id": "coral_coast",
