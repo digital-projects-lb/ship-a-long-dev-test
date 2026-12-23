@@ -544,86 +544,86 @@
   ],
   "clubRanks": [
     {
-      "id": "society_blue",
+      "id": "club_blue",
       "route": "blue",
       "name": "Sapphire Astoria",
       "awardTitle": "Sapphire Astoria Badge",
       "unlockHint": "Complete The Sapphire Chronicle",
-      "img": "public/shop/circles/circle-blue.webp",
+      "img": "public/shop/club-ranks/club-blue.webp",
       "dossierId": "memory_claire"
     },
     {
-      "id": "society_emerald",
+      "id": "club_emerald",
       "route": "emerald",
       "name": "Emerald Astoria",
       "awardTitle": "Emerald Astoria Badge",
       "unlockHint": "Complete The Emerald Chronicle",
-      "img": "public/shop/circles/circle-emerald.webp",
+      "img": "public/shop/club-ranks/club-emerald.webp",
       "dossierId": "memory_meera"
     },
     {
-      "id": "society_coral",
+      "id": "club_coral",
       "route": "coral",
       "name": "Coral Astoria",
       "awardTitle": "Coral Astoria Badge",
       "unlockHint": "Complete The Coral Sea Chronicle",
-      "img": "public/shop/circles/circle-coral.webp",
+      "img": "public/shop/club-ranks/club-coral.webp",
       "dossierId": "memory_herbert"
     },
     {
-      "id": "society_pearl",
+      "id": "club_pearl",
       "route": "pearl",
       "name": "Pearl Astoria",
       "awardTitle": "Pearl Astoria Badge",
       "unlockHint": "Complete The Borealis Chronicle",
-      "img": "public/shop/circles/circle-pearl.webp",
+      "img": "public/shop/club-ranks/club-pearl.webp",
       "memoryIds": ["memory_henry_edward", "memory_parkers"]
     },
     {
-      "id": "circle_promenade",
+      "id": "club_promenade",
       "exclusive": true,
       "name": "Promenade Astoria",
       "unlockHint": "By Invitation Only",
-      "img": "public/shop/circles/circle-promenade.webp"
+      "img": "public/shop/club-ranks/club-promenade.webp"
     },
     {
-      "id": "circle_astoria",
+      "id": "club_astoria",
       "exclusive": true,
       "name": "Estantería Astoria",
       "unlockHint": "By Invitation Only",
-      "img": "public/shop/circles/circle-astoria.webp"
+      "img": "public/shop/club-ranks/club-astoria.webp"
     },
     {
-      "id": "circle_cobalt",
+      "id": "club_cobalt",
       "route": "cobalt",
       "name": "Cobalt Astoria",
       "awardTitle": "Cobalt Astoria Badge",
       "unlockHint": "Complete The Cobalt Chronicle",
-      "img": "public/shop/circles/circle-cobalt.webp"
+      "img": "public/shop/club-ranks/club-cobalt.webp"
     },
     {
-      "id": "circle_amber",
+      "id": "club_amber",
       "route": "amber",
       "name": "Amber Astoria",
       "awardTitle": "Amber Astoria Badge",
       "unlockHint": "Complete The North Sea & Amber Chronicle",
-      "img": "public/shop/circles/circle-amber.webp"
+      "img": "public/shop/club-ranks/club-amber.webp"
     },
     {
-      "id": "society_gold",
+      "id": "club_gold",
       "route": "gold",
       "name": "Gold Astoria",
       "awardTitle": "Gold Astoria Badge",
       "unlockHint": "Complete The Gold Chronicle",
-      "img": "public/shop/circles/circle-gold.webp"
+      "img": "public/shop/club-ranks/club-gold.webp"
     },
     {
-      "id": "society_solis",
+      "id": "club_solis",
       "route": "solis",
       "name": "Solis Astoria",
       "awardTitle": "Solis Astoria Badge",
       "unlockHint": "Complete The Solis Chronicle",
-      "img": "public/shop/circles/circle-solis.webp"
+      "img": "public/shop/club-ranks/club-solis.webp"
     }
   ]
 }

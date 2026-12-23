@@ -1,4 +1,4 @@
-const CACHE_NAME = "astoria-chronicles-e515d25";
+const CACHE_NAME = "astoria-chronicles-6d0b7e4";
 const CORE_SHELL = [
   "./",
   "./index.html",
@@ -56,7 +56,7 @@ const CORE_SHELL = [
   "./data/scenes/scenes-solis.json",
   "./data/shop/ducks.json",
   "./data/shop/souvenirs.json",
-  "./public/ui/app-icon.webp",
+  "./public/ui/app-icon.png",
   "./public/ui/astoria-crest.webp",
   "./public/ui/astoria-logo.webp",
   "./public/ui/book/cover-amber.webp",

@@ -8,15 +8,15 @@
   "theme_color": "#faf8f5",
   "icons": [
     {
-      "src": "public/ui/app-icon.webp",
+      "src": "public/ui/app-icon.png",
       "sizes": "512x512",
-      "type": "image/webp",
+      "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "public/ui/app-icon.webp",
+      "src": "public/ui/app-icon.png",
       "sizes": "1024x1024",
-      "type": "image/webp",
+      "type": "image/png",
       "purpose": "any"
     },
     {
