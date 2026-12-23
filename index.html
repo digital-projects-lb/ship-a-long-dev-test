@@ -240,15 +240,17 @@
       </section>
 
       <section id="scr-video" class="panel panel-dark">
-        <video id="intro-cinematic" class="video-player" preload="auto">
+        <video id="intro-cinematic" class="video-player" data-action="toggleVideo" data-arg="intro-cinematic" preload="auto">
           <source src="public/ui/intro-video.mp4" type="video/mp4" />
         </video>
-        <button class="skip-button" data-action="skipVideo">
-          Skip Prologue &#10132;
-        </button>
+        
+        <div class="video-controls-capsule">
+          <button id="btn-pause-intro" class="video-capsule-btn" data-action="toggleVideo" data-arg="intro-cinematic">&#10074;&#10074; Pause</button>
+          <button class="video-capsule-btn video-capsule-primary" data-action="skipVideo">Skip Prologue &#10132;</button>
+        </div>
       </section>
 
-    <section id="scr-scene-video" class="panel panel-dark"><video id="voyage-interlude-video" class="video-player" preload="auto"></video><div id="voyage-video-caption" class="map-guide-pill"><span id="txt-voyage-video-label">At Sea Interlude</span></div><button class="skip-button" data-action="skipVoyageVideo">Continue Voyage ➔</button></section>
+    <section id="scr-scene-video" class="panel panel-dark"><video id="voyage-interlude-video" class="video-player" data-action="toggleVideo" data-arg="voyage-interlude-video" preload="auto"></video><div id="voyage-video-caption" class="map-guide-pill"><span id="txt-voyage-video-label">At Sea Interlude</span></div><div class="video-controls-capsule"><button id="btn-pause-voyage" class="video-capsule-btn" data-action="toggleVideo" data-arg="voyage-interlude-video">&#10074;&#10074; Pause</button><button class="video-capsule-btn video-capsule-primary" data-action="skipVoyageVideo">Skip Video &#10132;</button></div></section>
 
     <section id="scr-world-map" class="panel">
         <div class="map-stage">
@@ -647,15 +649,15 @@
             <h4 class="shop-sidebar-heading">Library Catalog</h4>
             <button
               class="btn btn-secondary btn-block"
-              data-action="libraryTab" data-arg="shop"
-            >
-              The Astoria Novels
-            </button>
-            <button
-              class="btn btn-secondary btn-block"
               data-action="libraryTab" data-arg="vault"
             >
               My Collection
+            </button>
+            <button
+              class="btn btn-secondary btn-block"
+              data-action="libraryTab" data-arg="shop"
+            >
+              The Astoria Novels
             </button>
             <button
               class="btn btn-secondary btn-block"

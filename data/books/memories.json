@@ -1,11 +1,11 @@
 {
   "memory_claire": {
     "id": "memory_claire",
-    "title": "Claire Alvarez \u2014 Opening Day at Estanter\u00eda de Mar",
+    "title": "Claire Alvarez — The Auction & The Midnight Ticket",
     "pages": [
-      "Long before she ever leaned over the mahogany bow rail of The Astoria, Claire Alvarez learned to read the world through cedar shavings, linen thread, and nineteenth-century sea charts in her grandfather Mateo's tiny bookbindery in Madrid. On rainy Sunday afternoons, Mateo would unroll fragile Mediterranean coastal maps across his workbench and hand twelve-year-old Claire a pair of brass dividers\u2014insisting that every coastline was really a collection of human friendships waiting to happen.",
-      "In the autumn of 2006, at thirty-two years old, Claire pooled every peseta she had saved\u2014alongside three wooden crates of her grandfather's favourite travelogues\u2014to lease a sun-dappled corner shop just off Barcelona's Pla\u00e7a Reial. Halfway through varnishing the cedar bookshelves, she accidentally glued her favourite wool cardigan cuff to the counter, laughed until her sides ached, and decided right then that a proper bookshop needed a teapot before it needed a cash register.",
-      "When the gilded lettering\u2014Estanter\u00eda de Mar\u2014finally gleamed across the front window and late-afternoon Mediterranean light spilled over rows of atlases and histories, Claire stepped back with a cup of warm caf\u00e9 con leche and a quiet, proud smile. For twenty years she would safeguard the world's stories from behind that counter, never guessing that one sunny morning a whirlwind archaeologist named Meera would burst through the door and sweep her straight out onto the open sea."
+      "Weeks before The Astoria ever sounded her horn in Barcelona harbour, Claire Alvarez spent a sunlit afternoon inside a modern fine-art auction gallery overlooking the spires of the Sagrada Família. Seated mid-room in her ivory silk blouse and terracotta skirt, Claire raised paddle 247 with a calm, pleased smile—quietly outbidding a sharp-suited stranger in thin-rimmed glasses to claim an ornate, gilt-edged volume: the Mediterranean Discoveries Compendium.",
+      "Returning to her beloved bookshop Estantería de Mar off Plaça Reial as a warm Mediterranean rainstorm settled over the twilight square, Claire set her newly won prize on the mahogany counter beneath a glowing brass lamp. Just before she could lock the front doors, a weathered elderly sailor in a white cap and dark navy oilskin slicker stepped silently inside, laid a rectangular cruise ship boarding pass directly beside the Compendium, and slipped back out into the glistening rain without a word.",
+      "Picking up the boarding pass in quiet astonishment, Claire watched a very faint, luminous pinky-rose shimmer curl softly between the gilt-edged book and the first-class ticket printed with her name—while outside in Plaça Reial, the bearded sailor paused to give a gentle, knowing nod before vanishing into the evening mist. Whatever had brought the Compendium into her hands, Claire knew her quiet life behind the counter was about to set sail."
     ],
     "bg": "public/library/memories/claire/memory-claire-bg.webp",
     "objects": [
@@ -38,7 +38,7 @@
       },
       {
         "id": "mem_clr_3",
-        "name": "Caf\u00e9 con Leche Cup",
+        "name": "Café con Leche Cup",
         "img": "public/library/memories/claire/memory-claire-003.webp",
         "x": 545,
         "y": 405,
@@ -54,15 +54,20 @@
         "w": 42,
         "h": 48
       }
-    ]
+    ],
+    "video": {
+      "src": "public/videos/claire-memory.mp4",
+      "title": "Claire Alvarez — The Auction & The Midnight Ticket",
+      "skipHog": false
+    }
   },
   "memory_meera": {
     "id": "memory_meera",
-    "title": "Meera Fernandez \u2014 Chai & Pottery Shards in Old Goa",
+    "title": "Meera Fernandez — The Glass Roof & The Knotted Cord",
     "pages": [
-      "Growing up along the palm-lined riverbanks of Goa, Meera Fernandez was the child who routinely returned from family walks with her pockets bulging with sea-smoothed pottery shards, driftwood, and enough unanswered questions to exhaust three schoolteachers before lunch. While her university classmates dreamed of excavating royal tombs, twenty-seven-year-old Meera volunteered for a modest harbour survey along the Mandovi River in Old Goa\u2014convinced that old spice warehouses held the liveliest stories.",
-      "During a warm monsoon morning in 2001, sitting on an upturned crate beneath a sprawling banyan tree in her earth-dusted denim overalls, Meera brushed red laterite soil from a blue-and-white Ming porcelain shard resting right beside a sixteenth-century Portuguese spice-ship tally. Holding both fragments up to the green canopy light, she burst out laughing: an Asian potter, a Goan dockworker, and an Iberian navigator had all shared the exact same harbour.",
-      "Over a steaming brass tumbler of masala chai and warm bebinca cake, Meera opened a fresh brown notebook and wrote on page one: 'Look for the everyday things travellers carried\u2014they always tell the truth.' Twenty-five years later, with that same boundless energy and an overstuffed notebook tucked into her overalls, she would chase living history across every ocean aboard The Astoria."
+      "Long before they ever traced a nineteenth-century rope cipher from Amsterdam to Edinburgh, Archaeology professor Meera Fernandez and Maritime History fellow Herbert Ashcombe spent a bright London afternoon beneath the soaring tessellated glass roof of the British Museum's Great Court. Climbing midway up a rolling mahogany library ladder with her trademark enthusiasm, Meera pulled down an uncatalogued crimson leather coastal survey while Herbert steadied the rail below with an encouraging smile.",
+      "Carrying the heavy volume out into the sun-drenched flowering garden just beyond the museum's classical stone portico, Meera and Herbert spread a tartan picnic blanket on the grass alongside their colleagues Dr Henry Bakker and Edward Gallagher. Over plates of crustless cucumber-and-cheddar finger sandwiches and warm tea, Meera opened the crimson folio's hollow spine—and lifted out a weathered length of hemp marine rigging cord tied with intricate figure-eights and bowlines.",
+      "Leaning in around the picnic blanket beneath the gleaming glass canopy, all four scholars examined the mysterious sailor's knots with delighted curiosity, sketching every splice into Meera's field notebook. Neither Meera nor Herbert guessed then that years later, aboard The Astoria, that very sequence of knots would guide them across the North Sea to unlock a forgotten Hebridean lookout."
     ],
     "bg": "public/library/memories/meera/memory-meera-bg.webp",
     "objects": [
@@ -111,15 +116,20 @@
         "w": 40,
         "h": 48
       }
-    ]
+    ],
+    "video": {
+      "src": "public/videos/meera-memory.mp4",
+      "title": "Meera Fernandez — The Glass Roof & The Knotted Cord",
+      "skipHog": false
+    }
   },
   "memory_herbert": {
     "id": "memory_herbert",
-    "title": "Herbert Ashcombe \u2014 The Aegean Charter in the Cyclades",
+    "title": "Herbert Ashcombe — The Galápagos Reef & The Copper Case",
     "pages": [
-      "In the bright summer of 1988, a thirty-eight-year-old Herbert Ashcombe was already affectionately known among his Oxford colleagues for two things: an encyclopaedic recall of obscure maritime treaties and an inability to leave a crooked compass binnacle or a misdated sea chart uncorrected. That July, he chartered a classic wooden sailing sloop through the sun-drenched Greek Cyclades to trace nineteenth-century Admiralty soundings across the Aegean.",
-      "Anchored off a glittering whitewashed island bay under a crisp canvas sun-awning, Herbert was comparing two 1840s Admiralty logbooks over a pot of afternoon Earl Grey when he noticed a suspiciously plump marbled endpaper inside an uncatalogued hydrographic folio. Sliding a gold letter-opener gently beneath the binding, he drew out a folded cream letter sealed with a compass-and-star crest\u2014reading: 'For the observant soul who noticed the missing anchorage. Welcome to the Astoria Club; may your curiosity always earn you the best table on deck.'",
-      "Herbert simply adjusted his spectacles, poured another warm cup of tea as the Aegean breeze filled the sails, and smiled as though he had been expecting the invitation all along. Decades later, watching Claire and Meera piece together clues on the sun-drenched decks of The Astoria, Herbert knew the Club's spirit of friendship and wonder was in the finest possible hands."
+      "Long before he ever helped trace four missing South Pacific specimens across the Coral Sea, a sixty-six-year-old Herbert Ashcombe spent a sun-drenched afternoon anchored aboard his classic wooden sailing sloop inside a dramatic volcanic basalt cove in the Galápagos Islands. Spotting a metallic glint wedged beside an old anchor among vibrant coral heads, Herbert pulled on his diving mask and slipped beneath the crystal-clear turquoise surface—gliding past schools of bright tropical reef fish to free a barnacle-dusted, watertight copper specimen cylinder from the sandy seabed.",
+      "Climbing back aboard onto the warm teak cockpit deck with a dry towel draped over his shoulders and his spectacles back in place, Herbert eased open the corroded brass latches of the copper case beside his afternoon teacup. Nestled safely inside the oiled-silk lining lay an undamaged nineteenth-century pressed botanical herbarium sheet—accompanied by a folded cream letter sealed with a red compass-and-star wax stamp and signed only by the mysterious columnist of The Astoria Gazette.",
+      "Holding the delicate botanical plate up to the golden Pacific sunlight, Herbert smiled with quiet, intrigued delight as the sloop rocked gently on the turquoise swell. Whoever the anonymous columnist was—and whatever unfinished botanical trail awaited across the Coral Sea—Herbert knew his next voyage aboard The Astoria had already begun."
     ],
     "bg": "public/library/memories/herbert/memory-herbert-bg.webp",
     "objects": [
@@ -168,15 +178,20 @@
         "w": 46,
         "h": 40
       }
-    ]
+    ],
+    "video": {
+      "src": "public/videos/herbert-memory.mp4",
+      "title": "Herbert Ashcombe — The Galápagos Reef & The Copper Case",
+      "skipHog": false
+    }
   },
   "memory_parkers": {
     "id": "memory_parkers",
-    "title": "The Parker Quartet \u2014 The Maiden Voyage Pact",
+    "title": "The Parker Quartet — The Astorine Sapphire Switch",
     "pages": [
-      "On their very first ocean voyage together, sisters Evelyn and Margaret Parker\u2014accompanied by their devoted husbands, Arthur and Leonard\u2014made a solemn pact on the promenade deck: they would try every shipboard activity at least once, sample every regional pastry twice, and treat every sea day like a grand celebration.",
-      "By day three, Evelyn's theatrical flair and Margaret's encyclopaedic memory (paired with a suspiciously roomy resort tote bag capable of smuggling extra lemon scones back to their deck loungers) had made them the undisputed stars of the Palm Court Lounge. Meanwhile, retired engineer Arthur delighted in explaining the physics of ocean swells and ship stabilizers in exhaustive detail\u2014while Leonard listened with a warm, patient smile before quietly finding the quickest shortcut to the sun deck.",
-      "When fate placed Evelyn, Margaret, Arthur, and Leonard at the neighbouring table to Claire, Meera, and Herbert aboard The Astoria, they became the heart and laughter of every voyage\u2014proving that the finest luxury on any ship is travelling with friends who turn every mile into a story."
+      "Long before anyone aboard The Astoria suspected that four charming, scone-loving trivia champions had once been Europe's sharpest velvet-glove art thieves, Evelyn and Margaret Parker—together with their devoted husbands, Arthur and Leonard—gathered beneath the crystal chandeliers and royal palms of Singapore's Raffles Hotel. Opening a royal-blue velvet jeweler's box beside their afternoon tea stand, the four affluent retirees inspected a flawless glass replica of the Astorine Sapphire with amused, conspiratorial smiles before boarding ship.",
+      "During an evening gala reception inside The Astoria's chandelier-lit salon, the quartet pulled off one final, effortless heist in plain sight. While Evelyn and Arthur charmed a sharp-suited insurance broker into turning his back to admire a painting, Margaret slipped the real, luminous Astorine Sapphire out of the central glass pedestal case and left the cunning replica in its place—leaving the broker to take all the heat.",
+      "The next afternoon out on The Astoria's lush Infinity Aft Pool Deck, Evelyn, Margaret, Arthur, and Leonard lounged beside the turquoise water completely scot-free—laughing over The Astoria Gazette's baffled front-page report while the real Astorine Sapphire rested safely in Margaret's resort tote and she casually pocketed an extra scone out of pure habit."
     ],
     "bg": "public/library/memories/parkers/memory-parkers-bg.webp",
     "objects": [
@@ -225,16 +240,22 @@
         "w": 54,
         "h": 40
       }
-    ]
+    ],
+    "video": {
+      "src": "public/videos/parkers-memory.mp4",
+      "title": "The Parker Quartet — The Astorine Sapphire Switch",
+      "skipHog": false
+    }
   },
   "memory_henry_edward": {
     "id": "memory_henry_edward",
-    "title": "Dr Henry Bakker & Edward Gallagher \u2014 Astrolabes & Almond Tarts",
+    "title": "Dr Henry Bakker & Edward Gallagher — Clockwork & The Astoria Club Suite",
     "pages": [
-      "Henry Bakker and Edward Gallagher met at a sunlit maritime exhibition in Amsterdam where an eighteenth-century brass astrolabe had been mounted upside down on its velvet pedestal. Retired Dutch hydrographer Dr Henry Bakker stood quietly tilting his head at a forty-five-degree angle until Scottish museum curator Edward Gallagher walked over with two cups of coffee, a brass screwdriver, and a knowing grin: 'I was waiting to see who would notice first.'",
-      "Within ten minutes they had righted the astrolabe and discovered a shared passion for the finer pleasures of travel: Henry could pinpoint any historic anchorage on a coastline from memory, while Edward collected regional recipes, historic pastry traditions, and coastal watercolour sketches in every port they visited\u2014insisting that a civilisation's true history is best understood through its charts and its bakeries.",
-      "Whenever Henry and Edward boarded The Astoria, they brought effortless generosity and warm good humour\u2014whether hosting private terrace high teas overlooking the Nile or sharing Edward's hand-painted coastal postcards over afternoon pastries with Claire, Meera, and Herbert."
+      "Between charting coastlines as a hydrographer and curating museum galleries, Dr Henry Bakker and Edward Gallagher shared a beloved hobby inside their light-filled Salzburg study overlooking emerald alpine meadows: restoring antique timepieces beside a tall mahogany grandfather clock and a carved cuckoo clock. Years before boarding The Astoria, the Astoria Society quietly entrusted the two friends with two delicate relics—a rose-gold pocket chronometer trailing a faint rose-pink shimmer and an eighteenth-century brass solar dial curled in the softest emerald-green mist.",
+      "Stepping inside The Astoria's soaring two-story mahogany library at golden twilight, Henry and Edward eased open the velvet-lined presentation box beside a brass ship's compass and terrestrial globe—lifting the chronometer as the rose-pink and emerald-green wisps curled upward into the sea air. Later beneath the stained-glass dome of the Grand Staircase, the Captain—who had once worn a rain-slicked oilskin coat in Barcelona—presented them with the ornate golden key to the Astoria Club in quiet gratitude.",
+      "Now, stepping onto the sprawling private teak veranda of their grand Astoria Club aft suite—complete with a steaming mosaic hydrotherapy spa, a brushed-gold High Tea service, and their velvet box of Astoria Club emblems—Henry and Edward raised a toast to the sunset wake just as Claire, Meera, Herbert, and the Parker Quartet burst through the suite doors to join them. Before long, the younger trio were relaxing in the bubbling spa while the Parkers held court around the tea table—officially welcoming Henry and Edward into the finest seat at sea for every voyage ahead."
     ],
+
     "bg": "public/library/memories/henry-edward/memory-henry-edward-bg.webp",
     "objects": [
       {
@@ -282,6 +303,11 @@
         "w": 54,
         "h": 38
       }
-    ]
+    ],
+    "video": {
+      "src": "public/videos/henry-edward-memory.mp4",
+      "title": "Dr Henry Bakker & Edward Gallagher — Clockwork & The Astoria Club Suite",
+      "skipHog": false
+    }
   }
 }
